@@ -16,7 +16,7 @@
 <rect x="27" y="529" width="190" height="56" rx="10" fill="#000" opacity="0.10"/>
 <rect x="24" y="526" width="190" height="56" rx="10" fill="url(#root-g)"/>
 <text x="119" y="545" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="13" font-weight="700" fill="#ffffff">Medical AI Papers</text>
-<text x="119" y="564" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11" font-weight="500" fill="#ffffff">1,430 papers, 2023–2025</text>
+<text x="119" y="564" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11" font-weight="500" fill="#ffffff">1,738 papers</text>
 <line x1="214" y1="554" x2="228" y2="554" stroke="#94a3b8" stroke-width="2"/>
 <line x1="228" y1="138" x2="228" y2="970" stroke="#94a3b8" stroke-width="2"/>
 <circle cx="228" cy="138" r="5" fill="#3b82f6" stroke="#ffffff" stroke-width="1.5"/>
@@ -31,7 +31,7 @@
 <rect x="240" y="109" width="210" height="58" rx="8" fill="url(#cat-0)"/>
 <text x="345" y="124" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#ffffff">Medical Imaging &amp;</text>
 <text x="345" y="140" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#ffffff">Segmentation</text>
-<text x="345" y="156" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11" font-weight="500" fill="#ffffff">315 papers</text>
+<text x="345" y="156" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11" font-weight="500" fill="#ffffff">364 papers</text>
 <line x1="450" y1="138" x2="460" y2="138" stroke="#3b82f6" stroke-width="1.5"/>
 <line x1="460" y1="84" x2="460" y2="192" stroke="#93c5fd" stroke-width="1.5"/>
 <line x1="460" y1="84" x2="470" y2="84" stroke="#93c5fd" stroke-width="1"/>
@@ -54,7 +54,7 @@
 <rect x="240" y="259" width="210" height="58" rx="8" fill="url(#cat-1)"/>
 <text x="345" y="274" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#ffffff">Computational Pathology</text>
 <text x="345" y="290" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#ffffff">&amp; Microscopy</text>
-<text x="345" y="306" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11" font-weight="500" fill="#ffffff">158 papers</text>
+<text x="345" y="306" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11" font-weight="500" fill="#ffffff">173 papers</text>
 <line x1="450" y1="288" x2="460" y2="288" stroke="#8b5cf6" stroke-width="1.5"/>
 <line x1="460" y1="234" x2="460" y2="342" stroke="#c4b5fd" stroke-width="1.5"/>
 <line x1="460" y1="234" x2="470" y2="234" stroke="#c4b5fd" stroke-width="1"/>
@@ -77,7 +77,7 @@
 <rect x="240" y="395" width="210" height="58" rx="8" fill="url(#cat-2)"/>
 <text x="345" y="410" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#ffffff">Foundation Models &amp;</text>
 <text x="345" y="426" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#ffffff">Vision-Language</text>
-<text x="345" y="442" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11" font-weight="500" fill="#ffffff">144 papers</text>
+<text x="345" y="442" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11" font-weight="500" fill="#ffffff">184 papers</text>
 <line x1="450" y1="424" x2="460" y2="424" stroke="#f43f5e" stroke-width="1.5"/>
 <line x1="460" y1="384" x2="460" y2="465" stroke="#fda4af" stroke-width="1.5"/>
 <line x1="460" y1="384" x2="470" y2="384" stroke="#fda4af" stroke-width="1"/>
@@ -97,7 +97,7 @@
 <rect x="240" y="545" width="210" height="58" rx="8" fill="url(#cat-3)"/>
 <text x="345" y="560" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#ffffff">Clinical NLP, EHR &amp;</text>
 <text x="345" y="576" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#ffffff">Healthcare</text>
-<text x="345" y="592" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11" font-weight="500" fill="#ffffff">539 papers</text>
+<text x="345" y="592" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11" font-weight="500" fill="#ffffff">647 papers</text>
 <line x1="450" y1="574" x2="460" y2="574" stroke="#f59e0b" stroke-width="1.5"/>
 <line x1="460" y1="507" x2="460" y2="642" stroke="#fcd34d" stroke-width="1.5"/>
 <line x1="460" y1="507" x2="470" y2="507" stroke="#fcd34d" stroke-width="1"/>
@@ -123,7 +123,7 @@
 <rect x="240" y="695" width="210" height="58" rx="8" fill="url(#cat-4)"/>
 <text x="345" y="710" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#ffffff">Neuroimaging, EEG &amp;</text>
 <text x="345" y="726" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#ffffff">Brain AI</text>
-<text x="345" y="742" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11" font-weight="500" fill="#ffffff">194 papers</text>
+<text x="345" y="742" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11" font-weight="500" fill="#ffffff">267 papers</text>
 <line x1="450" y1="724" x2="460" y2="724" stroke="#10b981" stroke-width="1.5"/>
 <line x1="460" y1="684" x2="460" y2="765" stroke="#6ee7b7" stroke-width="1.5"/>
 <line x1="460" y1="684" x2="470" y2="684" stroke="#6ee7b7" stroke-width="1"/>
@@ -143,7 +143,7 @@
 <rect x="240" y="818" width="210" height="58" rx="8" fill="url(#cat-5)"/>
 <text x="345" y="833" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#ffffff">Physiological Signals &amp;</text>
 <text x="345" y="849" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#ffffff">Medical Time Series</text>
-<text x="345" y="865" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11" font-weight="500" fill="#ffffff">58 papers</text>
+<text x="345" y="865" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11" font-weight="500" fill="#ffffff">75 papers</text>
 <line x1="450" y1="847" x2="460" y2="847" stroke="#4b5563" stroke-width="1.5"/>
 <line x1="460" y1="807" x2="460" y2="888" stroke="#9ca3af" stroke-width="1.5"/>
 <line x1="460" y1="807" x2="470" y2="807" stroke="#9ca3af" stroke-width="1"/>
@@ -162,7 +162,7 @@
 <rect x="243" y="952" width="210" height="42" rx="8" fill="#000" opacity="0.08"/>
 <rect x="240" y="949" width="210" height="42" rx="8" fill="url(#cat-6)"/>
 <text x="345" y="964" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="12" font-weight="700" fill="#ffffff">Surgical AI</text>
-<text x="345" y="980" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11" font-weight="500" fill="#ffffff">22 papers</text>
+<text x="345" y="980" text-anchor="middle" dominant-baseline="middle" font-family="sans-serif" font-size="11" font-weight="500" fill="#ffffff">28 papers</text>
 <line x1="450" y1="970" x2="460" y2="970" stroke="#06b6d4" stroke-width="1.5"/>
 <line x1="460" y1="930" x2="460" y2="1011" stroke="#67e8f9" stroke-width="1.5"/>
 <line x1="460" y1="930" x2="470" y2="930" stroke="#67e8f9" stroke-width="1"/>

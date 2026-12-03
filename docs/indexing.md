@@ -213,3 +213,62 @@ python -m unittest discover -s tests -v
 Tests run offline and cover track boundaries, pagination, oral/poster
 deduplication, abstract-only matches, biology exclusions, README fuzzy matching,
 shared catalog links, URL aliases, and visible failure reports.
+
+## NeurIPS 2026 accepted-paper snapshot
+
+The 2026 import uses the official [accepted-presentation export](https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json)
+and [abstract export](https://neurips.cc/static/virtual/data/neurips-2026-abstracts.json).
+At import, the proceedings archive listed editions through 2025. Membership for
+2026 therefore comes from the public conference presentation catalog. Records
+across Sydney, Atlanta, and Paris are deduplicated by normalized full title.
+The source contains 9,275 presentation rows and 9,108 unique titles, all with
+abstracts. Repeated titles had no conflicting nonempty paper links. Export
+pagination and declared row counts are validated. An independent accepted-paper
+total has yet to be reconciled with this snapshot.
+
+The retained tracks comprise 7,892 main, 970 evaluations and datasets, 137
+position, 87 journal-to-conference, 16 MLRC, and 6 Bridging the Future titles.
+The full catalog preserves these track boundaries. The README adds 308 reviewed
+medical papers from the main, evaluations and datasets, and position tracks,
+with short summaries. Broad and abstract-only screening items remain available
+in the review queue, so medical curation completeness remains unverified.
+
+The committed files in [`data/neurips2026/`](../data/neurips2026/) support later
+analysis from a fresh checkout.
+
+- `papers.jsonl.gz` contains every unique catalog paper, including titles,
+  authors, full available abstracts, tracks, official links, alternate links,
+  and provenance. Each line follows the existing `Paper.to_dict()` schema.
+- `medical_papers.csv` contains the 308 reviewed medical entries with derived
+  domain and method labels, using the existing research topic rules.
+- `manifest.json` records track counts, source timestamps and hashes, coverage
+  limitations, and checksums for the reusable files.
+
+Read the complete snapshot directly in Python.
+
+```python
+import gzip
+import json
+
+with gzip.open("data/neurips2026/papers.jsonl.gz", "rt", encoding="utf-8") as handle:
+    papers = [json.loads(line) for line in handle]
+```
+
+To refresh the import into an existing local index and rebuild the snapshot,
+run the following commands. `--append` replaces the requested editions while
+retaining earlier editions. A failed requested edition cancels the append
+before the existing outputs are written. Only NeurIPS supports the explicit
+2026 year option currently. The default crawl remains 2023–2025.
+
+```sh
+python scripts/index_papers.py --venues NeurIPS --years 2026 --append --refresh
+python scripts/apply_curation.py
+python scripts/index_papers.py --rescreen --offline
+python scripts/export_edition.py --venue NeurIPS --year 2026 --output data/neurips2026
+python scripts/build_site.py
+```
+
+The published research studies keep their 2023–2025 comparison window. The site
+loads the additional medical CSV into its searchable catalog and 2026 browse
+page. Future 2026 trend studies need corresponding conference coverage and
+explicit denominator choices.

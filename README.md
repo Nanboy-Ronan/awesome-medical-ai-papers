@@ -2,7 +2,9 @@
 
 > A curated list of medical AI, healthcare AI, and medical imaging papers published at top CS/AI conferences: **CVPR, NeurIPS, ICLR, ICML, ICCV, ECCV, ACL, EMNLP, NAACL, AAAI, KDD**, and more.
 
-Covers **2023–2025**. Organized by conference publication year, which may differ from the arXiv submission year. Contributions welcome — see [Contributing](#contributing).
+Covers **2023–2025**, plus **NeurIPS 2026** accepted papers. Organized by conference publication year, which may differ from the arXiv submission year. Contributions welcome — see [Contributing](#contributing).
+
+NeurIPS 2026 adds **308 reviewed medical papers** from the [official accepted-paper listing](https://neurips.cc/virtual/2026/papers.html). The [complete 9,108-paper catalog](data/neurips2026/papers.jsonl.gz) includes authors, abstracts, tracks, and source links for later analysis. See [coverage and reuse](docs/indexing.md#neurips-2026-accepted-paper-snapshot).
 
 [Browse papers](#cvpr) · [Problem-discovery reading guide](reports/science/README.md) · [Research and open data](reports/analysis/README.md) · [中文研究摘要](docs/research-summary.zh-CN.md) · [Searchable catalog](https://nanboy-ronan.github.io/awesome-medical-ai-papers/#catalog)
 
@@ -15,19 +17,19 @@ For agentic systems in medical imaging, see the companion list [Awesome Medical 
 ---
 
 <!-- curated-counts:start -->
-**1,430 papers** across 2023–2025. Entries use official proceedings titles and conference publication years. See the [curation ledger](data/curation.json), [metadata corrections](docs/metadata-audit.md), and [remaining review queue](reports/candidates.md).
+**1,738 papers** across 2023–2026. Entries use official proceedings or accepted-paper titles and conference years. See the [curation ledger](data/curation.json), [metadata corrections](docs/metadata-audit.md), and [remaining review queue](reports/candidates.md).
 
-| Conference | 2023 | 2024 | 2025 | Total |
-|---|---:|---:|---:|---:|
-| CVPR | 43 | 77 | 89 | 209 |
-| NeurIPS | 57 | 98 | 161 | 316 |
-| ICML | 10 | 24 | 52 | 86 |
-| ICLR | 13 | 24 | 52 | 89 |
-| ICCV / ECCV | 40 | 69 | 86 | 195 |
-| ACL / EMNLP | 51 | 51 | 95 | 197 |
-| NAACL | 0 | 17 | 19 | 36 |
-| AAAI | 49 | 68 | 124 | 241 |
-| KDD | 19 | 15 | 27 | 61 |
+| Conference | 2023 | 2024 | 2025 | 2026 | Total |
+|---|---:|---:|---:|---:|---:|
+| CVPR | 43 | 77 | 89 | 0 | 209 |
+| NeurIPS | 57 | 98 | 161 | 308 | 624 |
+| ICML | 10 | 24 | 52 | 0 | 86 |
+| ICLR | 13 | 24 | 52 | 0 | 89 |
+| ICCV / ECCV | 40 | 69 | 86 | 0 | 195 |
+| ACL / EMNLP | 51 | 51 | 95 | 0 | 197 |
+| NAACL | 0 | 17 | 19 | 0 | 36 |
+| AAAI | 49 | 68 | 124 | 0 | 241 |
+| KDD | 19 | 15 | 27 | 0 | 61 |
 
 Counts describe this curated list, not all relevant papers in each proceedings. Datasets, benchmarks, and special tracks are labeled when applicable; workshops, doctoral/student abstracts, and pure molecular/genomics work are outside the current scope.
 <!-- curated-counts:end -->
@@ -374,6 +376,339 @@ Publication share and submission acceptance rate have different denominators. Se
 ---
 
 ## NeurIPS
+
+### NeurIPS 2026
+
+#### 🔬 Medical Imaging & Segmentation
+
+- **[Anatomy-aware Spatio-Temporal Modeling for Echocardiography Segmentation](https://openreview.net/forum?id=2TtThaZ1Ks)** — Models anatomy and temporal information for echocardiography segmentation.
+- **[Anatomy-Preserving Unpaired Medical Image Translation via Shared Latent Anchoring](https://openreview.net/forum?id=AC5Xd25rUC)** — Anchors shared latent representations for anatomy-preserving medical image translation.
+- **[A Scientific Claim Stability Framework for Evaluating MRI Morphometry Pipelines](https://openreview.net/forum?id=WgIesR9ByR)** — Evaluates the stability of scientific claims across MRI morphometry pipelines. *[Evaluations and Datasets]*
+- **[A Steerable Deep Network for Model-Free Diffusion MRI Registration](https://openreview.net/forum?id=16OdjrftpZ)** — Uses steerable networks for model-free diffusion MRI registration.
+- **[Augmented Equivariant Mesh Networks for Anatomical Segmentation](https://openreview.net/forum?id=NHNCBuH2mF)** — Segments anatomical meshes with equivariant neural networks.
+- **[A World Model of Radiologist Reading for Medical Image Representation Learning](https://openreview.net/forum?id=DJzM2q9amM)** — Models radiologist reading behavior for medical image representation learning.
+- **[BAPM: Boundary-Aware Prompt Mining for Training-Free Few-Shot Medical Image Segmentation](https://openreview.net/forum?id=8jdITJxUI9)** — Mines boundary-aware prompts for few-shot medical segmentation.
+- **[Beyond Stabilization: Dual-EMA Teachers for Global–Local Semantic Learning in Semi-Supervised Medical Image Segmentation](https://openreview.net/forum?id=KcwJaRLHaj)** — Uses dual EMA teachers for global and local consistency in semi-supervised medical segmentation.
+- **[CardioLens: Revealing the Clinical Reality Gap of MLLMs via Multi-Sequence Cardiac MRI Evaluations](https://openreview.net/forum?id=AtO6HYwYrW)** — Evaluates medical multimodal models on multi-sequence cardiac MRI. *[Evaluations and Datasets]*
+- **[Coarse-to-Fine 3D MRI Reconstruction via Resolution-Agnostic Neural Operators](https://openreview.net/forum?id=WcGVLtalaf)** — Reconstructs 3D MRI with resolution-independent neural operators.
+- **[Coherent Hierarchical Multi-Label Learning to Defer for Medical Imaging](https://openreview.net/forum?id=pH5jlmaXga)** — Learns hierarchical multi-label deferral policies for medical imaging.
+- **[CT-Lesion: A Multi-Region CT Dataset for Co-existing Lesion Segmentation and Detection](https://openreview.net/forum?id=7utEDwCdTe)** — Provides multi-region CT data for co-existing lesion segmentation and detection. *[Evaluations and Datasets]*
+- **[CycleSpectra: Cyclic Motion Spectra for Phase-Queryable 4D Cardiac Reconstruction](https://openreview.net/forum?id=R6WdWujy5S)** — Reconstructs phase-queryable 4D cardiac motion with cyclic spectra.
+- **[Dataset Collections: Challenges of Large-Scale Data Aggregation in 3D Medical Image Datasets](https://openreview.net/forum?id=pv8FxEsBFY)** — Studies aggregation challenges in large-scale 3D medical imaging datasets. *[Evaluations and Datasets]*
+- **[Different Models, Shared Failures: Auditing Frozen-Encoder Pools for Medical Segmentation](https://openreview.net/forum?id=sgt45cOBtI)** — Audits shared segmentation failures across pretrained medical encoder pools. *[Evaluations and Datasets]*
+- **[Dynamic Representation Modeling for Federated Medical Image Domain Generalization](https://openreview.net/forum?id=CPjD7nRUf2)** — Models dynamic representations for federated medical image domain generalization.
+- **[Entropy Minimization without Model Collapse: Mitigating Prediction Bias in Medical Imaging](https://openreview.net/forum?id=n0LfI4MJNe)** — Reduces prediction bias during entropy-minimization adaptation for medical imaging.
+- **[Extremely Sparse-View Computed Tomography from 2D Projections via Pose-Aware Diffusion Priors](https://openreview.net/forum?id=HvYYOiRYrE)** — Reconstructs sparse-view CT using pose-aware diffusion priors.
+- **[FOCUS: Benchmarking Retinal Model Generalization from Foundation Vision Encoders to Multimodal LLMs](https://openreview.net/forum?id=3SJrwmXFOD)** — Evaluates retinal model generalization across vision encoders and multimodal models. *[Evaluations and Datasets]*
+- **[Fourier Contour Learning for Efficient and Traceable Cardiac MRI Quantification](https://openreview.net/forum?id=LI2SkSGEGQ)** — Uses Fourier contours for cardiac MRI quantification.
+- **[Fractal-G: Topology-Aware Heterogeneous Graphs for Medical Image Segmentation](https://openreview.net/forum?id=WrIli56RIP)** — Uses topology-aware heterogeneous graphs for medical image segmentation.
+- **[GRAPE: Graph-Augmented Prototype Explanations for Interactive Medical Image Diagnosis](https://openreview.net/forum?id=lMhOWbjimZ)** — Produces graph-augmented prototype explanations for medical image diagnosis.
+- **[Hyperbolic Concept Embedding Models for Interpretable Medical Image Diagnosis](https://openreview.net/forum?id=iXV1pqk7ar)** — Uses hyperbolic concept representations for interpretable medical image diagnosis.
+- **[Knowledge Transfer Scaling Laws for 3D Medical Imaging](https://openreview.net/forum?id=mLgd1pC49X)** — Studies knowledge-transfer scaling in 3D medical imaging.
+- **[MedFlowSeg: Flow Matching for Medical Image Segmentation with Frequency-Aware Attention](https://openreview.net/forum?id=bf3XH3GbLU)** — Uses flow matching with frequency-aware attention for medical segmentation.
+- **[MiCo: Microstructure-Consistent Flow Matching for Diffusion MRI Angular Super-Resolution](https://openreview.net/forum?id=tty64RLmO2)** — Uses flow matching for angular super-resolution in diffusion MRI.
+- **[MID: Mask-Image Distributional Divergence for Evaluating Medical Image Segmentation](https://openreview.net/forum?id=Oxe8M9Grah)** — Evaluates medical segmentation through mask-image distribution divergence.
+- **[MosaicMRI: A Diverse Dataset and Benchmark for Raw Musculoskeletal MRI](https://openreview.net/forum?id=2w0L3gwZS7)** — Provides raw musculoskeletal MRI data and benchmarks. *[Evaluations and Datasets]*
+- **[Not All Spines Are Created Equal: How CT Segmenters Fail on Lumbosacral Transitional Vertebrae](https://openreview.net/forum?id=D8yRWDAGQF)** — Evaluates CT spine segmentation failures on transitional vertebrae. *[Evaluations and Datasets]*
+- **[Parametric Meets Non-parametric: Bridging Dual Prediction Spaces for Semi-supervised Medical Image Segmentation](https://openreview.net/forum?id=Txi4PjNfS3)** — Combines parametric and nonparametric predictions for semi-supervised medical segmentation.
+- **[Prior as Geometry, Not Generator: Weak-Diffusion Test-Time Reconstruction for Dynamic MRI](https://openreview.net/forum?id=UbC0NrVCfU)** — Uses weak diffusion priors for test-time dynamic MRI reconstruction.
+- **[Progressive Signal Calibration for Medical Image Segmentation: Diagnosing and Correcting Structural Misalignment in Training Signals](https://openreview.net/forum?id=lClsEZgoUW)** — Calibrates training signals to reduce structural errors in medical segmentation.
+- **[RAM-H1200: A Unified Evaluation and Dataset on Hand Radiographs for Rheumatoid Arthritis](https://openreview.net/forum?id=XXly8RrusQ)** — Provides hand radiographs for rheumatoid arthritis evaluation. *[Evaluations and Datasets]*
+- **[Region-Normalized DPO for Medical Image Segmentation](https://openreview.net/forum?id=L4rTdhTV8w)** — Applies region-normalized preference optimization to medical image segmentation.
+- **[Reinforcement learning enhanced flow matching for reference-based tumor generation on unpaired CT images](https://openreview.net/forum?id=zSCkPewf7l)** — Uses reinforcement learning and flow matching for reference-based CT tumor generation.
+- **[Reporting Practice Matters: The Impact of Reference Choice on Chest X-ray Report Evaluation](https://openreview.net/forum?id=vocvkC0AxO)** — Studies how reference reports affect chest X-ray report evaluation. *[Evaluations and Datasets]*
+- **[ResFusion: Medical Image Fusion Driven by Implicit-Forward Diffusion and Time-aware Joint Optimization](https://openreview.net/forum?id=W44dmCYl89)** — Combines implicit diffusion and temporal optimization for medical image fusion.
+- **[Rethinking CT Synthesis through Semantics-Structure Alignment](https://openreview.net/forum?id=8cb59z0dK9)** — Aligns tissue intensity semantics and anatomical structure in CT synthesis.
+- **[SOAR: Semantic Organ-Aware Pretraining for 3D CT Image Understanding](https://openreview.net/forum?id=xwakWJUI55)** — Pretrains 3D CT representations with semantic organ awareness.
+- **[Structure and Semantic-Guided Closed-Loop Medical Image Anomaly Detection via Multi-Agent Collaboration](https://openreview.net/forum?id=LplVYRTK4x)** — Coordinates agents for medical image anomaly detection using structural and semantic guidance.
+- **[Temporal Island Sparse Autoencoders for Interpreting Clinical Time-Series Models](https://openreview.net/forum?id=WSgYALKmGw)** — Interprets clinical time-series models with temporal sparse autoencoders.
+- **[Text-Guided Medical Image Segmentation via Residual Aggregation and Dense Alignment Representations](https://openreview.net/forum?id=lGn1IwkkDz)** — Aligns text and dense visual representations for medical segmentation.
+- **[Tokenizer-Generator Coupling in Medical Image Generation](https://openreview.net/forum?id=xImy5OosQz)** — Studies tokenizer and generator coupling in medical image generation.
+- **[TRiST: Topology-Reinforced Swin Transformer for Medical Image Analysis](https://openreview.net/forum?id=AcOoZ44WpN)** — Uses topology-aware Swin representations for medical image analysis.
+- **[UltraVoxelGS: Voxel-First Feed-Forward Gaussian Splatting for 3D Ultrasound Reconstruction](https://openreview.net/forum?id=Jo1hZK6YQ8)** — Reconstructs 3D ultrasound with voxel-first Gaussian splatting.
+- **[Uncertainty Estimation for Pretrained Medical Image Registration Models via Transformation Equivariance](https://openreview.net/forum?id=vcFcWZeEEC)** — Estimates registration uncertainty through transformation equivariance.
+- **[UniPro: Unified Multi-Mode Medical Image Segmentation from 2D Images to 3D Volumes via Propagation](https://openreview.net/forum?id=BtMBnJkdbp)** — Propagates segmentation across 2D medical images and 3D volumes.
+- **[What, Where, and Boundary: Hierarchical Cognitive Decomposition for Echocardiography Video Segmentation](https://openreview.net/forum?id=Zpjtkfd60y)** — Decomposes echocardiography video segmentation into object, location, and boundary reasoning.
+- **[Where to Look Matters: Rethinking Sub-Volume Sampling in 3D Medical Self-supervised Learning](https://openreview.net/forum?id=gPf82LsVMO)** — Examines subvolume sampling in self-supervised 3D medical imaging.
+
+#### 🧫 Computational Pathology & Microscopy
+
+- **[BigCell: Generating Gigapixel Whole-Slide Images](https://openreview.net/forum?id=OyI7kjl92B)** — Generates gigapixel whole-slide images.
+- **[Biological Graph Priors for Representation Learning in Cellular Microscopy](https://openreview.net/forum?id=dgCUPMyqg5)** — Uses biological graph priors to learn cellular microscopy representations.
+- **[BioMicroAgents: A Co-evolutionary Multi-Agent Framework for High-Fidelity Biomicroscopy Imaging](https://openreview.net/forum?id=2IBxEPvy2X)** — Coordinates agents for biomicroscopy enhancement and virtual staining.
+- **[BrainEM: A Large-Scale and Diverse Benchmark for EM Neuron Segmentation in Connectomics](https://openreview.net/forum?id=juzLIwAl0Y)** — Benchmarks neuron segmentation in electron microscopy connectomics. *[Evaluations and Datasets]*
+- **[CD-RCM: Generalizable Continuous-Depth Novel View Synthesis for Reflectance Confocal Microscopy](https://openreview.net/forum?id=0WaapzByGt)** — Synthesizes confocal microscopy views across continuous imaging depths.
+- **[CORAL: A Benchmark for Structure-aware and Brain-wide Neuron Reconstruction in Light Microscopy](https://openreview.net/forum?id=LFD4mDTd1s)** — Benchmarks neuron reconstruction in light microscopy across brain structures. *[Evaluations and Datasets]*
+- **[DARE: Dual-Level Adversarial Learning with Domain-Aware Regularization for Whole Slide Image Classification](https://openreview.net/forum?id=Eh2LNe24lx)** — Uses adversarial learning and domain-aware regularization for whole-slide classification.
+- **[MicroWorld: Empowering Multimodal Large Language Models to Bridge the Microscopic Domain Gap with Multimodal Attributed Property Graph](https://openreview.net/forum?id=aHiI7r5RIJ)** — Connects microscopic image domains with multimodal property graphs.
+- **[Modeling Whole-Slide Images as Dynamic Tumor Microenvironment Fields](https://openreview.net/forum?id=nVZ10zYT13)** — Represents whole-slide images as dynamic tumor microenvironment fields.
+- **[MorphoHELM: A Comprehensive Benchmark for Evaluating Representations for Microscopy-Based Morphology Assays](https://openreview.net/forum?id=Lw6zDn55qc)** — Evaluates microscopy representations for morphological assays. *[Evaluations and Datasets]*
+- **[Nonparametric Distribution Matching for Self-Supervised Whole-Slide Image Condensation](https://openreview.net/forum?id=Ml03ueObjM)** — Condenses whole-slide images through self-supervised distribution matching.
+- **[PathNavigate: A Training-Free Pathology Agent with Surprise-Guided Scan and Shared Slide Memory for Whole-Slide VQA](https://openreview.net/forum?id=FIFc5S0Khq)** — Uses guided scanning and shared slide memory for whole-slide question answering.
+- **[PHOEBI: An Open-World Benchmark for Multi-Label Bacterial Identification in Phase-Contrast Microscopy](https://openreview.net/forum?id=6cpui5CQW9)** — Benchmarks bacterial identification in phase-contrast microscopy. *[Evaluations and Datasets]*
+- **[STREAM: Stochastic Riemannian Flow Matching with Anisotropic Decoder for Digital Histopathology Image Generation](https://openreview.net/forum?id=pP7kJXjPeY)** — Generates histopathology images with stochastic Riemannian flow matching.
+- **[WsiSSM: A Weakly Supervised Subset-Matching Framework for Unified Classification and Segmentation of Histopathology Whole Slide Images](https://openreview.net/forum?id=VQWwM5ssWe)** — Matches weakly supervised subsets for whole-slide classification and segmentation.
+
+#### 🤖 Foundation Models & Vision-Language
+
+- **[Anatomy-Activated Mixture-of-Experts for 3D Medical Vision-Language Pre-training](https://openreview.net/forum?id=cOJs7gDYiz)** — Uses anatomy-activated experts for 3D medical vision-language pretraining.
+- **[Anchoring LLM-based Chest X-ray Report Generation via Diffusion Language Planning](https://openreview.net/forum?id=u78842hqLu)** — Plans chest X-ray reports through diffusion language modeling.
+- **[ASSET: Acquisition-Sensitive Subspace Estimation for Test-Time Adaptation of Medical VLMs](https://openreview.net/forum?id=OZI1vf23wm)** — Adapts medical vision-language models through acquisition-sensitive subspaces.
+- **[Beyond ViT Tokens: Masked-Diffusion Pretrained Convolutional Pathology Foundation Model for Cell-Level Dense Prediction](https://openreview.net/forum?id=u0riwBjIls)** — Pretrains convolutional pathology models through masked diffusion for dense cell prediction.
+- **[CODA: Cohort- and Drift-aware Foundation Model for Multimodal Clinical Reasoning](https://openreview.net/forum?id=opvU1rQLrM)** — Models cohort variation and drift in multimodal clinical reasoning.
+- **[CRAFT: Causal Responsibility and Failure Tracing in Medical Vision Language Models](https://openreview.net/forum?id=ltg40TysQ2)** — Traces causal responsibility for errors in medical vision-language models.
+- **[DDx-TRACE: A Benchmark for Medical Diagnostic Trajectories in VLMs](https://openreview.net/forum?id=JBTAcOAyaB)** — Benchmarks medical diagnostic trajectories in vision-language models. *[Evaluations and Datasets]*
+- **[Do Pathology Foundation Models Encode Disease Progression? A Pseudotime Analysis of Visual Representations](https://openreview.net/forum?id=dCbetXpnpa)** — Studies whether pathology foundation models represent disease progression.
+- **[EasyLens: A Training-Free Plug-and-Play Subtle-Lesion Representation Amplifier for Medical Vision-Language Models](https://openreview.net/forum?id=a6hNtJbbEt)** — Amplifies subtle lesion representations in medical vision-language models.
+- **[Echo-SAM: Zero-Shot Learning of Unseen Structures via Medical Knowledge Graph Grounding](https://openreview.net/forum?id=RNvUsEyQua)** — Grounds zero-shot segmentation of unseen structures in medical knowledge graphs.
+- **[FinAl: Fine-grained Alignment for Detail-Preserving Medical Vision-Language Pretraining](https://openreview.net/forum?id=VBJAawjSql)** — Preserves fine-grained details in medical vision-language pretraining.
+- **[Glance Before You Tell: Anomaly-Guided 3D Radiology Report Generation with Heat-Conduction Slice Encoders](https://openreview.net/forum?id=p124P8VSQH)** — Generates 3D radiology reports with anomaly-guided slice encoding.
+- **[GLINT: Sparsely Gated Vision-Language Alignment for Fine-Grained Radiology Representations](https://openreview.net/forum?id=GLHgQkefOp)** — Aligns fine-grained radiology representations with gated vision-language modeling.
+- **[GlucoFM: A Dual-Stream Foundation Model for Continuous Glucose Monitoring](https://openreview.net/forum?id=SxWZ7KJ3KP)** — Models continuous glucose monitoring data with a dual-stream foundation model.
+- **[GlucoFM-Bench: Benchmarking Time-Series Foundation Models for Blood Glucose Forecasting](https://openreview.net/forum?id=KNGzZNVPZk)** — Benchmarks time-series foundation models for glucose forecasting. *[Evaluations and Datasets]*
+- **[HandXFM: Semantic-Structural Distillation for Hand Radiograph Foundation Models](https://openreview.net/forum?id=fKr07Pdg6F)** — Distills semantic and structural information for hand-radiograph foundation models.
+- **[JMed48k: A Multi-Profession Japanese Medical Licensing Benchmark for Vision-Language Model Evaluation](https://openreview.net/forum?id=pFkWhEmt1A)** — Benchmarks medical vision-language models on Japanese professional licensing tasks. *[Evaluations and Datasets]*
+- **[Look Before You Leap: Self-Evolving Clinical Reasoning with Psychometric Preference Optimization for Radiology Report Generation](https://openreview.net/forum?id=GmZxHeBKTq)** — Optimizes radiology report reasoning through psychometric preferences.
+- **[MedVIGIL: Evaluating Trustworthy Medical VLMs Under Broken Visual Evidence](https://openreview.net/forum?id=VSlJ79obBe)** — Tests medical vision-language models under disrupted visual evidence. *[Evaluations and Datasets]*
+- **[MedVIGOR: Visual Evidence Internalization for Observation-Driven Reasoning in Medical VLMs](https://openreview.net/forum?id=jlwCHX9Sxe)** — Internalizes visual evidence for medical vision-language reasoning.
+- **[Multimodal LLMs Outperform Pathology Foundation Models in Cross-Domain Histological Similarity](https://openreview.net/forum?id=UoTlhoFibt)** — Compares multimodal and pathology foundation models for cross-domain histological similarity.
+- **[NeuroNTP - A Generalizable Multimodal Foundation Model for Epilepsy](https://openreview.net/forum?id=seM8LkgKy6)** — Models epilepsy with a multimodal foundation model.
+- **[NeuroRVQ: Multi-Scale Biosignal Tokenization for Generative Foundation Models](https://openreview.net/forum?id=oOiBcvA4rm)** — Tokenizes biosignals at multiple scales for generative modeling.
+- **[One Loss to Rule Them All: Marked Time-to-Event for Structured EHR Foundation Models](https://openreview.net/forum?id=lNy0GEHZYE)** — Pretrains structured EHR models through marked time-to-event prediction.
+- **[OpenMedReason: Scientific Reasoning Supervision for Medical Vision–Language Models](https://openreview.net/forum?id=AL9VdVsiIT)** — Provides scientific reasoning supervision for medical vision-language models. *[Evaluations and Datasets]*
+- **[PathView-Bench: Can Multimodal Large Language Models Achieve Fine-grained Multiscale Understanding of Pathology Images?](https://openreview.net/forum?id=gZJHNK7GHw)** — Evaluates fine-grained, multiscale pathology understanding in multimodal models. *[Evaluations and Datasets]*
+- **[Positive-Unlabeled Preference Optimization For Chest X-ray Report Generation](https://openreview.net/forum?id=Aecnz8LJjt)** — Uses positive-unlabeled preference optimization for chest X-ray report generation.
+- **[RadOmni: Advancing Foundation Model for Non-contrast CT with Omni Radiology Knowledge](https://openreview.net/forum?id=poblb4YHlr)** — Integrates radiology knowledge into non-contrast CT foundation modeling.
+- **[REFORM-3D: A Representation-Centric Evaluation Framework for 3D Medical Vision Foundation Models](https://openreview.net/forum?id=G0jVZhQ2NL)** — Evaluates representations learned by 3D medical vision foundation models. *[Evaluations and Datasets]*
+- **[Rethinking Visual Attribution for Chest X-ray Reasoning in Large Vision Language Models](https://openreview.net/forum?id=YoNjeiTDbj)** — Examines visual attribution in chest X-ray reasoning by vision-language models.
+- **[Revitalizing Medical Time Series with Vision-Informed Retrieval: A Vision-Language Perspective](https://openreview.net/forum?id=KUlrtLsdT8)** — Uses vision-informed retrieval to model medical time series.
+- **[Scaling Generative Foundation Models for Chest Radiography with Rectified Flow Transformers](https://openreview.net/forum?id=GDtwvgMFLg)** — Scales chest-radiograph generation with rectified-flow transformers.
+- **[ScreenShot: A Foundation Model for Few-Shot Combination Drug Screening](https://openreview.net/forum?id=f1jlqYKqL6)** — Studies pretrained models for few-shot combination-drug screening.
+- **[Selective Answering for Medical VQA via Parallel Independent Claim Verification](https://openreview.net/forum?id=jPgQvPpJTX)** — Verifies individual claims to support selective answering in medical VQA.
+- **[SliceWorld: A Predictive and Controllable World-State Model for CT Report Generation](https://openreview.net/forum?id=jsUEiC09mt)** — Uses a controllable predictive world model for CT report generation.
+- **[Source-Causal Control of Historical Context in Longitudinal Radiology Report Generation](https://openreview.net/forum?id=GHvYdC6tmg)** — Controls historical context in longitudinal radiology report generation.
+- **[SynTeX-FL: Cross-Modal Text Transfer in Federated Learning for Medical Visual Question Answering](https://openreview.net/forum?id=T36NgpIPiT)** — Transfers text knowledge across federated medical visual question-answering models.
+- **[TACT-KV: Tri-Axis Cosine Transform for Compressing Volumetric KV Caches in Medical VLMs](https://openreview.net/forum?id=OU6bVNsqd3)** — Compresses volumetric key-value caches in medical vision-language models.
+- **[Urgency-Aware Autoregressive VLMs for Unanticipated Healthcare Occurrences](https://openreview.net/forum?id=oZu1lEHGvj)** — Models unexpected healthcare events with urgency-aware vision-language generation.
+- **[When Medical VLMs Stop Understanding: MedTEC-Bench for Probing Semantic Specificity](https://openreview.net/forum?id=MOBI3rF3Rq)** — Probes semantic specificity in medical vision-language models. *[Evaluations and Datasets]*
+
+#### 📋 Clinical NLP, EHR & Healthcare
+
+- **[AdaPCLA: Curriculum Prior Internalization For Long-Tailed Longitudinal EHR Generation](https://openreview.net/forum?id=jdm8WK08ec)** — Generates longitudinal EHRs with curriculum-based prior learning for rare cases.
+- **[Aegis: Generative Gradient Masking for Privacy-Preserving Medical Federated Learning](https://openreview.net/forum?id=vUlQnQztWO)** — Masks gradients for privacy-preserving medical federated learning.
+- **[Aligning LLMs with Biomedical Knowledge using Balanced Fine-Tuning](https://openreview.net/forum?id=p2HWge7bRt)** — Fine-tunes language models with balanced biomedical knowledge supervision.
+- **[Alignment Is Not Enough for Safe Medical LLM Evaluation](https://openreview.net/forum?id=Tju86JH3mo)** — Examines safety evaluation requirements for medical language models. *[Position Paper]*
+- **[A Multimodal Benchmark for Evaluating Cause-of-Death Inference Using Child Health and Mortality Data](https://openreview.net/forum?id=8qRMs3zaOJ)** — Benchmarks multimodal inference of child mortality causes. *[Evaluations and Datasets]*
+- **[A Stratified Multi-Rater Evaluation of LLM-Based Virtual Standardized Patients with a Deployed Data-Generation Platform](https://openreview.net/forum?id=fjTeGWnkN6)** — Evaluates LLM-based standardized patients with multiple raters. *[Evaluations and Datasets]*
+- **[BenchRep-T: A Systematic Evaluation of T-Cell Repertoire-Based Disease Diagnostics](https://openreview.net/forum?id=EvaVcjvUjx)** — Evaluates disease diagnosis from T-cell receptor repertoires across cohorts. *[Evaluations and Datasets]*
+- **[Beyond Sparse Captions: Aligning Slide-Level Text and Patch-Level Vision in Pathology](https://openreview.net/forum?id=nd95WRs4xs)** — Aligns slide-level text with patch-level pathology representations.
+- **[Biomedical Acquisition-induced Style Shifts as Mixture Shifts: Style-aware Mixture-of-Experts Multimodal Prompt Learning](https://openreview.net/forum?id=TRuGgl9w1X)** — Adapts biomedical models to acquisition-related style shifts using mixtures of experts.
+- **[BioXArena: Benchmarking LLM Agents on Multi-Modal Biomedical Machine Learning Tasks](https://openreview.net/forum?id=uFVrUm3zfO)** — Benchmarks agents on multimodal biomedical machine-learning tasks. *[Evaluations and Datasets]*
+- **[Bridging the Modality Bottleneck in Pathology MIL through Molecularly Guided Feature Adaptation](https://openreview.net/forum?id=g5hLIE5clP)** — Adapts pathology features using molecular guidance for multiple-instance learning.
+- **[C3VD-DEFCOL: A Deformable Colonoscopy Dataset with Time-Resolved 3D Ground Truth and Realistic Appearance](https://openreview.net/forum?id=g3SVRBCoiA)** — Provides deformable colonoscopy data with time-resolved 3D ground truth. *[Evaluations and Datasets]*
+- **[Calibrating Agentic LLMs for Clinical Prediction](https://openreview.net/forum?id=sTj2ZkCskP)** — Calibrates clinical predictions made by agentic language models.
+- **[Can AI Agents Synthesize Scientific Conclusions in Health?](https://openreview.net/forum?id=mWOGkdnMZp)** — Evaluates agents on scientific conclusion synthesis in health research. *[Evaluations and Datasets]*
+- **[CasePlay: Self-Play Reinforcement Learning from Case Reports for Medical Reasoning](https://openreview.net/forum?id=Nx6gxXwb7V)** — Trains medical reasoning through self-play on clinical case reports.
+- **[ChanSFormer: A Channel Agnostic Vision Transformer for Multi-Channel Cell Painting Images](https://openreview.net/forum?id=ov9pIIpqw4)** — Models heterogeneous channels in cell-painting images with channel-agnostic attention.
+- **[$\chi$-Bench: Can AI Agents Automate End-to-End, Long-Horizon, Policy-Rich Healthcare Workflows?](https://openreview.net/forum?id=UgC5P05iuV)** — Benchmarks long-horizon healthcare agents on policy-constrained workflows. *[Evaluations and Datasets]*
+- **[Cite What You Explore: Budget-Aware LLM Reasoning over Medical KGs with Verifiable Evidence](https://openreview.net/forum?id=HKqJQcqfEb)** — Grounds medical knowledge-graph reasoning in verifiable evidence under retrieval budgets.
+- **[ClinMAS: A Knowledge-Grounded Multi-Agent Simulation Framework for Evaluating Clinical Reasoning in LLMs](https://openreview.net/forum?id=kxtifbesla)** — Simulates knowledge-grounded clinical reasoning with multiple agents. *[Evaluations and Datasets]*
+- **[ClinStab: Stability-Oriented Learning for Medical Time Series via Dual-Stream Alignment](https://openreview.net/forum?id=pLj36IwQSC)** — Aligns dual streams for stable medical time-series learning.
+- **[CLR-voyance : Reinforcing Open-Ended Reasoning for Inpatient Clinical Decision Support with Outcome-Aware Rubrics](https://openreview.net/forum?id=gFCYsqy2Py)** — Reinforces inpatient reasoning with outcome-aware clinical rubrics.
+- **[CoE-Agent: Co-Evolving Patient-Doctor Agents via Interactive Policy Graph Optimization for Clinical Decision Making](https://openreview.net/forum?id=8YLhu314Jr)** — Co-evolves patient and doctor agents for clinical decision making.
+- **[ColdDDI: Evaluating Knowledge Utilization in Cold-Start Drug-Drug Interaction Prediction](https://openreview.net/forum?id=zbG2HOGCGH)** — Evaluates drug-interaction prediction under cold-start conditions. *[Evaluations and Datasets]*
+- **[CoMMa: Contribution-Aware Medical Multi-Agents for Decentralized Oncology Decision Support](https://openreview.net/forum?id=M1eBc5lFuT)** — Models agent contributions in decentralized oncology decision support.
+- **[Communication-Efficient Federated Learning of Latent Patient Representations from Multi-Institutional EHRs](https://openreview.net/forum?id=bAy37JhHLo)** — Learns patient representations across institutions with efficient federated communication.
+- **[DBPS: Doob-Bridge Posterior Sampler with Balanced Endpoint-Population Control for Unpaired Neurodegenerative Pathology Transport](https://openreview.net/forum?id=GLIYSpGCJP)** — Models neurodegenerative pathology transport with controlled stochastic bridges.
+- **[Deceptive Grounding: Entity Attribution Failure in Clinical Retrieval-Augmented Generation](https://openreview.net/forum?id=PL3EWYRq36)** — Examines entity attribution failures in clinical retrieval-augmented generation.
+- **[Diagnosing and Repairing Visual Collapse in Compact Medical Multimodal LLMs](https://openreview.net/forum?id=q5FAFDMeZq)** — Diagnoses and repairs visual representation collapse in compact medical multimodal models.
+- **[DiffRisk: Diffusion Representation Learning with Informative Missingness for Health Risk Prediction](https://openreview.net/forum?id=Ys3sg1XgsA)** — Learns diffusion representations for health-risk prediction with informative missingness.
+- **[Discrete Neural Interlingua for Ontology-Agnostic EHR Modeling](https://openreview.net/forum?id=b1dCEA7ccn)** — Models EHRs with discrete representations shared across ontologies.
+- **[DoAtlas-1: A Causal Compilation Paradigm for Clinical AI](https://openreview.net/forum?id=Q7ooeLQ5Xm)** — Compiles causal knowledge for clinical AI reasoning.
+- **[Does Cross-Panel Pretraining Transfer Under Marker Heterogeneity? A Large-Scale Empirical Study in Clinical Flow Cytometry](https://openreview.net/forum?id=IZxWllh1po)** — Evaluates cross-panel transfer of pretrained clinical flow-cytometry representations.
+- **[Do Language Models Share Your Doctor’s Priorities? Measuring Values from Clinical Decisions](https://openreview.net/forum?id=1naLxYHHRs)** — Measures language-model values through clinical decisions.
+- **[Dynamic Context Modeling for Longitudinal Mental Health Monitoring under Distribution Shift](https://openreview.net/forum?id=YFPmKTRY1L)** — Models longitudinal mental health under distribution shift.
+- **[EchoXFlow: A Beamspace Echocardiography Dataset for Cardiac Motion, Flow, and Function](https://openreview.net/forum?id=FRLt06JRGu)** — Provides beamspace echocardiography data for motion, flow, and function modeling. *[Evaluations and Datasets]*
+- **[EHRNote-ChatQA: A Benchmark for Evidence-Grounded Multi-Turn Clinical Question Answering over Longitudinal Discharge Summaries](https://openreview.net/forum?id=J8cq4kNTbz)** — Benchmarks evidence-grounded clinical conversations over longitudinal discharge summaries. *[Evaluations and Datasets]*
+- **[EmoTrack: Clinical-Semantic Modeling for Text-Based Depression Severity Estimation](https://openreview.net/forum?id=RxhWFgA7GC)** — Models clinical semantics for text-based depression severity estimation.
+- **[ER-Reason: A Benchmark Dataset for LLM Clinical Reasoning in the Emergency Room](https://openreview.net/forum?id=tI6dUEC7KR)** — Benchmarks clinical reasoning in emergency-room cases. *[Evaluations and Datasets]*
+- **[Evaluating AI-based Scientific Knowledge Synthesis with Epidemiological Systematic Reviews](https://openreview.net/forum?id=8HqJ3tXDtH)** — Evaluates AI evidence synthesis against epidemiological systematic reviews. *[Evaluations and Datasets]*
+- **[Experience Makes Skillful: Enabling Generalizable Medical Agent Reasoning via Self-Evolving Skill Memory](https://openreview.net/forum?id=i09nlt9B6r)** — Evolves reusable skill memories for medical reasoning agents.
+- **[Focus, Align, and Diffuse: Time-Series-Aware Keyframe Diffusion for Cardiac Dynamic Synthesis from Sparse Observations](https://openreview.net/forum?id=raQ4FzC3ZA)** — Synthesizes dynamic cardiac images from sparse observations using keyframe diffusion.
+- **[HyperNSDE: Personalized Neural SDEs for Joint Static—Longitudinal Clinical Data Generation](https://openreview.net/forum?id=LB1dWNecCT)** — Generates personalized static and longitudinal clinical data with neural SDEs.
+- **[Incentivizing Agentic Retrieval for Disease-Centric Clinical Case Search via Trajectory Memory](https://openreview.net/forum?id=sjtN3Mjrl6)** — Trains retrieval agents for disease-centered clinical case search.
+- **[Incentivizing Medical Vision Capabilities from Large-Scale Multimodal Pre-training](https://openreview.net/forum?id=0BXKsjKlFJ)** — Studies medical visual capabilities gained from large-scale multimodal pretraining.
+- **[Joint Treatment Effect Estimation from Incomplete Healthcare Data: Temporal Causal Normalizing Flows with LLM-driven Evolutionary MNAR Imputation](https://openreview.net/forum?id=eYP8uXiZtE)** — Estimates treatment effects from incomplete healthcare data with causal flows.
+- **[Learning When to Collaborate: Selective Multi-Agent Medical Reasoning via Uncertainty-Aware Routing](https://openreview.net/forum?id=zf8s1ZPTZE)** — Routes medical reasoning tasks among agents using uncertainty estimates.
+- **[Less Evidence, Better Answering: Gain-Aware Minimal Evidence Subset Selection for Medical QA](https://openreview.net/forum?id=PsPjtMRFBs)** — Selects compact evidence subsets for medical question answering.
+- **[M4Bench: Evaluating Procedural Specification for Clinical EHR Derivation Agents](https://openreview.net/forum?id=EgGGRnoyTG)** — Evaluates agents deriving clinical EHR variables from procedural specifications. *[Evaluations and Datasets]*
+- **[Magnetic Resonance Unpaired Image Translation with Pseudometric Schrödinger Bridges](https://openreview.net/forum?id=ROSqb47snS)** — Translates unpaired MR images with pseudometric stochastic bridges.
+- **[MammoGPS: A Benchmark for Visual Grounding, Perception, and Spatial Reasoning in Mammography](https://openreview.net/forum?id=rur6yVHoR5)** — Benchmarks visual grounding and spatial reasoning in mammography. *[Evaluations and Datasets]*
+- **[Med-Agentic: Distilling Agentic Medical Reasoning with Internalized Meta-Capabilities](https://openreview.net/forum?id=OddJPCN8CO)** — Distills agent capabilities into medical reasoning models.
+- **[MedCache: Training-Free Spatially Aware Caching for Accelerated Medical Video Generation](https://openreview.net/forum?id=nJdSfl9uaK)** — Caches spatial information to accelerate medical video generation.
+- **[MedEvoEval: Evaluating Continual Evolution of Doctor Agents through Simulated Clinical Episodes](https://openreview.net/forum?id=Ja5320z9Vi)** — Evaluates doctor-agent evolution through simulated clinical episodes. *[Evaluations and Datasets]*
+- **[MedExAgent: Training LLM Agents to Ask, Examine, and Diagnose in Noisy Clinical Environments](https://openreview.net/forum?id=olngQeJA7J)** — Trains agents to gather examination evidence in noisy clinical environments.
+- **[MedHEB: Benchmarking Medical Embeddings Across Heterogeneous Clinical Evidence](https://openreview.net/forum?id=lB0apeSkIu)** — Evaluates medical embeddings across heterogeneous clinical evidence. *[Evaluations and Datasets]*
+- **[MedHorizon: Towards Long-context Medical Video Understanding in the Wild](https://openreview.net/forum?id=TJgyeENlQ5)** — Benchmarks long-context medical video understanding. *[Evaluations and Datasets]*
+- **[Medical AI Must Be an AI Colleague, Not an Oracle](https://openreview.net/forum?id=yYJYksvTw5)** — Proposes collaborative roles for medical AI in clinical practice. *[Position Paper]*
+- **[Medical LLMs as Medical World Models: Unified Policy-Dynamics Learning with Test-Time Search](https://openreview.net/forum?id=xdOHRMB63r)** — Learns medical policy and dynamics models with test-time search.
+- **[MedIGen: Towards Reliable Medical Illustration Generation via Interleaved Introspective Reasoning](https://openreview.net/forum?id=RyrXhwjZ2I)** — Generates medical illustrations with interleaved reasoning and introspection.
+- **[Medmarks: A Comprehensive Open-Source LLM Benchmark Suite for Medical Tasks](https://openreview.net/forum?id=QnhGNjR3s2)** — Provides a benchmark suite for medical language-model tasks. *[Evaluations and Datasets]*
+- **[MedMemoryBench: Benchmarking Agent Memory in Personalized Healthcare](https://openreview.net/forum?id=iL37bwRpOg)** — Benchmarks agent memory in personalized healthcare. *[Evaluations and Datasets]*
+- **[MedMisBench: Measuring Epistemic Resilience of LLMs Under Misleading Medical Context](https://openreview.net/forum?id=IWp0p0ZBCj)** — Tests medical reasoning resilience under misleading context. *[Evaluations and Datasets]*
+- **[MedOpenClaw and MedFlowBench: Auditing Medical Agents in Full-Study Workflows](https://openreview.net/forum?id=LoRV8GArdJ)** — Audits medical agents on workflows covering complete imaging studies. *[Evaluations and Datasets]*
+- **[MedPsy: State‑of‑the‑Art Small Medical Language Models for Efficient Edge Deployment](https://openreview.net/forum?id=hFZMVwxkFw)** — Develops small medical language models for edge deployment.
+- **[MedVTok: A General-Purpose Medical Visual Tokenizer](https://openreview.net/forum?id=VGTDLvJS3w)** — Tokenizes medical visual data for general-purpose modeling.
+- **[MedZERO: Self-Evolving Agents for Open-Ended Medical Reasoning Through Controlled Knowledge Accumulation](https://openreview.net/forum?id=4etiuttH7Y)** — Evolves medical reasoning agents through controlled knowledge accumulation.
+- **[Mental Health AI Must Move Beyond Diagnostic Prediction and Chat-Based Support: Toward Perspective-Aware, Multisensory Co-Experience](https://openreview.net/forum?id=KrjqjWYl47)** — Argues for perspective-aware, multisensory approaches to mental health AI. *[Position Paper]*
+- **[MIND-DDI: Adaptive Graph-Neural-Symbolic Joint Optimization for Multi-Omics Interpretable Drug-Drug Interaction Prediction](https://openreview.net/forum?id=4AkKfIsmZu)** — Predicts drug interactions through graph-neural-symbolic optimization.
+- **[MindGuard: Guardrail Classifiers for Multi-Turn Mental Health Support](https://openreview.net/forum?id=uMIiizxIrQ)** — Evaluates guardrail classifiers for multi-turn mental health support. *[Evaluations and Datasets]*
+- **[MoBayes: A Modular Bayesian Framework for Separating Reasoning from Language in Conversational Clinical Decision Support](https://openreview.net/forum?id=P9HhmWN3zw)** — Combines Bayesian reasoning and language generation for clinical dialogue support.
+- **[MorphGen: Controllable Cell-Image Generation with Biological Representation Alignment](https://openreview.net/forum?id=SLQ96uBfLV)** — Generates controllable cell images with biological representation alignment.
+- **[Multiscale Microenvironment Vector Space Projection for Uncovering Diverse Pathological Biomarker](https://openreview.net/forum?id=0LsjELSCY9)** — Discovers spatial pathological biomarkers through multiscale tissue microenvironments.
+- **[NPCBench: A Clinical Apprenticeship Benchmark for Guideline-Constrained Care-Pathway Reasoning in Nasopharyngeal Carcinoma](https://openreview.net/forum?id=AVTJEREEah)** — Benchmarks guideline-constrained clinical reasoning for nasopharyngeal carcinoma. *[Evaluations and Datasets]*
+- **[PhysicianBench: Evaluating LLM Agents in Real-World EHR Environments](https://openreview.net/forum?id=4tHKkW6AK0)** — Benchmarks clinical agents in realistic EHR environments. *[Evaluations and Datasets]*
+- **[PortPy.AI: A Benchmark for AI and Optimization in Cancer Radiotherapy Planning](https://openreview.net/forum?id=rZoz5VsSaP)** — Benchmarks AI and optimization for cancer radiotherapy planning. *[Evaluations and Datasets]*
+- **[Prior Text-Informed Gate Attention Framework for Multimodal Psychiatric Disorder Diagnosis](https://openreview.net/forum?id=xCFwXgjyV8)** — Uses text-informed attention for multimodal psychiatric diagnosis.
+- **[ProbMedTOD: A Bayesian Network Guided Task-Oriented Dialogue System for Patient History Taking](https://openreview.net/forum?id=E9x9Hty6Qa)** — Guides patient history-taking dialogue with Bayesian networks.
+- **[Prototype-Aligned Multi-View Graph Learning for EHR Prediction](https://openreview.net/forum?id=wOyvN1QBWX)** — Aligns prototypes across multiple graph views for EHR prediction.
+- **[PsyHospital: A Virtual Environment for Evaluating Psychiatric Clinical Encounters](https://openreview.net/forum?id=ob9sGr7KcP)** — Simulates psychiatric encounters for clinical agent evaluation.
+- **[PULSE: Probabilistic Uncertainty-Aware Longitudinal Simulation for EHR Trajectories](https://openreview.net/forum?id=seIHyi0c7e)** — Simulates longitudinal EHR trajectories with uncertainty modeling.
+- **[Rare Disease Diagnosis Agent with Decoupled Workflows and Knowledge-Driven Self-Evaluation](https://openreview.net/forum?id=Q8qlMNXMvx)** — Uses decoupled workflows and self-evaluation for rare-disease diagnosis.
+- **[RealICU: Do LLM Agents Understand Long-Context ICU Data? A Benchmark Beyond Behavior Imitation](https://openreview.net/forum?id=sXvJmaafJ2)** — Evaluates LLM agents on long-context ICU data. *[Evaluations and Datasets]*
+- **[REAL-MED: Benchmarking LLM Agents on Real-World Medical Tasks](https://openreview.net/forum?id=5cVNXIDXfi)** — Benchmarks agents on real-world medical tasks. *[Evaluations and Datasets]*
+- **[REINS: Learning Inertia-Induced Geometry for Physics-Consistent Motion Representation in Clinical Gait Phenotyping](https://openreview.net/forum?id=6Ku1AhEjKl)** — Learns motion geometry for clinical gait phenotyping.
+- **[Remote Photoplethysmography Based on a Skin Reflection Exponential Model](https://openreview.net/forum?id=t5bnpdRy8p)** — Estimates remote photoplethysmography through a skin-reflection model.
+- **[Rethinking Contrastive Targets in Radiology Language-Image Pretraining](https://openreview.net/forum?id=uRbyMugqG7)** — Examines contrastive learning targets for radiology image-language pretraining.
+- **[Risk-Calibrated Context Selection for Healthcare Multi-Agent Handoff](https://openreview.net/forum?id=FLlWDrOo4c)** — Calibrates context selection during healthcare multi-agent handoffs.
+- **[Risk Horizons: Structured Hypothesis Spaces for Longitudinal Clinical Prediction](https://openreview.net/forum?id=AQvN9jkmVc)** — Structures hypothesis spaces for longitudinal clinical prediction.
+- **[RxDiff: Discrete Diffusion for Medication Recommendation with Inference-Time Safety Control](https://openreview.net/forum?id=dZ1BldSaSA)** — Uses discrete diffusion and inference-time safety control for medication recommendation.
+- **[SafeDrug: A Benchmark Dataset for Safety-Critical Pharmacological Reasoning in LLMs](https://openreview.net/forum?id=8ZSkbx5A6D)** — Benchmarks safety-critical pharmacological reasoning across drugs and patient populations. *[Evaluations and Datasets]*
+- **[Scaling Multi-Teacher Distillation for Digital Pathology](https://openreview.net/forum?id=tz5T3eSFDA)** — Distills multiple teachers into digital pathology models.
+- **[Self Driving Datasets: From 20 Million Papers to Nuanced Biomedical Knowledge at Scale](https://openreview.net/forum?id=7HQtc15Sfm)** — Constructs biomedical knowledge datasets from scientific papers. *[Evaluations and Datasets]*
+- **[Severity-Controlled Prediction Sets for Medication Recommendation](https://openreview.net/forum?id=ywQz91vA0C)** — Constructs severity-controlled prediction sets for medication recommendation.
+- **[SMI: Ontology-Grounded Semantic IDs for Hierarchy-Aware Medical Concept Representation](https://openreview.net/forum?id=AMCfPRZTPu)** — Represents medical concepts with ontology-grounded semantic identifiers.
+- **[SPATIALEPIBENCH: Benchmarking Spatial Information and Epidemic Priors in Forecasting](https://openreview.net/forum?id=857OhlxF9J)** — Benchmarks epidemic forecasting with spatial information and epidemic priors. *[Evaluations and Datasets]*
+- **[StainNFT: Curriculum-Gated Multi-Reward Post-Training for Pathology-Faithful Virtual Staining](https://openreview.net/forum?id=8Ci5Hrd4ph)** — Uses curriculum-guided rewards for pathology-preserving virtual staining.
+- **[Structure-Biased Graph Learning for Multimodal Survival on EHR](https://openreview.net/forum?id=5e6HZ4aFfT)** — Learns structure-biased graphs for multimodal EHR survival prediction.
+- **[Symb-xMIL: Symbolic Explanations for Multiple Instance Learning in Digital Pathology](https://openreview.net/forum?id=OwuMiUXJ26)** — Explains pathology multiple-instance predictions with symbolic reasoning.
+- **[TabBioMed: A Large-Scale Benchmark for Biomedical Tabular Learning](https://openreview.net/forum?id=4WpEeaOeGW)** — Benchmarks biomedical tabular learning at scale. *[Evaluations and Datasets]*
+- **[Teaching LLMs to Recommend and Defer in Underrepresented Epilepsy Care](https://openreview.net/forum?id=CqLMStITK3)** — Trains language models to recommend or defer in epilepsy care.
+- **[The DynaCell Evaluation Suite for Dynamic 3D Virtual Staining of Live Cells](https://openreview.net/forum?id=Uc0kjRCFXo)** — Evaluates dynamic 3D virtual staining of live cells. *[Evaluations and Datasets]*
+- **[TherapyGym: Evaluating and Aligning Clinical Fidelity and Safety in Therapy Chatbots](https://openreview.net/forum?id=mzFFA3ZcQd)** — Evaluates clinical fidelity and safety in therapy chatbots. *[Evaluations and Datasets]*
+- **[Towards Error-Free EHRs: Reasoning-Intensive Consistency Verification Between Clinical Notes and Structured Tables in Electronic Health Records](https://openreview.net/forum?id=q9O85I1Yqn)** — Verifies consistency between clinical notes and structured EHR tables. *[Evaluations and Datasets]*
+- **[TraceDx: Criticality-Weighted Atomic Facts as a Training Signal for Sequential Clinical Diagnosis](https://openreview.net/forum?id=qKyDusXpKG)** — Trains sequential clinical diagnosis with criticality-weighted factual supervision.
+- **[TrialAgentBench: Evaluating AI Agents for Clinical-Trial Analysis and Long-Horizon Drug-Development Decisions](https://openreview.net/forum?id=G03rvcN5Fe)** — Evaluates agents for clinical-trial analysis and drug-development decisions. *[Evaluations and Datasets]*
+- **[ViCoR: Estimating Visual Necessity via Counterfactual Residuals for Multimodal Medical Data Selection](https://openreview.net/forum?id=D0DvVACDW0)** — Estimates which medical examples require visual information through counterfactual residuals.
+- **[Visual Reinforcement Fine-Tuning via Bootstrapped Medical Reasoning](https://openreview.net/forum?id=iC1jjf8cHM)** — Fine-tunes visual models with bootstrapped medical reasoning rewards.
+- **[Why Invariance is Not Enough for Biomedical Domain Generalization and How to Fix It](https://openreview.net/forum?id=hJjwD3TJXH)** — Studies biomedical domain generalization beyond representation invariance.
+
+#### 🧠 Neuroimaging, EEG & Brain AI
+
+- **[Accuracy of Noise Ceiling Estimators for Brain Scores](https://openreview.net/forum?id=AWvO8s9XuP)** — Evaluates noise-ceiling estimators for brain encoding model comparisons.
+- **[A Confound-Controlled EEG Handwriting Dataset for Foundation Models](https://openreview.net/forum?id=UmBkSWTw9t)** — Provides EEG handwriting data with controls for confounding. *[Evaluations and Datasets]*
+- **[A Hierarchical Tokenization Framework for Voxel-Level fMRI Representation Learning](https://openreview.net/forum?id=Hpd9Zg6RQs)** — Learns voxel-level fMRI representations through hierarchical tokenization.
+- **[AnaDiffusion: Anatomically Compositional Latent Diffusion for Controllable 3D Brain MRI Generation](https://openreview.net/forum?id=diicBKjM0w)** — Generates controllable 3D brain MRI through anatomical latent composition.
+- **[Attention-based Routing for Interpretable Multimodal Brain Encoding](https://openreview.net/forum?id=SWM0cCjlXg)** — Uses attention-based routing for interpretable multimodal brain encoding.
+- **[AVID: A 5T fMRI Dataset for Benchmarking Auditory-induced Visual Mental Imagery Decoding](https://openreview.net/forum?id=IIKVWwmtSM)** — Provides high-field fMRI recordings for auditory-induced visual imagery decoding. *[Evaluations and Datasets]*
+- **[B\[FM\]$^2$: Brain Foundation Model via Flow Matching with SplitUNet](https://openreview.net/forum?id=zdfQqwhwe7)** — Uses flow matching for brain foundation modeling.
+- **[Bias, Measurement Error, and Double-Dipping: When Can GNN Convolutions Help Brain Connectome Prediction?](https://openreview.net/forum?id=N3upYxYotA)** — Studies measurement bias and graph convolutions in brain connectome prediction.
+- **[Boosting Brain-to-Image Decoding with TRIBE v2 Data Augmentation](https://openreview.net/forum?id=BOKCoQkBKJ)** — Augments brain-to-image decoding data with synthetic fMRI responses.
+- **[Brain2voice 2.0: High-performance voice synthesis brain-computer interface](https://openreview.net/forum?id=v1KHSSdzcM)** — Decodes brain activity into synthesized voice.
+- **[BrainCoT: A Multi-Task Zero-Shot Brain Signal Foundation Model with Neurometric-Anchored Chain-of-Thought Reasoning](https://openreview.net/forum?id=4EYWJe33bO)** — Combines brain-signal foundation modeling with neurometric reasoning supervision.
+- **[Brain Economy-Aligned Graph Transformer](https://openreview.net/forum?id=HqOJ2E0PU0)** — Models brain networks with graph transformers guided by brain economy.
+- **[Brain-OF: An Omnifunctional Foundation Model for fMRI, EEG and MEG](https://openreview.net/forum?id=54rAPNnSej)** — Models fMRI, EEG, and MEG with a shared brain foundation model.
+- **[BrainPro: Process-conditioned Pretraining with Topographic Retrieval for Large EEG Models](https://openreview.net/forum?id=wrHWTrf4Uv)** — Pretrains EEG models with process conditioning and topographic retrieval.
+- **[BrainTRACE: Tracing Longitudinal, Multimodal, and Volumetric Evidence in Brain MRI Clinical Reasoning](https://openreview.net/forum?id=hXktXOmwp6)** — Benchmarks multimodal evidence tracing in brain MRI reasoning. *[Evaluations and Datasets]*
+- **[BrainVista: Modeling Naturalistic Brain Dynamics as Multimodal Next-Token Prediction](https://openreview.net/forum?id=NNRWeXb2aF)** — Predicts naturalistic brain dynamics through multimodal next-token modeling.
+- **[BrainWhisperer: Leveraging Whisper for Speech Decoding in Neuroprosthetics](https://openreview.net/forum?id=93U7FTmrsL)** — Adapts speech recognition representations for neuroprosthetic speech decoding.
+- **[BrainWorld: Modeling Whole-Brain Functional Dynamics through Predictive 4D fMRI Generation](https://openreview.net/forum?id=5rS8m8pxgo)** — Models whole-brain functional dynamics through predictive 4D fMRI generation.
+- **[BRIDGE: Brain-Vision Representation Integration through Depth and Granularity Encoding](https://openreview.net/forum?id=7GEZxlwjaN)** — Aligns EEG and MEG responses with visual representations at multiple depths.
+- **[Cephalonauts One: A deep fMRI dataset for decoding naturalistic speech in the human brain](https://openreview.net/forum?id=jqqDfxmqO5)** — Provides naturalistic speech fMRI data for human brain decoding. *[Evaluations and Datasets]*
+- **[CLEF: EEG Foundation Models for Learning Clinical Semantics](https://openreview.net/forum?id=wMcJWB6pBK)** — Aligns EEG foundation models with clinical semantics.
+- **[CORTEG: Foundation Models Enable Cross-Modality Representation Transfer from Scalp to Intracranial Brain Recordings](https://openreview.net/forum?id=ChfliH0uB0)** — Transfers foundation-model representations from scalp to intracranial recordings.
+- **[Cortically-Resolved Recurrent Architecture for fMRI](https://openreview.net/forum?id=TIdiRMJ2QV)** — Models fMRI with cortical-resolution recurrent architectures.
+- **[DEFT: Disentanglement-Enhanced Fine-Tuning for EEG Foundation Models](https://openreview.net/forum?id=raum5BFSpu)** — Uses disentanglement to fine-tune EEG foundation models.
+- **[Direct Conditioning of Audio Diffusion Transformers on fMRI Reveals Cortical Contributions to Sound Reconstruction](https://openreview.net/forum?id=OlCa72ym7P)** — Conditions audio diffusion on fMRI to study cortical contributions to reconstruction.
+- **[Do Speech BCIs Need Larger Models? Rethinking Neural Decoding beyond Scaling](https://openreview.net/forum?id=FyITsmx1Ga)** — Studies compact neural-to-text decoders for speech brain-computer interfaces.
+- **[EEG Benchmarking Needs a Task Specification Layer: NeuroDoc for Rulebook-Guided, Executable Benchmark Construction](https://openreview.net/forum?id=hRuXRJvc4A)** — Constructs clinical EEG benchmarks from executable task specifications. *[Evaluations and Datasets]*
+- **[EEGFaceSem: An EEG Benchmark with Paired Generative Latents for Semantic Visual Modeling](https://openreview.net/forum?id=s6avH9sqCU)** — Pairs EEG with generative latent representations for semantic visual modeling. *[Evaluations and Datasets]*
+- **[EEG-X: Toward Device-Agnostic and Noise-Robust Foundation Models for EEG](https://openreview.net/forum?id=UHwOAjPtEg)** — Learns EEG foundation models robust to devices and noise.
+- **[Efficient Brain-to-Speech Decoding with Fixed-Delay Spiking Neural Networks](https://openreview.net/forum?id=aMneDSPCzZ)** — Decodes brain activity into speech with fixed-delay spiking networks.
+- **[FAST-Brain: A Flow-Aligned Spatio-Temporal Surrogate Brain Model](https://openreview.net/forum?id=qu1GlOKsSN)** — Models spatiotemporal brain dynamics with flow alignment.
+- **[FETTUCCINE: Fast and efficient brain-to-text decoding on mobile devices](https://openreview.net/forum?id=fqsWkQnA9w)** — Decodes brain signals into text on mobile devices.
+- **[Few-Shot Cross-Day Neural Decoding of Attempted Handwriting](https://openreview.net/forum?id=q1LJcYNOB7)** — Decodes attempted handwriting from neural recordings across days.
+- **[Fine-tuning speech models on slow fMRI improves prediction for fast ECoG](https://openreview.net/forum?id=KZUkyYypaw)** — Adapts speech models with fMRI to predict ECoG responses.
+- **[FlatClip: Reusing Image Foundation Models for fMRI Representation Learning via Cortical Flatmaps](https://openreview.net/forum?id=W9QQrE5T3h)** — Reuses image foundation models for cortical-flatmap fMRI representations.
+- **[Flow Matching with In-Context Priors for Out-of-Distribution Brain Dynamics](https://openreview.net/forum?id=K10eas8GS0)** — Generates fMRI dynamics for unseen cognitive tasks using in-context priors.
+- **[Improving Neural Decoding Performance for Language BCIs by Explicitly Modeling Context-Induced Noise](https://openreview.net/forum?id=uBEKcgOVRy)** — Models context-induced noise in neural decoders for language interfaces.
+- **[Information Bottleneck-Guided Adaptive Hypergraph Transformer for Brain Disease Diagnosis](https://openreview.net/forum?id=Yu6MCCLKmF)** — Uses information bottlenecks and hypergraphs for brain disease diagnosis.
+- **[Interpretable Machine Learning Evaluates Differential Therapy Effects in Parkinsonian Gait](https://openreview.net/forum?id=kujHXHRX7K)** — Evaluates therapy-related changes in Parkinsonian gait with interpretable models.
+- **[LAtte: Hyperbolic Lorentz Attention for Joint-Subject EEG Classification](https://openreview.net/forum?id=xJmDiWStRz)** — Uses hyperbolic attention for joint-subject EEG classification.
+- **[LEAF: Language-EEG Aligned Foundation Model for Brain-Computer Interfaces](https://openreview.net/forum?id=Ao4vGWr7BX)** — Aligns language and EEG for brain-computer interfaces.
+- **[L-FAME: Longitudinal Focused Attention Meditation EEG Dataset and Benchmark](https://openreview.net/forum?id=b6X6sen3bu)** — Provides longitudinal meditation EEG data and evaluation tasks. *[Evaluations and Datasets]*
+- **[LibriBrain100: one hundred hours of broad and deep MEG data for neural speech decoding at scale](https://openreview.net/forum?id=FDNgl8GYEN)** — Provides MEG recordings for large-scale neural speech decoding. *[Evaluations and Datasets]*
+- **[MAGE: Towards Generalizable Multi-timescale EEG Representations](https://openreview.net/forum?id=cBtjuprKBt)** — Learns EEG representations across multiple temporal scales.
+- **[Mechanistic Interpretability of EEG Foundation Models via Sparse Autoencoders](https://openreview.net/forum?id=eWfHTYapcq)** — Interprets EEG foundation models with sparse autoencoders.
+- **[MENDR: Manifold-Embedded Neural Data Representations for Channel-Agnostic EEG Foundation Modeling](https://openreview.net/forum?id=pf1CbF5JeQ)** — Learns channel-independent EEG representations on embedded neural manifolds.
+- **[MindAlign: Bridging EEG, Vision, and Language for Zero-Shot Visual Decoding](https://openreview.net/forum?id=riv0NRuHeq)** — Aligns EEG, vision, and language for zero-shot visual decoding.
+- **[MindShape: Superquadric-Constrained High-Fidelity 3D Reconstruction from fMRI](https://openreview.net/forum?id=t5aqllPnlD)** — Reconstructs visual content from fMRI using superquadric constraints.
+- **[Mind the Parameters: Lightweight and Efficient Brain Visual Decoding with Shared Tensor Cores](https://openreview.net/forum?id=Gs4DaL9e6C)** — Uses shared tensor cores for efficient cross-subject visual decoding from fMRI.
+- **[MIRAGE: Adaptive Multimodal Gating for Whole-Brain fMRI Encoding](https://openreview.net/forum?id=o0Kim6sdzg)** — Uses adaptive multimodal gating for whole-brain fMRI encoding.
+- **[Multimodal Foundation Agents Should Use Brain Data as Privileged Supervision](https://openreview.net/forum?id=JK1yUpvQxe)** — Argues for brain recordings as privileged training supervision for multimodal agents. *[Position Paper]*
+- **[Neural Signals Generate Clinical Notes in the Wild](https://openreview.net/forum?id=63dsa3ZmMH)** — Generates clinical EEG reports from long-duration neural recordings.
+- **[NeuroAtlas: Benchmarking Foundation Models for Clinical EEG and Brain-Computer Interfaces](https://openreview.net/forum?id=U8tvjJbW9U)** — Benchmarks foundation models for clinical EEG and brain-computer interfaces. *[Evaluations and Datasets]*
+- **[Neuro-KE: Knowledge-Guided Interfaces for Semantically Grounded EEG Foundation Models](https://openreview.net/forum?id=MCJdyjyfDw)** — Grounds EEG representations in semantic knowledge.
+- **[On Length Bias in EEG-to-Text Decoding](https://openreview.net/forum?id=lsTNd5Lyoe)** — Studies length bias in EEG-to-text decoding.
+- **[Online Bayesian Recalibration of Brain–Computer Interfaces with Language Model Potentials](https://openreview.net/forum?id=dg1ZRMGStk)** — Recalibrates brain-computer interfaces online with Bayesian language-model priors.
+- **[OpenBrain: An Auditable Generated-Label Release for Whole-Brain MRI Parcellation](https://openreview.net/forum?id=dR9OMtUEEC)** — Releases generated-label whole-brain MRI parcellation data with an audit trail. *[Evaluations and Datasets]*
+- **[Orthogonal Sparse Subgraph Alignment for Structure-Function Coupling in Brain Networks](https://openreview.net/forum?id=1VRjEYWcHX)** — Aligns structural and functional brain networks with sparse subgraphs.
+- **[Platonic Representations in the Human Brain: Unsupervised Recovery of Universal Geometry](https://openreview.net/forum?id=udfnSh2EHl)** — Recovers shared representational geometry across human brain recordings.
+- **[Predicting Only from Selected Evidence: A Tempered Product-of-Experts Bottleneck for Auditable EEG Diagnosis](https://openreview.net/forum?id=gGPUE5wzpp)** — Restricts EEG diagnosis to selected evidence through a product-of-experts bottleneck.
+- **[Prototypes of the Mind: A Unified Framework for Probing the Visual Brain](https://openreview.net/forum?id=J3DGy43GZZ)** — Probes visual brain representations using a unified prototype framework.
+- **[RABBiT: Rapidly adaptive BOLD foundation model via brain-tuning for accurate zero-shot and few-shot prediction of speech-elicited responses in the brain](https://openreview.net/forum?id=zqBwrok09Z)** — Predicts speech-evoked fMRI responses with a rapidly adaptable brain encoder.
+- **[Reason to Play: Behavioral and Brain Alignment Between Frontier LRMs and Human Game Learners](https://openreview.net/forum?id=Y1oX1yuaWM)** — Studies behavioral and neural alignment between reasoning models and human learners.
+- **[Rest-Tuning: Data-Efficient Adaptation of EEG Foundation Models to Individuals via Resting-State Signals](https://openreview.net/forum?id=IWqyUkyULe)** — Adapts EEG foundation models to individuals using resting-state recordings.
+- **[Semantic-Cortical Components: A Multisubject Coupled Sparse Autoencoder for Interpretable Language Encoding in fMRI](https://openreview.net/forum?id=YcEZoSqrxa)** — Learns interpretable semantic-cortical components across fMRI subjects.
+- **[Semantic-Level Invariant Representation Learning for Cross-Hospital Clinical EEG Modeling](https://openreview.net/forum?id=lkl8tlkLTW)** — Learns invariant semantic representations for clinical EEG across hospitals.
+- **[SENSE: Semantic Neural Speech Synthesis from Brain Dynamics via Spatial Graph Encoding](https://openreview.net/forum?id=PhzfusK5sR)** — Synthesizes speech from brain dynamics using spatial graph representations.
+- **[SPERA: Spherical Prior EEG Foundation Model with Geometry- and Frequency-Aware Latent Prediction](https://openreview.net/forum?id=71zbNNbFKV)** — Learns EEG representations using spherical geometry and frequency-aware prediction.
+- **[Standing on the Shoulders of Giants: Rethinking EEG Foundation Model Pretraining via Multi-Teacher Distillation](https://openreview.net/forum?id=j4s4yXToW0)** — Distills multiple teachers for EEG foundation-model pretraining.
+- **[Vibe-Spike: An Energy-Preserving EEG Foundation Model Through the Landscape of Neural Coherence](https://openreview.net/forum?id=C1hqOzVwCn)** — Learns EEG representations that preserve neural coherence and energy.
+- **[WASP: Weakly Aligned Spatiotemporal Pairs for Fetal Brain MRI–Ultrasound Learning](https://openreview.net/forum?id=ZOMRRwH1Md)** — Learns from weakly aligned fetal brain MRI and ultrasound pairs.
+- **[What do EEG Foundation Models Capture from Human Brain Signals?](https://openreview.net/forum?id=fUj6SZpI7V)** — Analyzes the information captured by EEG foundation models.
+- **[What Do EEG Representations Reveal? Multiview Neural Representations to Demystify the EEG-Visual Alignment](https://openreview.net/forum?id=XAST3OxsVy)** — Analyzes EEG and visual alignment through multiple neural representations.
+
+#### 🫀 Physiological Signals & Medical Time Series
+
+- **[Anchoring Physiological Invariance, Expanding Domain Plasticity: Prior-Stabilized Dynamic Adaptation for Continual rPPG Measurement](https://openreview.net/forum?id=t9PpANJFJe)** — Uses physiological priors for continual adaptation of remote pulse estimation.
+- **[Cylindrical Geodesic Flow Matching for Quasiperiodic Physiological Signal Transformation](https://openreview.net/forum?id=1NmpaqEwkP)** — Uses cylindrical flow matching to transform quasiperiodic physiological signals.
+- **[DeepArrhythmia: Segment-Contextualized ECG Arrhythmia Classification via Selective Evidence Acquisition](https://openreview.net/forum?id=i8JkJYOjY6)** — Acquires contextual ECG evidence selectively for arrhythmia classification.
+- **[ECG Dataset with Multi-Expert Annotations and Delineations](https://openreview.net/forum?id=xkNSMx4swk)** — Provides ECG data with multiple expert annotations and waveform delineations. *[Evaluations and Datasets]*
+- **[ECG-Reasoning-Benchmark: A Benchmark for Evaluating Clinical Reasoning Capabilities in ECG Interpretation](https://openreview.net/forum?id=GQObdYuYZB)** — Evaluates clinical reasoning during ECG interpretation. *[Evaluations and Datasets]*
+- **[EmoPhone: A Multi-Wave Dataset for In-the-Wild Mobile and Wearable Affect Sensing](https://openreview.net/forum?id=4xXw8qgOwz)** — Provides longitudinal mobile and wearable data for affect sensing. *[Evaluations and Datasets]*
+- **[Evaluating Synthetic ECG Pretraining: When Can Patient-Free Simulators Substitute for Real ECG Data?](https://openreview.net/forum?id=iJc0X3nEby)** — Evaluates synthetic ECG pretraining as a substitute for patient recordings. *[Evaluations and Datasets]*
+- **[Extending Pretrained 10-Second ECG Foundation Models to Longer Horizons](https://openreview.net/forum?id=kk9jN1duEy)** — Extends ECG foundation models beyond their pretrained recording duration.
+- **[From Heartbeat to Cardiochoreography: A Mechanics Foundation Model for Individualized 4D Cardiac Motion Generation Conditioned on Electrophysiology](https://openreview.net/forum?id=crTTYgpAhR)** — Generates individualized 4D cardiac motion conditioned on electrophysiology.
+- **[Hypnos: Learning Generalisable Representations of Sleep Physiology via Next-Token Prediction](https://openreview.net/forum?id=pXVvnchQzY)** — Learns sleep physiology representations through next-token prediction.
+- **[Inertia-1: An Open Exploration of Wearable Motion Foundation Models](https://openreview.net/forum?id=L4whvxozBR)** — Studies wearable motion pretraining across activity and disease-prediction tasks.
+- **[Multi-Site PPG: An In-the-Wild Physiological Dataset from Emerging Multi-Site Wearables](https://openreview.net/forum?id=gKLv4ForGw)** — Provides physiological data from multiple wearable PPG sensing sites. *[Evaluations and Datasets]*
+- **[OpenMHC: Accelerating the Science of Wearable Foundation Models](https://openreview.net/forum?id=UOTXGszV0L)** — Provides data and evaluation resources for wearable foundation models. *[Evaluations and Datasets]*
+- **[PPG2ECG: Physiology-Guided Latent Rectified Flow for Electro-Hemodynamic PPG-to-ECG Generation](https://openreview.net/forum?id=iOvXn5DzBr)** — Generates ECG from PPG with physiology-guided latent flow matching.
+- **[Subject-Relative Micro-Motion and Sleep Dynamics for Near-Infrared Video Sleep Staging](https://openreview.net/forum?id=5WH6aA0LYO)** — Models subject-relative motion in near-infrared videos for sleep staging.
+- **[Survival Transformers for Longitudinal Data Analysis: Application to Atrial Fibrillation Risk from ECG](https://openreview.net/forum?id=TLQWdilXme)** — Models longitudinal ECG data for atrial fibrillation risk prediction.
+- **[VCR: Learning Valid Contextual Representation for Incomplete Wearable Signals](https://openreview.net/forum?id=5BWCy21RFh)** — Learns contextual representations from incomplete wearable signals.
+
+#### 🏥 Surgical AI
+
+- **[EgoSurgHands: An Egocentric 3D Hand Pose Dataset & Benchmark for Open-Surgery Training](https://openreview.net/forum?id=JzZtdS0p1e)** — Provides egocentric 3D hand-pose data for open-surgery training. *[Evaluations and Datasets]*
+- **[EndoSCOP-V: A Multi-Turn Video Understanding Evaluation Framework for Multimodal Models in Endoscopy Reporting and Clinical Reasoning](https://openreview.net/forum?id=yeEUbJaub1)** — Evaluates multi-turn endoscopy video reporting and clinical reasoning. *[Evaluations and Datasets]*
+- **[How to Train a Surgeon? Benchmarking Generalist Agents in Surgical Scene Understanding](https://openreview.net/forum?id=mUEEwbzwMy)** — Evaluates generalist agents on surgical scene understanding. *[Evaluations and Datasets]*
+- **[Manifold-Guided Stereo-Monocular Refinement for Endoscopic Stereo Disparity Estimation](https://openreview.net/forum?id=iGyOrOrioU)** — Refines endoscopic stereo disparity using stereo and monocular geometry.
+- **[SurgHorizon: Long-Horizon Surgical World Modeling with Plausible Instrument-Tissue Dynamics](https://openreview.net/forum?id=YK5GDKKF4q)** — Models long-horizon surgical instrument and tissue dynamics.
+- **[SurgReasoner: Surgical Reasoning Segmentation with Dynamic Difficulty-Aware Reinforcement Learning](https://openreview.net/forum?id=3S2PCXYUIS)** — Uses difficulty-aware reinforcement learning for query-driven surgical segmentation.
+
+---
 
 ### NeurIPS 2025
 

@@ -35,7 +35,7 @@ def canonical_url(url: str) -> str:
 
 
 def is_paper_url(url: str) -> bool:
-    return bool(re.search(r"/(?:html/|hash/|file/|article/view/|forum\?id=|abs/|pdf/)|doi.org/10\.|/v\d+/[^/]+\.html|aclanthology.org/\d{4}\.[^/]+\.\d+", url))
+    return bool(re.search(r"/(?:virtual/\d{4}/(?:poster|oral)/|html/|hash/|file/|article/view/|forum\?id=|abs/|pdf/)|doi.org/10\.|/v\d+/[^/]+\.html|aclanthology.org/\d{4}\.[^/]+\.\d+", url))
 
 
 def read_readme(path: Path) -> list[dict]:

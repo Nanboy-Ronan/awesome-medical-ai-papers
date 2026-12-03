@@ -8,7 +8,7 @@ import json
 import os
 from pathlib import Path
 
-from paper_index.research import (TopicRules, acceptance_analysis, analyse, eligible,
+from paper_index.research import (YEARS, TopicRules, acceptance_analysis, analyse, eligible,
                                   pct, write_csv, write_reports)
 from paper_index.sources import key
 
@@ -102,6 +102,7 @@ def main():
     if len({p["id"] for p in papers}) != len(papers):
         raise ValueError("Duplicate catalog identities")
     rules = TopicRules(json.loads(args.rules.read_text()))
+    papers = [p for p in papers if p["year"] in YEARS]
     result = analyse(papers, args.readme, rules)
     submissions = [json.loads(line) for line in args.submissions.open(encoding="utf-8")] if args.submissions.exists() else []
     rates, areas, annotations, validation = acceptance_analysis(submissions, papers, rules)

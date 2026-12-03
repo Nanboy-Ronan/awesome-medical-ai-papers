@@ -6,17 +6,68 @@ import hashlib
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from paper_index.sources import (Client, FetchError, Indexer, Paper, deduplicate, edition_exists,
                                 parse_acl, parse_aaai_archive, parse_aaai_issue, parse_cvf,
-                                parse_kdd, parse_neural, parse_pmlr, parse_virtual, supplement)
+                                parse_kdd, parse_neural, parse_neurips_2026, parse_pmlr, parse_virtual, supplement)
 from paper_index.pipeline import Rules, canonical_url, parse_abstract, reconcile, write_reports
+from index_papers import main as index_main
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 class Parsers(unittest.TestCase):
+    def test_append_replaces_only_requested_edition_and_failed_import_preserves_files(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory)
+            original = [Paper("CVPR", 2025, "Medical Model", "https://example/html/old").to_dict(),
+                        Paper("NeurIPS", 2026, "Stale Title", "https://example/html/stale").to_dict()]
+            index = path / "papers.jsonl"
+            index.write_text("".join(json.dumps(row) + "\n" for row in original))
+            report = path / "coverage.json"
+            report.write_text(json.dumps({"coverage": [{"venue": "CVPR", "year": 2025, "status": "indexed"},
+                                                       {"venue": "NeurIPS", "year": 2026, "status": "indexed"}]}))
+            before = (index.read_bytes(), report.read_bytes())
+            args = ["--venues", "NeurIPS", "--years", "2026", "--append", "--offline",
+                    "--data-dir", directory, "--report-dir", directory, "--cache-dir", str(path / "cache")]
+            replacement = Paper("NeurIPS", 2026, "New Title", "https://example/html/new")
+            status = {"venue": "NeurIPS", "year": 2026, "status": "indexed"}
+            with patch("index_papers.Indexer.index", return_value=([replacement], status)), patch("index_papers.write_reports") as writer:
+                writer.return_value = {"paper_count": 2, "abstract_count": 0, "candidate_count": 0, "failed_editions": 0}
+                self.assertEqual(index_main(args), 0)
+                self.assertEqual({p.title for p in writer.call_args.args[0]}, {"Medical Model", "New Title"})
+                self.assertEqual(len(writer.call_args.args[1]), 2)
+            with patch("index_papers.Indexer.index", return_value=([replacement], {**status, "status": "failed"})), patch("index_papers.write_reports") as writer:
+                self.assertEqual(index_main(args), 1)
+                writer.assert_not_called()
+            self.assertEqual((index.read_bytes(), report.read_bytes()), before)
+
+    def test_neurips_2026_tracks_abstract_join_and_duplicate_presentations(self):
+        url = "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json"
+        row = {"id": 1, "name": "Clinical Model", "eventtype": "Poster",
+               "sourceurl": "https://openreview.net/group?id=NeurIPS.cc/2026/Conference",
+               "virtualsite_url": "/virtual/2026/poster/1",
+               "paper_url": "https://openreview.net/forum?id=test", "authors": [{"fullname": "A B"}]}
+        records = [row, {**row, "id": 2, "eventtype": "Oral", "virtualsite_url": "/virtual/2026/oral/2"},
+                   {**row, "id": 3, "name": "Medical Dataset", "paper_url": None,
+                    "virtualsite_url": "/virtual/2026/poster/3",
+                    "sourceurl": "https://openreview.net/group?id=NeurIPS.cc/2026/Evaluations_and_Datasets_Track"}]
+        obj = {"count": 3, "next": None, "results": records}
+        papers, raw = parse_neurips_2026(json.dumps(obj), {"2": "Clinical abstract", "3": "Dataset abstract"}, url, "abstracts")
+        self.assertEqual(raw, 3)
+        self.assertEqual(len(papers), 2)
+        self.assertEqual(papers[0].abstract, "Clinical abstract")
+        self.assertEqual(papers[0].authors, ["A B"])
+        self.assertIn("https://neurips.cc/virtual/2026/oral/2", papers[0].alternate_urls)
+        self.assertEqual(papers[1].track, "evaluations-and-datasets")
+        self.assertEqual(papers[1].url, "https://neurips.cc/virtual/2026/poster/3")
+        with self.assertRaises(FetchError):
+            parse_neurips_2026(json.dumps({**obj, "count": 4}), {}, url, "abstracts")
+        with self.assertRaises(FetchError):
+            parse_neurips_2026(json.dumps({"count": 1, "results": [{**row, "sourceurl": "unknown"}]}), {}, url, "abstracts")
+
     def test_cvf_main_membership_and_relative_links(self):
         page = '''<dt class="ptitle"><a href="/content/CVPR2025/html/A_paper.html">Medical &amp; AI</a></dt>
                   <dt class="ptitle"><a href="/content/CVPR2025W/html/B.html">Workshop</a></dt>'''

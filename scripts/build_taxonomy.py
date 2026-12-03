@@ -98,7 +98,7 @@ def render(counts):
            f'<rect x="27" y="{root-25}" width="190" height="56" rx="10" fill="#000" opacity="0.10"/>',
            f'<rect x="24" y="{root-28}" width="190" height="56" rx="10" fill="url(#root-g)"/>',
            text(119,root-9,"Medical AI Papers",13,700,"#ffffff"),
-           text(119,root+10,f"{total:,} papers, 2023–2025",11,500,"#ffffff"),
+           text(119,root+10,f"{total:,} papers",11,500,"#ffffff"),
            f'<line x1="214" y1="{root}" x2="228" y2="{root}" stroke="#94a3b8" stroke-width="2"/>',
            f'<line x1="228" y1="{spine_top}" x2="228" y2="{spine_bottom}" stroke="#94a3b8" stroke-width="2"/>',
            *[f'<circle cx="228" cy="{center}" r="5" fill="{color}" stroke="#ffffff" stroke-width="1.5"/>' for center,color in junctions],

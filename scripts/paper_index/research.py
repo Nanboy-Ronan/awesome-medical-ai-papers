@@ -108,7 +108,9 @@ def aggregate_shares(papers, curated_keys):
 
 
 def analyse(papers, readme_path, rules):
-    curated = read_readme(readme_path)
+    # This published study retains its 2023–2025 comparison window.
+    papers = [p for p in papers if p["year"] in YEARS]
+    curated = [r for r in read_readme(readme_path) if r["year"] in YEARS]
     curated_keys = {(r["venue"], r["year"], key(r["title"])) for r in curated}
     if len(curated_keys) != len(curated):
         raise ValueError("Duplicate README entries")

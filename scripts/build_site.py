@@ -41,6 +41,11 @@ class Site:
         self.report = root / "reports/analysis"
         self.summary = json.loads((self.report / "summary.json").read_text())
         self.rows = load_csv(self.report / "medical_papers.csv")
+        self.catalog_fields = list(self.rows[0])
+        for supplement in sorted((root / "data").glob("*/medical_papers.csv")):
+            self.rows.extend(load_csv(supplement))
+        self.years = sorted({int(row["year"]) for row in self.rows})
+        self.period = f"{min(self.years)}–{max(self.years)}"
         readme = read_readme(root / "README.md")
         presentations = json.loads((root / "data/presentations.json").read_text())["papers"]
         if {(r['venue'],int(r['year']),key(r['title'])) for r in self.rows} != {(r['venue'],r['year'],key(r['title'])) for r in readme}:
@@ -117,35 +122,36 @@ class Site:
         by_domain = Counter(d for row in self.rows for d in row["domains"])
         venue_links = ''.join(f'<a class="browse-link" href="{self.url("conferences/"+slug(v)+"/")}"><strong>{v}</strong><span>{n} papers ↗</span></a>' for v,n in sorted(by_venue.items()))
         topic_links = ''.join(f'<a class="browse-link" href="{self.url("topics/"+slug(t)+"/")}"><strong>{h(t)}</strong><span>{n} title matches ↗</span></a>' for t,n in by_domain.most_common())
-        year_links = ''.join(f'<a class="year-link" href="{self.url("years/"+str(y)+"/")}">{y} <span>{sum(r["year"]==y for r in self.rows)} papers</span> ↗</a>' for y in (2025,2024,2023))
+        year_links = ''.join(f'<a class="year-link" href="{self.url("years/"+str(y)+"/")}">{y} <span>{sum(r["year"]==y for r in self.rows)} papers</span> ↗</a>' for y in reversed(self.years))
         options = ''.join(f'<option>{v}</option>' for v in sorted(by_venue))
+        year_options = ''.join(f'<option>{y}</option>' for y in reversed(self.years))
         body = f'''<section class="hero"><p class="eyebrow">Awesome Medical AI Papers · A GitHub collection</p><h1>Your medical AI<br>literature shortlist.</h1>
 <p class="lead">Find medical imaging, clinical language model, pathology, brain AI, and healthcare papers from major CS/AI conferences. The complete list, data, and analysis scripts are maintained in the GitHub repository.</p>
 <div class="hero-actions"><a class="button" href="{self.repo}">View &amp; star on GitHub ☆</a><a class="button secondary" href="#catalog">Browse papers ↓</a></div>
-<div class="stat-strip"><div><strong>{len(self.rows):,}</strong><span>curated papers</span></div><div><strong>{len(by_venue)}</strong><span>conference families</span></div><div><strong>3</strong><span>publication years</span></div></div></section>
+<div class="stat-strip"><div><strong>{len(self.rows):,}</strong><span>curated papers</span></div><div><strong>{len(by_venue)}</strong><span>conference families</span></div><div><strong>{len(self.years)}</strong><span>conference years</span></div></div></section>
 <section class="section"><div class="section-title"><h2>Browse by conference</h2><p>Official titles. Publication years. Paper-specific sources.</p></div><div class="browse-grid">{venue_links}</div><div class="year-grid">{year_links}</div></section>
 <section class="research-band"><p class="eyebrow">The data behind the list</p><h2>How much medical AI gets published?<br>What changed over three years?</h2>
 <p>Reproducible studies of proceedings shares, ICLR submission decisions, and topic trends. Every chart comes with counts, code, and explicit denominators.</p>
 <div class="research-grid"><a href="{self.url('research/medical-share/')}"><strong>01 / Publication share</strong><span>Conference-by-year counts and coverage limits ↗</span></a><a href="{self.url('research/acceptance-rates/')}"><strong>02 / ICLR decision rates</strong><span>Medical-keyword versus other-title comparisons ↗</span></a><a href="{self.url('research/topics/')}"><strong>03 / Topics & methods</strong><span>Yearly domains, approaches, and keywords ↗</span></a></div></section>
 <section class="section" id="catalog"><div class="section-title"><h2>Find your next paper</h2><p>Search titles, summaries, and research labels. Results link to original papers.</p></div>
-<form class="search-controls" role="search" id="paper-search"><label>Search<input type="search" id="query" placeholder="e.g. radiology, diffusion, medical LLM" autocomplete="off"></label><label>Conference<select id="venue"><option value="">All conferences</option>{options}</select></label><label>Year<select id="year"><option value="">All years</option><option>2025</option><option>2024</option><option>2023</option></select></label><label>Presentation<select id="presentation"><option value="">All papers</option><option>Oral</option><option>Spotlight</option><option>Highlight</option></select></label></form>
+<form class="search-controls" role="search" id="paper-search"><label>Search<input type="search" id="query" placeholder="e.g. radiology, diffusion, medical LLM" autocomplete="off"></label><label>Conference<select id="venue"><option value="">All conferences</option>{options}</select></label><label>Year<select id="year"><option value="">All years</option>{year_options}</select></label><label>Presentation<select id="presentation"><option value="">All papers</option><option>Oral</option><option>Spotlight</option><option>Highlight</option></select></label></form>
 <p class="muted">Presentation badges are verified against official conference sources. An absent badge means unclassified. <a href="{self.repo}/blob/main/docs/presentations.md">Coverage and sources ↗</a></p>
 <p class="muted" id="result-count" role="status">A selection of recent papers. Enable JavaScript to search the complete catalog.</p><div id="search-results" class="papers">{self.cards(self.rows[:12])}</div><button class="button secondary" id="show-more" hidden>Show more papers</button>
 <noscript><p>All papers remain available without JavaScript through the conference, year, and topic pages.</p></noscript></section>
 <section class="section"><div class="section-title"><h2>Browse research domains</h2><p>Multi-label title rules; a paper may belong to more than one domain.</p></div><div class="browse-grid topics">{topic_links}</div></section>
-<section class="faq"><h2>Questions about the collection</h2><details><summary>What is included?</summary><p>Medical AI and healthcare papers from CVPR, NeurIPS, ICML, ICLR, ICCV, ECCV, ACL, EMNLP, NAACL, AAAI, and KDD in 2023–2025. Research datasets, benchmarks, and named special tracks are labeled. Specialist medical conferences, workshops, doctoral abstracts, and pure molecular discovery are outside this snapshot.</p></details>
+<section class="faq"><h2>Questions about the collection</h2><details><summary>What is included?</summary><p>Medical AI and healthcare papers from CVPR, NeurIPS, ICML, ICLR, ICCV, ECCV, ACL, EMNLP, NAACL, AAAI, and KDD in 2023–2025, plus NeurIPS 2026 accepted papers. Research datasets, benchmarks, and named special tracks are labeled. Specialist medical conferences, workshops, doctoral abstracts, and pure molecular discovery are outside this snapshot.</p></details>
 <details><summary>Is the list exhaustive?</summary><p>No. We index full conference catalogs before screening, then curate relevant papers. Broader candidates remain in a public review queue. The observed medical shares are lower bounds within the indexed corpus.</p></details>
 <details><summary>Are publication shares acceptance rates?</summary><p>No. A publication share divides medical accepted papers by all accepted papers. A submission acceptance rate requires accepted and rejected submissions. Our decision-rate study is limited to ICLR public snapshots.</p></details>
 <details><summary>How can I contribute or cite this?</summary><p>Submit a paper with its official title, conference year, paper-specific source, and a short summary through <a href="{self.repo}/issues/new/choose">GitHub</a>. Use <a href="{self.repo}/blob/main/CITATION.cff">CITATION.cff</a> for attribution. If the resource helps your work, a GitHub star makes it easy to bookmark and discover.</p></details></section>'''
         schema = {"@context":"https://schema.org", "@type":"Dataset", "name":self.config["name"],
                   "description":self.config["description"], "url":self.repo, "sameAs":self.base,
-                  "license":"https://creativecommons.org/publicdomain/zero/1.0/", "temporalCoverage":"2023/2025",
+                  "license":"https://creativecommons.org/publicdomain/zero/1.0/", "temporalCoverage":f"{min(self.years)}/{max(self.years)}",
                   "keywords":["medical AI","healthcare AI","conference papers","medical imaging","clinical NLP"],
                   "creator":{"@type":"Organization","name":"Awesome Medical AI Papers contributors","url":self.repo},
                   "measurementTechnique":"Proceedings metadata indexing, recorded curation decisions, and deterministic title-based annotation",
                   "distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":self.url("data/medical_papers.csv")}],
                   "isBasedOn":self.url("about/")}
-        self.layout("", "Medical AI & Healthcare AI Conference Papers, 2023–2025", self.config["description"], body, schema, script=True)
+        self.layout("", f"Medical AI & Healthcare AI Conference Papers, {self.period}", self.config["description"], body, schema, script=True)
 
     def research_pages(self):
         links = ''.join(f'<a class="browse-link" href="{self.url("research/"+path+"/")}"><strong>{title}</strong><span>{desc} ↗</span></a>' for path,title,desc in (
@@ -185,17 +191,23 @@ class Site:
             shutil.copy2(path,self.output/"data"/path.name)
         for name in ("summary.json","submission_sources.json"):
             shutil.copy2(self.report/name,self.output/"data"/name)
+        with (self.output / "data/medical_papers.csv").open("w", newline="", encoding="utf-8") as handle:
+            writer = csv.DictWriter(handle, fieldnames=self.catalog_fields)
+            writer.writeheader()
+            for row in self.rows:
+                writer.writerow({field: "; ".join(row[field]) if field in ("domains", "methods") else row[field]
+                                 for field in self.catalog_fields})
         (self.output/"data/papers.json").write_text(json.dumps(self.rows,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
         self.homepage()
         for venue in sorted({r["venue"] for r in self.rows}):
-            self.listing("conferences/"+slug(venue)+"/", f"{venue} Medical AI Papers, 2023–2025", [r for r in self.rows if r["venue"]==venue], "Curated medical and healthcare research, organized by conference publication year. Track details and paper-specific source links accompany each entry.")
-        for year in (2023,2024,2025):
+            self.listing("conferences/"+slug(venue)+"/", f"{venue} Medical AI Papers, {self.period}", [r for r in self.rows if r["venue"]==venue], "Curated medical and healthcare research, organized by conference publication year. Track details and paper-specific source links accompany each entry.")
+        for year in self.years:
             self.listing(f"years/{year}/",f"Medical AI Conference Papers {year}",[r for r in self.rows if r["year"]==year],"Publication year follows the conference proceedings, which can differ from the arXiv submission date.")
         for topic in sorted({d for r in self.rows for d in r["domains"]}):
-            self.listing("topics/"+slug(topic)+"/",topic+" Papers, 2023–2025",[r for r in self.rows if topic in r["domains"]],"This topic page uses explicit multi-label title rules. Papers can appear on more than one topic page; no match is not evidence of no relevant research.")
+            self.listing("topics/"+slug(topic)+"/",topic+f" Papers, {self.period}",[r for r in self.rows if topic in r["domains"]],"This topic page uses explicit multi-label title rules. Papers can appear on more than one topic page; no match is not evidence of no relevant research.")
         self.research_pages()
         self.layout("about/","Medical AI Dataset Methodology, Sources & Citation","How this medical AI paper collection is indexed, curated, analyzed, and cited, including limitations of topic proxies and conference acceptance-rate estimates.",
-                    f'<section class="page-heading"><p class="eyebrow">Sources, methods, and attribution</p><h1>A research resource you can inspect.</h1><p>We enumerate official conference catalogs before screening, keep unflagged records locally, and curate relevant medical and healthcare research. Every analysis publishes its data, rules, and denominator.</p></section><h2>Scope</h2><p>The current snapshot covers 2023–2025 and eleven conference families. It includes research papers and labeled benchmark/special tracks. It excludes workshops, student/doctoral abstracts, faculty highlights, and pure molecular research.</p><h2>Coverage and uncertainty</h2><p>The collection is not exhaustive. Pending candidates remain public, and accepted-list fallbacks and missing abstracts are documented. Medical shares are observed lower bounds in the indexed corpus. ICLR decision rates use a third-party historical submission snapshot and a consistent title proxy; they do not identify causal reviewer preferences.</p><h2>Reproduce and cite</h2><p><a href="{self.repo}/blob/main/docs/research-methodology.md">Research methodology</a> · <a href="{self.repo}/blob/main/docs/indexing.md">Indexing documentation</a> · <a href="{self.repo}/blob/main/reports/coverage.md">Coverage report</a> · <a href="{self.repo}/blob/main/CITATION.cff">Citation metadata</a></p><pre>python scripts/index_papers.py --abstracts candidates\npython scripts/fetch_submissions.py --source snapshot\npython scripts/analyze_research.py\npython scripts/build_site.py</pre><h2>Licensing</h2><p>Repository curation, code, and original analysis are dedicated under CC0. Original papers and external datasets retain their respective rights. Links and derived metadata do not transfer ownership of the underlying works.</p>')
+                    f'<section class="page-heading"><p class="eyebrow">Sources, methods, and attribution</p><h1>A research resource you can inspect.</h1><p>We enumerate official conference catalogs before screening, keep unflagged records locally, and curate relevant medical and healthcare research. Every analysis publishes its data, rules, and denominator.</p></section><h2>Scope</h2><p>The catalog covers eleven conference families in 2023–2025, plus NeurIPS 2026 accepted papers. The published research studies cover 2023–2025. It includes research papers and labeled benchmark/special tracks. It excludes workshops, student/doctoral abstracts, faculty highlights, and pure molecular research.</p><h2>Coverage and uncertainty</h2><p>The collection is not exhaustive. Pending candidates remain public, and accepted-list fallbacks and missing abstracts are documented. Medical shares are observed lower bounds in the indexed corpus. ICLR decision rates use a third-party historical submission snapshot and a consistent title proxy; they do not identify causal reviewer preferences.</p><h2>Reproduce and cite</h2><p><a href="{self.repo}/blob/main/docs/research-methodology.md">Research methodology</a> · <a href="{self.repo}/blob/main/docs/indexing.md">Indexing documentation</a> · <a href="{self.repo}/blob/main/reports/coverage.md">Coverage report</a> · <a href="{self.repo}/blob/main/CITATION.cff">Citation metadata</a></p><pre>python scripts/index_papers.py --abstracts candidates\npython scripts/fetch_submissions.py --source snapshot\npython scripts/analyze_research.py\npython scripts/build_site.py</pre><h2>Licensing</h2><p>Repository curation, code, and original analysis are dedicated under CC0. Original papers and external datasets retain their respective rights. Links and derived metadata do not transfer ownership of the underlying works.</p>')
         ns="http://www.sitemaps.org/schemas/sitemap/0.9"
         ET.register_namespace("",ns)
         tree=ET.Element("{"+ns+"}urlset")
@@ -205,7 +217,7 @@ class Site:
         ET.ElementTree(tree).write(self.output/"sitemap.xml",encoding="utf-8",xml_declaration=True)
         guide=f'''# Awesome Medical AI Papers
 
-> Curated medical AI and healthcare conference papers, 2023–2025, with reproducible descriptive studies. This source guide is optional navigation, not a special ranking requirement.
+> Curated medical AI and healthcare conference papers, {self.period}, with reproducible 2023–2025 descriptive studies. This source guide is optional navigation, not a special ranking requirement.
 
 - [Canonical project on GitHub]({self.repo}): the maintained paper list, original research, scripts, and citation metadata.
 - [Searchable catalog]({self.base}): conference, year, and topic entry points for the GitHub collection.

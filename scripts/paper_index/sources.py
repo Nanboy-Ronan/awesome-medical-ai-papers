@@ -225,6 +225,41 @@ def parse_virtual(document: str, url: str, venue: str, year: int) -> tuple[list[
     return deduplicate(result), len(records)
 
 
+def parse_neurips_2026(document: str, abstracts: dict[str, str], url: str,
+                       abstract_url: str) -> tuple[list[Paper], int]:
+    """The public accepted-presentation catalog precedes the 2026 proceedings."""
+    obj = json.loads(document)
+    records = obj["results"]
+    if obj.get("next") or obj["count"] != len(records):
+        raise FetchError(f"Incomplete/paginated accepted export: {url}")
+    tracks = {
+        "https://openreview.net/group?id=NeurIPS.cc/2026/Conference": "main",
+        "https://openreview.net/group?id=NeurIPS.cc/2026/Evaluations_and_Datasets_Track": "evaluations-and-datasets",
+        "https://openreview.net/group?id=NeurIPS.cc/2026/Position_Paper_Track": "position",
+        "journal-track/NeurIPS_2026-Posters_TMLR.xlsx": "journal-to-conference-tmlr",
+        "journal-track/NeurIPS_2026-Posters_JMLR.xlsx": "journal-to-conference-jmlr",
+        "journal-track/NeurIPS_2026-Posters_AoS.xlsx": "journal-to-conference-aos",
+        "neurips2026-bridging-the-future": "bridging-the-future",
+        "mlrc-2026": "mlrc",
+    }
+    result = []
+    for row in records:
+        if row.get("eventtype", "").lower() not in ("poster", "oral", "spotlight"):
+            raise FetchError(f"Unexpected event type in accepted export: {row.get('id')}")
+        title = clean(row.get("name", ""))
+        track = tracks.get(row.get("sourceurl"))
+        if not title or track is None or not row.get("virtualsite_url", "").startswith("/virtual/2026/"):
+            raise FetchError(f"Missing title, paper link, or unknown track: {row.get('id')}")
+        virtual = urljoin("https://neurips.cc", row["virtualsite_url"])
+        target = row.get("paper_url") or virtual
+        abstract = clean(abstracts.get(str(row["id"]), ""))
+        result.append(Paper("NeurIPS", 2026, title, target, track,
+                            authors=[clean(a["fullname"]) for a in row.get("authors", [])],
+                            abstract=abstract, abstract_source=abstract_url if abstract else "",
+                            sources=[url, virtual], alternate_urls=[virtual] if target != virtual else []))
+    return deduplicate(result), len(records)
+
+
 def parse_acl(document: str, url: str, venue: str, year: int, include_findings=False) -> list[Paper]:
     root = ET.fromstring(document)
     if root.attrib.get("id") != f"{year}.{venue.lower()}":
@@ -383,6 +418,15 @@ class Indexer:
                 url = "https://www.ecva.net/papers.php"
                 coverage["sources"].append(url)
                 papers = parse_cvf(self.client.get(url), url, venue, year)
+            elif venue == "NeurIPS" and year == 2026:
+                url = bulk_url(venue, year)
+                abstract_url = url.replace("orals-posters", "abstracts")
+                coverage["sources"].extend([url, abstract_url])
+                papers, raw_count = parse_neurips_2026(
+                    self.client.get(url), json.loads(self.client.get(abstract_url)), url, abstract_url)
+                coverage["catalog_kind"] = "official_accepted_presentations"
+                coverage["raw_presentation_count"] = raw_count
+                coverage["notes"].append("2026 proceedings unavailable at import; official accepted presentations across all sites, deduplicated by normalized title. Named journal and other presentation tracks are retained separately. Count is export consistency only, without an independent accepted-paper total.")
             elif venue in ("NeurIPS", "ICLR") and not (venue == "ICLR" and year == 2023):
                 domain = "proceedings.neurips.cc" if venue == "NeurIPS" else "proceedings.iclr.cc"
                 url = f"https://{domain}/paper_files/paper/{year}"
@@ -452,7 +496,7 @@ class Indexer:
             if len(papers) < 100:
                 raise FetchError(f"Suspiciously small catalog ({len(papers)} papers)")
             coverage["status"] = "indexed"
-            if venue in ("CVPR", "ICCV", "ECCV", "NeurIPS", "ICML", "ICLR") and not (venue == "ICLR" and year == 2023):
+            if venue in ("CVPR", "ICCV", "ECCV", "NeurIPS", "ICML", "ICLR") and not ((venue == "ICLR" and year == 2023) or (venue == "NeurIPS" and year == 2026)):
                 url = bulk_url(venue, year)
                 coverage["supplement_url"] = url
                 try:

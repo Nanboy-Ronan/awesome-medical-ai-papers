@@ -1,14 +1,14 @@
 # Proceedings index coverage
 
-Generated: 2026-10-29T21:45:19.943798+00:00
+Generated: 2026-12-03T17:55:50.946068+00:00
 
-Indexed **63,145 papers**; **51,547 have abstracts**. Matched **1430/1430** README entries. Found **3,566 unlisted candidates/review items**.
+Indexed **72,253 papers**; **60,655 have abstracts**. Matched **1738/1738** README entries. Found **5,062 unlisted candidates/review items**.
 
 This is a screening queue, not a list of accepted additions. Keyword screening cannot guarantee recall. All indexed papers, including unflagged and out-of-scope records, remain in `data/papers.jsonl` and `data/screened.jsonl`.
 
 An indexed catalog is not an independently verified total unless the count check says so. Missing abstracts, source failures, and accepted-list fallbacks remain explicit below and in `coverage.json`.
 
-Manual review decisions in the selected catalogs: {'include': 1245, 'exclude': 230}. Approved but unlisted: 0. Stale decisions requiring re-review: 0. Manually excluded records remain in the full index but are omitted from the pending queue.
+Manual review decisions in the selected catalogs: {'include': 1553, 'exclude': 230}. Approved but unlisted: 0. Stale decisions requiring re-review: 0. Manually excluded records remain in the full index but are omitted from the pending queue.
 
 | Conference | Status | Papers | Abstracts | Candidates | Review | Already listed | Count check |
 |---|---|---:|---:|---:|---:|---:|---|
@@ -18,6 +18,7 @@ Manual review decisions in the selected catalogs: {'include': 1245, 'exclude': 2
 | NeurIPS 2023 | indexed | 3540 | 3539 | 64 | 325 | 57 | matches_declared_total |
 | NeurIPS 2024 | indexed | 4493 | 4493 | 98 | 388 | 98 | matches_declared_total |
 | NeurIPS 2025 | indexed | 5823 | 5777 | 153 | 524 | 161 | matches_declared_total |
+| NeurIPS 2026 | indexed | 9108 | 9108 | 342 | 1462 | 308 | no_independent_total |
 | ICML 2023 | indexed | 1828 | 1825 | 20 | 145 | 10 | no_independent_total |
 | ICML 2024 | indexed | 2610 | 2600 | 35 | 176 | 24 | no_independent_total |
 | ICML 2025 | indexed | 3330 | 3310 | 57 | 253 | 52 | no_independent_total |
@@ -54,6 +55,7 @@ Manual review decisions in the selected catalogs: {'include': 1245, 'exclude': 2
 - **NeurIPS 2023**: Bulk abstracts matched 3539/3540 proceedings titles; unmatched titles remain indexed.
 - **NeurIPS 2024**: Bulk abstracts matched 4492/4493 proceedings titles; unmatched titles remain indexed.
 - **NeurIPS 2025**: Bulk abstracts matched 5776/5823 proceedings titles; unmatched titles remain indexed.
+- **NeurIPS 2026**: 2026 proceedings unavailable at import; official accepted presentations across all sites, deduplicated by normalized title. Named journal and other presentation tracks are retained separately. Count is export consistency only, without an independent accepted-paper total.
 - **ICML 2023**: Bulk abstracts matched 1825/1828 proceedings titles; unmatched titles remain indexed.
 - **ICML 2024**: Bulk abstracts matched 2600/2610 proceedings titles; unmatched titles remain indexed.
 - **ICML 2025**: Bulk abstracts matched 3310/3330 proceedings titles; unmatched titles remain indexed.

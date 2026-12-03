@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--years", nargs="+", type=int, choices=YEARS, default=list(YEARS))
+    parser.add_argument("--years", nargs="+", type=int, choices=(*YEARS, 2026), default=list(YEARS))
     parser.add_argument("--venues", nargs="+", choices=VENUES, default=list(VENUES))
     parser.add_argument("--readme", type=Path, default=ROOT / "README.md")
     parser.add_argument("--rules", type=Path, default=ROOT / "config/medical_topics.json")
@@ -36,7 +36,12 @@ def main(argv=None) -> int:
     parser.add_argument("--abstracts", choices=("none", "candidates", "all"), default="none",
                         help="Extra per-paper abstract fetches; bulk abstracts are always used. 'all' can require many thousands of requests")
     parser.add_argument("--rescreen", action="store_true", help="Reuse existing data/papers.jsonl, skipping catalog crawling; cannot expand its coverage")
+    parser.add_argument("--append", action="store_true", help="Replace requested editions while retaining the existing index and coverage")
     args = parser.parse_args(argv)
+    if 2026 in args.years and args.venues != ["NeurIPS"]:
+        parser.error("2026 currently supports --venues NeurIPS only")
+    if args.append and args.rescreen:
+        parser.error("--append and --rescreen cannot be combined")
     if args.workers < 1 or args.delay < 0:
         parser.error("--workers must be positive and --delay must be nonnegative")
     if args.offline and args.refresh:
@@ -70,6 +75,20 @@ def main(argv=None) -> int:
                 coverage.append(status)
                 print(f"{venue} {year}: {status['status']}, {len(rows):,} papers, "
                       f"{sum(bool(p.abstract) for p in rows):,} abstracts" + (f" — {status['error']}" if status.get("error") else ""), flush=True)
+    if args.append:
+        if any(row["status"] == "failed" for row in coverage):
+            print("Append cancelled because a requested edition failed; existing outputs retained.", file=sys.stderr)
+            return 1
+        prior = json.loads((args.report_dir / "coverage.json").read_text(encoding="utf-8"))
+        replaced = {(v, y) for v in args.venues for y in args.years}
+        for line in (args.data_dir / "papers.jsonl").read_text(encoding="utf-8").splitlines():
+            row = json.loads(line)
+            if (row["venue"], row["year"]) not in replaced:
+                row.pop("id", None)
+                papers.append(Paper(**row))
+        coverage.extend(row for row in prior["coverage"] if (row["venue"], row["year"]) not in replaced)
+        for row in prior.get("http_sources", []):
+            client.used.setdefault(row["url"], row)
     papers = deduplicate(papers)
     failures = enrich_missing(papers, rules, client, args.abstracts, args.workers)
     coverage.sort(key=lambda e: (VENUES.index(e["venue"]), e["year"]))
@@ -82,7 +101,7 @@ def main(argv=None) -> int:
             pass
     if curation is not None:
         options["curation_sha256"] = hashlib.sha256(args.curation.read_bytes()).hexdigest()
-    if args.rescreen:
+    if args.rescreen or args.append:
         original_options = prior.get("options", {})
         while "original_index_options" in original_options:
             original_options = original_options["original_index_options"]

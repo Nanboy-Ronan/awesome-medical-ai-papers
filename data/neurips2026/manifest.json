@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "venue": "NeurIPS",
+  "year": 2026,
+  "paper_count": 9108,
+  "abstract_count": 9108,
+  "curated_medical_count": 308,
+  "tracks": {
+    "main": 7892,
+    "evaluations-and-datasets": 970,
+    "journal-to-conference-tmlr": 63,
+    "position": 137,
+    "bridging-the-future": 6,
+    "journal-to-conference-jmlr": 16,
+    "mlrc": 16,
+    "journal-to-conference-aos": 8
+  },
+  "coverage": {
+    "venue": "NeurIPS",
+    "year": 2026,
+    "status": "indexed",
+    "sources": [
+      "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "https://neurips.cc/static/virtual/data/neurips-2026-abstracts.json"
+    ],
+    "notes": [
+      "2026 proceedings unavailable at import; official accepted presentations across all sites, deduplicated by normalized title. Named journal and other presentation tracks are retained separately. Count is export consistency only, without an independent accepted-paper total."
+    ],
+    "expected_count": null,
+    "catalog_kind": "official_accepted_presentations",
+    "raw_presentation_count": 9275,
+    "paper_count": 9108,
+    "abstract_count": 9108,
+    "count_check": "no_independent_total",
+    "candidate_count": 342,
+    "review_count": 1462,
+    "already_listed_count": 308
+  },
+  "http_sources": [
+    {
+      "url": "https://neurips.cc/static/virtual/data/neurips-2026-abstracts.json",
+      "resolved_url": "https://neurips.cc/static/virtual/data/neurips-2026-abstracts.json",
+      "fetched_at": "2026-12-03T17:48:52.939353+00:00",
+      "sha256": "d6a6ccd64d3284964994919a0eabc7d715c840d1073d9df75be8d1d4cb52f81a",
+      "bytes": 13697469,
+      "cached": true
+    },
+    {
+      "url": "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "resolved_url": "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "fetched_at": "2026-12-03T17:48:52.927231+00:00",
+      "sha256": "f64170de2dcf7e1f8d266bc76a0645bc9c004dbdda3174b79a9cd59b56aed486",
+      "bytes": 22515648,
+      "cached": true
+    }
+  ],
+  "files": {
+    "papers.jsonl.gz": "114d0846b77c3531fee13b2a1f351575327c0569406a51e379d97be2e591d333",
+    "medical_papers.csv": "c875db6697defc80854b5418ec011424733d7e543c1db7a6782d256b43ca238f"
+  },
+  "uncompressed_sha256": "2e2b970df68dd68f6028b76d782a732ed60f5732f7e551fa882159cde0cd607c",
+  "topic_rules_sha256": "f7e8fad9ebc41aff428e172fab8e1218774d10fc25510711eb1237f24b6db809"
+}

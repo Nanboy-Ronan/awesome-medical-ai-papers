@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-29T21:45:19.943798+00:00",
+  "generated_at": "2026-12-03T17:55:50.946068+00:00",
   "options": {
     "years": [
       2023,
@@ -32,7 +32,8 @@
     "include_findings": false,
     "abstracts": "none",
     "rescreen": true,
-    "curation_sha256": "ab9de47a8dbacdb11f0198f78a149e2d43dbde11a9006692b4d56af1a1204eb0",
+    "append": false,
+    "curation_sha256": "c99714371efcdb731700527b52c8d06361e8707031509d52c5234b36dd2769aa",
     "original_index_options": {
       "years": [
         2023,
@@ -67,20 +68,20 @@
     }
   },
   "rules_sha256": "d44354d3c864e331702262f5844445db8730491ad93ff4c693bfc52df184f862",
-  "readme_sha256": "b8a749d7acbe11bb0edd82b6c8943e01aec9f380132757e42ab523f200cce520",
-  "paper_count": 63145,
-  "abstract_count": 51547,
-  "readme_paper_count": 1430,
-  "readme_matched_count": 1430,
-  "candidate_count": 3566,
+  "readme_sha256": "fd6e0d8e430fd3129a072e12aeabe59153d7b470ec24f9e15c075ed7be05b389",
+  "paper_count": 72253,
+  "abstract_count": 60655,
+  "readme_paper_count": 1738,
+  "readme_matched_count": 1738,
+  "candidate_count": 5062,
   "decisions": {
-    "not_flagged": 57685,
-    "out_of_scope": 235,
-    "candidate": 1464,
-    "review": 3761
+    "not_flagged": 64944,
+    "out_of_scope": 280,
+    "candidate": 1806,
+    "review": 5223
   },
   "curation_counts": {
-    "include": 1245,
+    "include": 1553,
     "exclude": 230
   },
   "approved_unlisted_count": 0,
@@ -224,6 +225,27 @@
       "candidate_count": 153,
       "review_count": 524,
       "already_listed_count": 161
+    },
+    {
+      "venue": "NeurIPS",
+      "year": 2026,
+      "status": "indexed",
+      "sources": [
+        "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+        "https://neurips.cc/static/virtual/data/neurips-2026-abstracts.json"
+      ],
+      "notes": [
+        "2026 proceedings unavailable at import; official accepted presentations across all sites, deduplicated by normalized title. Named journal and other presentation tracks are retained separately. Count is export consistency only, without an independent accepted-paper total."
+      ],
+      "expected_count": null,
+      "catalog_kind": "official_accepted_presentations",
+      "raw_presentation_count": 9275,
+      "paper_count": 9108,
+      "abstract_count": 9108,
+      "count_check": "no_independent_total",
+      "candidate_count": 342,
+      "review_count": 1462,
+      "already_listed_count": 308
     },
     {
       "venue": "ICML",
@@ -1534,6 +1556,22 @@
       "fetched_at": "2026-10-29T16:05:22.720945+00:00",
       "sha256": "73bbfc7fb9fbf4f52eae00cebe9cbc085f27493ee2294f2e29f326ef403986f8",
       "bytes": 26803205,
+      "cached": true
+    },
+    {
+      "url": "https://neurips.cc/static/virtual/data/neurips-2026-abstracts.json",
+      "resolved_url": "https://neurips.cc/static/virtual/data/neurips-2026-abstracts.json",
+      "fetched_at": "2026-12-03T17:48:52.939353+00:00",
+      "sha256": "d6a6ccd64d3284964994919a0eabc7d715c840d1073d9df75be8d1d4cb52f81a",
+      "bytes": 13697469,
+      "cached": true
+    },
+    {
+      "url": "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "resolved_url": "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+      "fetched_at": "2026-12-03T17:48:52.927231+00:00",
+      "sha256": "f64170de2dcf7e1f8d266bc76a0645bc9c004dbdda3174b79a9cd59b56aed486",
+      "bytes": 22515648,
       "cached": true
     },
     {

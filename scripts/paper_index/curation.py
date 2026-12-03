@@ -81,6 +81,8 @@ def track_suffix(row: dict) -> str:
     if track.startswith("AAAI Technical Track on ") and "AI for Social Impact" not in track:
         return ""
     label = {"datasets-and-benchmarks": "Datasets and Benchmarks",
+             "evaluations-and-datasets": "Evaluations and Datasets",
+             "position": "Position Paper",
              "applied-data-science": "Applied Data Science"}.get(track, track)
     label = label.replace("AAAI Technical Track on ", "").replace("AAAI Special Track on ", "").removesuffix(" Track")
     return f" *[{escape(label)}]*"
@@ -150,13 +152,14 @@ def apply_curation(document: str, ledger: dict, index: dict[str, dict]) -> tuple
     for row, rendered, topic in entries.values():
         grouped[(row["venue"], row["year"])][topic].append((row["title"], rendered))
         counts[(row["venue"], row["year"])] += 1
-    table = ["<!-- curated-counts:start -->", f"**{len(entries):,} papers** across 2023–2025. "
-             "Entries use official proceedings titles and conference publication years. "
+    years = sorted({y for _, y in counts})
+    table = ["<!-- curated-counts:start -->", f"**{len(entries):,} papers** across {min(years)}–{max(years)}. "
+             "Entries use official proceedings or accepted-paper titles and conference years. "
              "See the [curation ledger](data/curation.json), [metadata corrections](docs/metadata-audit.md), "
              "and [remaining review queue](reports/candidates.md).", "",
-             "| Conference | 2023 | 2024 | 2025 | Total |", "|---|---:|---:|---:|---:|"]
+             "| Conference | " + " | ".join(map(str, years)) + " | Total |", "|---|" + "---:|" * (len(years) + 1)]
     for group, venues in GROUPS:
-        numbers = [sum(counts[(v, y)] for v in venues) for y in (2023, 2024, 2025)]
+        numbers = [sum(counts[(v, y)] for v in venues) for y in years]
         table.append(f"| {group} | " + " | ".join(str(n) for n in numbers) + f" | {sum(numbers)} |")
     table += ["", "Counts describe this curated list, not all relevant papers in each proceedings. "
               "Datasets, benchmarks, and special tracks are labeled when applicable; workshops, "
