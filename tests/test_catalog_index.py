@@ -57,6 +57,21 @@ class CatalogIndex(unittest.TestCase):
         self.assertEqual(row["medical_status"], "pending_review")
         self.assertTrue(row["stale_review"])
 
+    def test_aliases_preserve_prior_ids_and_detect_cycles(self):
+        paper = Paper("KDD", 2022, "Full Title: Subtitle", "https://doi.org/10.1145/1.2")
+        coverage = {"coverage": [{"venue": "KDD", "year": 2022, "status": "indexed", "paper_count": 1}], "http_sources": []}
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            readme = root / "README.md"
+            readme.write_text("")
+            output = root / "catalog"
+            write_index([paper], coverage, self.rules, {"reviewed": {}}, readme, output,
+                        {"legacy": "intermediate", "intermediate": paper.identity})
+            rows = [json.loads(line) for line in gzip.decompress((output / "KDD/2022.jsonl.gz").read_bytes()).decode().splitlines()]
+            self.assertEqual(rows[0]["alternate_ids"], ["intermediate", "legacy"])
+            with self.assertRaisesRegex(ValueError, "cycle"):
+                write_index([paper], coverage, self.rules, {"reviewed": {}}, readme, output, {"a": "b", "b": "a"})
+
     def test_incomplete_catalog_fails_before_writing(self):
         paper = Paper("ICML", 2025, "Clinical Model", "https://example/html/1")
         coverage = {"coverage": [{"venue": "ICML", "year": 2025, "status": "indexed", "paper_count": 2}], "http_sources": []}

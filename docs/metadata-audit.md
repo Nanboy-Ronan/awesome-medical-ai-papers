@@ -1,6 +1,6 @@
 # Metadata audit
 
-Reviewed against the 2023–2025 proceedings index. Corrections retain the original title and link in the machine-readable [curation ledger](../data/curation.json). Existing exact-title entries also use paper-specific official links where available.
+Reviewed against the 2022–2026 proceedings index. Corrections retain the original title and link in the machine-readable [curation ledger](../data/curation.json). Existing exact-title entries also use paper-specific official links where available.
 
 ## Corrections
 
@@ -51,3 +51,8 @@ Verification: [source 1](https://ojs.aaai.org/index.php/AAAI/article/view/35237)
 Unverified title: not found in the indexed KDD 2024 catalogs; previous link was the DOI for the entire proceedings. Deferred until a paper-specific primary source can confirm title and venue.
 
 Verification: [source 1](https://kdd.org/kdd2024/research-track-papers/), [source 2](https://kdd.org/kdd2024/applied-data-science-track-papers/).
+
+
+## Catalog enrichment and scope review
+
+See the [enrichment report](../reports/enrichment.md), [title proofs](../data/metadata_review.json), and [identity aliases](../data/catalog_aliases.json) for the expanded catalog. Reviewed inclusions are synchronized to README and the browse catalog. The published 2023–2025 analyses retain their original study cohort.

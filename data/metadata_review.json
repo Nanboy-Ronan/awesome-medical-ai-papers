@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "title_aliases": {
+    "https://doi.org/10.1145/3534678.3539144": {
+      "catalog_title": "Multi Armed Bandit vs. A/B Tests in E-commerce - Confidence Interval and Hypothesis Test Power Perspectives",
+      "source_title": "Multi Armed Bandit vs. A/B Tests in E-commence - Confidence Interval and Hypothesis Test Power Perspectives",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "decision": "same_paper",
+      "reason": "Exact DOI agreement and comparison of the complete titles identifies E-commence as a typographical variant of E-commerce. Preserve the registry spelling while accepting contents metadata.",
+      "canonical_title": "Multi Armed Bandit vs. A/B Tests in E-commerce - Confidence Interval and Hypothesis Test Power Perspectives"
+    },
+    "https://doi.org/10.1145/3580305.3599791": {
+      "catalog_title": "Commonsense Knowledge Graph towards Supper APP and Its Applications in Alipay",
+      "source_title": "Commonsense Knowledge Graph towards Super APP and Its Applications in Alipay",
+      "canonical_title": "Commonsense Knowledge Graph towards Super APP and Its Applications in Alipay",
+      "source": "https://kdd.org/kdd2023/wp-content/uploads/2023/08/toc.html",
+      "decision": "same_paper",
+      "reason": "Correct Supper to Super. The accepted-list and proceedings entries were compared by title and author list.",
+      "accepted_list_authors": [
+        "Xiaoling Zang (Ant Group), Binbin Hu (Ant Group), Chu Jun (Ant Group), Zhiqiang Zhang (Ant Group), Guannan Zhang (Ant Group), Jun Zhou (Ant Group), Wenliang Zhong (Ant Group)"
+      ],
+      "proceedings_authors": [
+        "Xiaoling Zang",
+        "Binbin Hu",
+        "Jun Chu",
+        "Zhiqiang Zhang",
+        "Guannan Zhang",
+        "Jun Zhou",
+        "Wenliang Zhong"
+      ]
+    },
+    "https://doi.org/10.1145/3580305.3599814": {
+      "catalog_title": "Empowering Long-Tail Item Recommendation through Cross Decoupling Network",
+      "source_title": "Empowering Long-tail Item Recommendation through Cross Decoupling Network (CDN)",
+      "canonical_title": "Empowering Long-tail Item Recommendation through Cross Decoupling Network (CDN)",
+      "source": "https://kdd.org/kdd2023/wp-content/uploads/2023/08/toc.html",
+      "decision": "same_paper",
+      "reason": "Restore the CDN acronym suffix. The accepted-list and proceedings entries were compared by title and author list.",
+      "accepted_list_authors": [
+        "Yin Zhang (Google Research, Brain Team), Ruoxi Wang (Google Research, Brain Team), Derek Zhiyuan Cheng (Google Research, Brain Team), Tiansheng Yao (Google Research, Brain Team), Xinyang Yi (Google Research, Brain Team), Lichan Hong (Google Research, Brain Team), James Caverlee (Texas AM University), Ed H. Chi (Google Research, Brain Team)"
+      ],
+      "proceedings_authors": [
+        "Yin Zhang",
+        "Ruoxi Wang",
+        "Derek Zhiyuan Cheng",
+        "Tiansheng Yao",
+        "Xinyang Yi",
+        "Lichan Hong",
+        "James Caverlee",
+        "Ed H. Chi"
+      ]
+    },
+    "https://doi.org/10.1145/3580305.3599830": {
+      "catalog_title": "Fusing Multimodal Signals on Hyper-Complex Space for Extreme Abstractive Text Summarization of Scientific Contents",
+      "source_title": "Fusing Multimodal Signals on Hyper-complex Space for Extreme Abstractive Text Summarization (TL;DR) of Scientific Contents",
+      "canonical_title": "Fusing Multimodal Signals on Hyper-complex Space for Extreme Abstractive Text Summarization (TL;DR) of Scientific Contents",
+      "source": "https://kdd.org/kdd2023/wp-content/uploads/2023/08/toc.html",
+      "decision": "same_paper",
+      "reason": "Restore the TL;DR parenthesis. The accepted-list and proceedings entries were compared by title and author list.",
+      "accepted_list_authors": [
+        "Yash Kumar Atri (IIIT Delhi), Vikram Goyal (IIIT Delhi), Tanmoy Chakraborty (IIIT Delhi)"
+      ],
+      "proceedings_authors": [
+        "Yash Kumar Atri",
+        "Vikram Goyal",
+        "Tanmoy Chakraborty"
+      ]
+    },
+    "https://doi.org/10.1145/3580305.3599368": {
+      "catalog_title": "Grace: Graph Self-Distillation and Completion to Mitigate Degree-Relatednesses",
+      "source_title": "Grace: Graph Self-Distillation and Completion to Mitigate Degree-Related Biases",
+      "canonical_title": "Grace: Graph Self-Distillation and Completion to Mitigate Degree-Related Biases",
+      "source": "https://kdd.org/kdd2023/wp-content/uploads/2023/08/toc.html",
+      "decision": "same_paper",
+      "reason": "Correct the Degree-Relatednesses transcription to Degree-Related Biases. The accepted-list and proceedings entries were compared by title and author list.",
+      "accepted_list_authors": [
+        "Hui Xu (Shanghai Jiao Tong University), Liyao Xiang (Shanghai Jiao Tong University), Femke Huang (Shanghai Jiao Tong University), Yuting Weng (Shanghai Jiao Tong University), Ruijie Xu (Shanghai Jiao Tong University), Xinbing Wang (Shanghai Jiao Tong University), Chenghu Zhou (Chinese Academy of Sciences)"
+      ],
+      "proceedings_authors": [
+        "Hui Xu",
+        "Liyao Xiang",
+        "Femke Huang",
+        "Yuting Weng",
+        "Ruijie Xu",
+        "Xinbing Wang",
+        "Chenghu Zhou"
+      ]
+    },
+    "https://doi.org/10.1145/3580305.3599532": {
+      "catalog_title": "HGCN: Tree-Likeness Modeling via Continuous and Discrete Curvature Learning",
+      "source_title": "κHGCN: Tree-likeness Modeling via Continuous and Discrete Curvature Learning",
+      "canonical_title": "κHGCN: Tree-likeness Modeling via Continuous and Discrete Curvature Learning",
+      "source": "https://kdd.org/kdd2023/wp-content/uploads/2023/08/toc.html",
+      "decision": "same_paper",
+      "reason": "Restore the Greek kappa model-name prefix. The accepted-list and proceedings entries were compared by title and author list.",
+      "accepted_list_authors": [
+        "Menglin Yang (The Chinese University of Hong Kong), Min Zhou (Huawei Technologies Co., Ltd.), Lujia Pan (Huawei Technologies Co., Ltd.), Irwin King (The Chinese University of Hong Kong)"
+      ],
+      "proceedings_authors": [
+        "Menglin Yang",
+        "Min Zhou",
+        "Lujia Pan",
+        "Irwin King"
+      ]
+    },
+    "https://doi.org/10.1145/3580305.3599871": {
+      "catalog_title": "Multi Datasource LTV User Representation",
+      "source_title": "Multi Datasource LTV User Representation (MDLUR)",
+      "canonical_title": "Multi Datasource LTV User Representation (MDLUR)",
+      "source": "https://kdd.org/kdd2023/wp-content/uploads/2023/08/toc.html",
+      "decision": "same_paper",
+      "reason": "Restore the MDLUR acronym suffix. The accepted-list and proceedings entries were compared by title and author list.",
+      "accepted_list_authors": [
+        "Junwoo Yun (Bagelcode), Wonryeol Kwak (Bagelcode), Joohyun Kim (Bagelcode)"
+      ],
+      "proceedings_authors": [
+        "Junwoo Yun",
+        "Wonryeol Kwak",
+        "Joohyun Kim"
+      ]
+    },
+    "https://doi.org/10.1145/3580305.3599905": {
+      "catalog_title": "Sequence As Genes: A User Behavior Modeling Framework for Fraud Transaction Detection in E-Commerce",
+      "source_title": "Sequence As Genes: An User Behavior Modeling Framework for Fraud Transaction Detection in E-commerce",
+      "canonical_title": "Sequence As Genes: An User Behavior Modeling Framework for Fraud Transaction Detection in E-commerce",
+      "source": "https://kdd.org/kdd2023/wp-content/uploads/2023/08/toc.html",
+      "decision": "same_paper",
+      "reason": "Adopt the proceedings article wording. The accepted-list and proceedings entries were compared by title and author list.",
+      "accepted_list_authors": [
+        "Ziming Wang (Alibaba Group), Qianru Wu (Alibaba Group), Baolin Zheng (Alibaba Group), Junjie Wang (Alibaba Group), Kaiyu Huang (Alibaba Group), Yanjie Shi (Alibaba Group)"
+      ],
+      "proceedings_authors": [
+        "Ziming Wang",
+        "Qianru Wu",
+        "Baolin Zheng",
+        "Junjie Wang",
+        "Kaiyu Huang",
+        "Yanjie Shi"
+      ]
+    },
+    "https://doi.org/10.1145/3580305.3599909": {
+      "catalog_title": "Stationary Algorithmic Balancing Over Dynamic Email Re-Ranking Problem",
+      "source_title": "Stationary Algorithmic Balancing For Dynamic Email Re-Ranking Problem",
+      "canonical_title": "Stationary Algorithmic Balancing For Dynamic Email Re-Ranking Problem",
+      "source": "https://kdd.org/kdd2023/wp-content/uploads/2023/08/toc.html",
+      "decision": "same_paper",
+      "reason": "Adopt For in the final proceedings title. The accepted-list and proceedings entries were compared by title and author list.",
+      "accepted_list_authors": [
+        "Jiayi Liu (Purdue University), Jennifer Neville (Purdue University; Microsoft Research)"
+      ],
+      "proceedings_authors": [
+        "Jiayi Liu",
+        "Jennifer Neville"
+      ]
+    },
+    "https://doi.org/10.1145/3580305.3599931": {
+      "catalog_title": "WebGLM: Towards an Efficient Web-Enhanced Question Answering System with Human Preference",
+      "source_title": "WebGLM: Towards An Efficient Web-Enhanced Question Answering System with Human Preferences",
+      "canonical_title": "WebGLM: Towards An Efficient Web-Enhanced Question Answering System with Human Preferences",
+      "source": "https://kdd.org/kdd2023/wp-content/uploads/2023/08/toc.html",
+      "decision": "same_paper",
+      "reason": "Adopt the final plural Preferences. The accepted-list and proceedings entries were compared by title and author list.",
+      "accepted_list_authors": [
+        "Xiao Liu (Tsinghua University), Hanyu Lai (Tsinghua University), Hao Yu (Beihang University), Yifan Xu (Tsinghua University), Aohan Zeng (Tsinghua University), Zhengxiao Du (Tsinghua University), Peng Zhang (Zhipu.AI), Yuxiao Dong (Tsinghua University), Jie Tang (Tsinghua University)"
+      ],
+      "proceedings_authors": [
+        "Xiao Liu",
+        "Hanyu Lai",
+        "Hao Yu",
+        "Yifan Xu",
+        "Aohan Zeng",
+        "Zhengxiao Du",
+        "Peng Zhang",
+        "Yuxiao Dong",
+        "Jie Tang"
+      ]
+    },
+    "https://doi.org/10.1145/3637528.3671940": {
+      "catalog_title": "AGS-GNN: Attribute-guided Sampling for Graph Neural Network",
+      "source_title": "AGS-GNN: Attribute-guided Sampling for Graph Neural Networks",
+      "canonical_title": "AGS-GNN: Attribute-guided Sampling for Graph Neural Networks",
+      "source": "https://api.crossref.org/works?filter=member:320,from-pub-date:2024-08-24,until-pub-date:2024-08-29,type:proceedings-article&rows=1000&select=DOI,title,subtitle,author,published",
+      "reason": "Reviewed the accepted-list and publisher title variants, with at least two matching authors and the KDD 2024 proceedings DOI prefix verified."
+    },
+    "https://doi.org/10.1145/3637528.3672010": {
+      "catalog_title": "GraphWiz: An Instruction-Following Language Model for Graph Problems",
+      "source_title": "GraphWiz: An Instruction-Following Language Model for Graph Computational Problems",
+      "canonical_title": "GraphWiz: An Instruction-Following Language Model for Graph Computational Problems",
+      "source": "https://api.crossref.org/works?filter=member:320,from-pub-date:2024-08-24,until-pub-date:2024-08-29,type:proceedings-article&rows=1000&select=DOI,title,subtitle,author,published",
+      "reason": "Reviewed the accepted-list and publisher title variants, with at least two matching authors and the KDD 2024 proceedings DOI prefix verified."
+    },
+    "https://doi.org/10.1145/3637528.3671628": {
+      "catalog_title": "Know, Grow, Protect: Using ML for Asset Protection by preventing Overdraft Fees",
+      "source_title": "Know, Grow, and Protect Net Worth: Using ML for Asset Protection by Preventing Overdraft Fees",
+      "canonical_title": "Know, Grow, and Protect Net Worth: Using ML for Asset Protection by Preventing Overdraft Fees",
+      "source": "https://api.crossref.org/works?filter=member:320,from-pub-date:2024-08-24,until-pub-date:2024-08-29,type:proceedings-article&rows=1000&select=DOI,title,subtitle,author,published",
+      "reason": "Reviewed the accepted-list and publisher title variants, with at least two matching authors and the KDD 2024 proceedings DOI prefix verified."
+    },
+    "https://doi.org/10.1145/3637528.3671522": {
+      "catalog_title": "Pre-trained KPI Anomaly Detection Model Based on Disentangled Transformer",
+      "source_title": "Pre-trained KPI Anomaly Detection Model Through Disentangled Transformer",
+      "canonical_title": "Pre-trained KPI Anomaly Detection Model Through Disentangled Transformer",
+      "source": "https://api.crossref.org/works?filter=member:320,from-pub-date:2024-08-24,until-pub-date:2024-08-29,type:proceedings-article&rows=1000&select=DOI,title,subtitle,author,published",
+      "reason": "Reviewed the accepted-list and publisher title variants, with at least two matching authors and the KDD 2024 proceedings DOI prefix verified."
+    },
+    "https://doi.org/10.1145/3637528.3672014": {
+      "catalog_title": "Statistical Models of Top-k Partial Orders with Variable k",
+      "source_title": "Statistical Models of Top- k Partial Orders",
+      "canonical_title": "Statistical Models of Top- k Partial Orders",
+      "source": "https://api.crossref.org/works?filter=member:320,from-pub-date:2024-08-24,until-pub-date:2024-08-29,type:proceedings-article&rows=1000&select=DOI,title,subtitle,author,published",
+      "reason": "Reviewed the accepted-list and publisher title variants, with at least two matching authors and the KDD 2024 proceedings DOI prefix verified."
+    },
+    "https://doi.org/10.1145/3637528.3671791": {
+      "catalog_title": "The Heterophily Snowflake Hypothesis: Training and Empowering GNNs for Heterophilic Graphs",
+      "source_title": "The Heterophilic Snowflake Hypothesis: Training and Empowering GNNs for Heterophilic Graphs",
+      "canonical_title": "The Heterophilic Snowflake Hypothesis: Training and Empowering GNNs for Heterophilic Graphs",
+      "source": "https://api.crossref.org/works?filter=member:320,from-pub-date:2024-08-24,until-pub-date:2024-08-29,type:proceedings-article&rows=1000&select=DOI,title,subtitle,author,published",
+      "reason": "Reviewed the accepted-list and publisher title variants, with at least two matching authors and the KDD 2024 proceedings DOI prefix verified."
+    },
+    "https://aclanthology.org/2024.findings-acl.778/": {
+      "catalog_title": "360^\\circREA: Towards A Reusable Experience Accumulation with 360^\\circ Assessment for Multi-Agent System",
+      "source_title": "360∘REA: Towards A Reusable Experience Accumulation with 360∘ Assessment for Multi-Agent System",
+      "canonical_title": "360∘REA: Towards A Reusable Experience Accumulation with 360∘ Assessment for Multi-Agent System",
+      "source": "https://aclanthology.org/2024.findings-acl.778/",
+      "reason": "Reviewed the rendered official article title against XML title markup: degree symbols, math font commands, and italic commands are presentation markup rather than title words."
+    },
+    "https://aclanthology.org/2024.findings-acl.187/": {
+      "catalog_title": "\\rm SP^3: Enhancing Structured Pruning via PCA Projection",
+      "source_title": "SP3: Enhancing Structured Pruning via PCA Projection",
+      "canonical_title": "SP3: Enhancing Structured Pruning via PCA Projection",
+      "source": "https://aclanthology.org/2024.findings-acl.187/",
+      "reason": "Reviewed the rendered official article title against XML title markup: degree symbols, math font commands, and italic commands are presentation markup rather than title words."
+    },
+    "https://aclanthology.org/2024.findings-acl.332/": {
+      "catalog_title": "\\textit{GeoHard}: Towards Measuring Class-wise Hardness through Modelling Class Semantics",
+      "source_title": "GeoHard: Towards Measuring Class-wise Hardness through Modelling Class Semantics",
+      "canonical_title": "GeoHard: Towards Measuring Class-wise Hardness through Modelling Class Semantics",
+      "source": "https://aclanthology.org/2024.findings-acl.332/",
+      "reason": "Reviewed the rendered official article title against XML title markup: degree symbols, math font commands, and italic commands are presentation markup rather than title words."
+    },
+    "https://aclanthology.org/2024.findings-emnlp.500/": {
+      "catalog_title": "\\textit{Refiner}: Restructure Retrieved Content Efficiently to Advance Question-Answering Capabilities",
+      "source_title": "Refiner: Restructure Retrieved Content Efficiently to Advance Question-Answering Capabilities",
+      "canonical_title": "Refiner: Restructure Retrieved Content Efficiently to Advance Question-Answering Capabilities",
+      "source": "https://aclanthology.org/2024.findings-emnlp.500/",
+      "reason": "Reviewed the rendered official article title against XML title markup: degree symbols, math font commands, and italic commands are presentation markup rather than title words."
+    },
+    "https://doi.org/10.1145/3770855.3818172": {
+      "catalog_title": "EmergentBridge: Improving Zero-Shot Cross-Modal Transfer in Core-Aligned Multimodal Models",
+      "source_title": "EmergentBridge: Improving Zero-Shot Cross-Modal Transfer in Unified Multimodal Embedding Models",
+      "canonical_title": "EmergentBridge: Improving Zero-Shot Cross-Modal Transfer in Unified Multimodal Embedding Models",
+      "source": "https://api.crossref.org/works/10.1145/3770855.3818172",
+      "reason": "Reviewed the accepted-list and publisher final-title variants for the same DOI, with at least two matching authors. Conference membership and year remain those of the official accepted list."
+    },
+    "https://doi.org/10.1145/3770855.3817453": {
+      "catalog_title": "FUSEP: A Multi-Center Benchmark for Diverse Tasks in Early Pregnancy Fetal Ultrasound Screening",
+      "source_title": "FUSEP: A Multi-Center Benchmark for Diverse Tasks in Fetal Ultrasound Screening Early Pregnancy",
+      "canonical_title": "FUSEP: A Multi-Center Benchmark for Diverse Tasks in Fetal Ultrasound Screening Early Pregnancy",
+      "source": "https://api.crossref.org/works/10.1145/3770855.3817453",
+      "reason": "Reviewed the accepted-list and publisher final-title variants for the same DOI, with at least two matching authors. Conference membership and year remain those of the official accepted list."
+    },
+    "https://doi.org/10.1145/3770855.3817938": {
+      "catalog_title": "Is Fairness Truly Fair? Towards Reliable Lipschitz Fairness in Multi-Task Learning via Fixed-$\\delta$ Alignment",
+      "source_title": "Is Fairness Truly Fair? Towards Reliable Lipschitz Fairness in Multi-Task Learning via Fixed-δ Alignment",
+      "canonical_title": "Is Fairness Truly Fair? Towards Reliable Lipschitz Fairness in Multi-Task Learning via Fixed-δ Alignment",
+      "source": "https://api.crossref.org/works/10.1145/3770855.3817938",
+      "reason": "Reviewed the accepted-list and publisher final-title variants for the same DOI, with at least two matching authors. Conference membership and year remain those of the official accepted list."
+    },
+    "https://doi.org/10.1145/3770855.3819011": {
+      "catalog_title": "Mixture-of-Residuals Meets LLM-Semantic Gene Modulation: Spatial Transcriptomic Inference from H&E Images",
+      "source_title": "Mixture-of-Residuals Meets LLM-Semantic Gene Conditioning: Interpretable Spatial Transcriptomic Prediction from H&E Images",
+      "canonical_title": "Mixture-of-Residuals Meets LLM-Semantic Gene Conditioning: Interpretable Spatial Transcriptomic Prediction from H&E Images",
+      "source": "https://api.crossref.org/works/10.1145/3770855.3819011",
+      "reason": "Reviewed the accepted-list and publisher final-title variants for the same DOI, with at least two matching authors. Conference membership and year remain those of the official accepted list."
+    },
+    "https://doi.org/10.1145/3770855.3817971": {
+      "catalog_title": "When Gradient Boosting Meets Adaption: Exploring Weak Learner Principle for Parameter Efficient Fine-tuning of LLMs",
+      "source_title": "When Gradient Boosting Meets Adapter: Exploring Weak Learners for Parameter-Efficient Fine-tuning of LLMs",
+      "canonical_title": "When Gradient Boosting Meets Adapter: Exploring Weak Learners for Parameter-Efficient Fine-tuning of LLMs",
+      "source": "https://api.crossref.org/works/10.1145/3770855.3817971",
+      "reason": "Reviewed the accepted-list and publisher final-title variants for the same DOI, with at least two matching authors. Conference membership and year remain those of the official accepted list."
+    },
+    "https://doi.org/10.1145/3711896.3736842": {
+      "catalog_title": "An Optimization Framework for Differentially Private Sparse Fine-Tuning",
+      "source_title": "SPARTA: An Optimization Framework for Differentially Private Sparse Fine-Tuning",
+      "canonical_title": "SPARTA: An Optimization Framework for Differentially Private Sparse Fine-Tuning",
+      "source": "https://api.crossref.org/works/10.1145/3711896.3736842",
+      "reason": "Reviewed the accepted-list and publisher final-title variants for the same DOI, with at least two matching authors. Conference membership and year remain those of the official accepted list."
+    },
+    "https://doi.org/10.1145/3690624.3709335": {
+      "catalog_title": "Collaborative Large Language Models and Sequential Recommendation Models for Device-Cloud Recommendation",
+      "source_title": "Collaboration of Large Language Models and Small Recommendation Models for Device-Cloud Recommendation",
+      "canonical_title": "Collaboration of Large Language Models and Small Recommendation Models for Device-Cloud Recommendation",
+      "source": "https://api.crossref.org/works/10.1145/3690624.3709335",
+      "reason": "Reviewed the accepted-list and publisher final-title variants for the same DOI, with at least two matching authors. Conference membership and year remain those of the official accepted list."
+    },
+    "https://doi.org/10.1145/3711896.3737384": {
+      "catalog_title": "FoodPuzzle: Toward Developing Large Language Models as Autonomous Flavor Scientists",
+      "source_title": "FoodPuzzle: Toward Developing Large Language Model Agents as Autonomous Flavor Scientists",
+      "canonical_title": "FoodPuzzle: Toward Developing Large Language Model Agents as Autonomous Flavor Scientists",
+      "source": "https://api.crossref.org/works/10.1145/3711896.3737384",
+      "reason": "Reviewed the accepted-list and publisher final-title variants for the same DOI, with at least two matching authors. Conference membership and year remain those of the official accepted list."
+    },
+    "https://openaccess.thecvf.com/content/ICCV2025/html/Zhong_RoboTrom-Nav_A_Unified_Framework_for_Embodied_Navigation_Integrating_Perception_Planning_ICCV_2025_paper.html": {
+      "catalog_title": "RoboTrom-Nav: A Unified Framework for Embodied Navigation Integrating Perception, Planning, and Prediction",
+      "source_title": "RoboTron-Nav: A Unified Framework for Embodied Navigation Integrating Perception, Planning, and Prediction",
+      "canonical_title": "RoboTron-Nav: A Unified Framework for Embodied Navigation Integrating Perception, Planning, and Prediction",
+      "source": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhong_RoboTrom-Nav_A_Unified_Framework_for_Embodied_Navigation_Integrating_Perception_Planning_ICCV_2025_paper.html",
+      "reason": "Reviewed the official paper citation title and author list. The catalog and URL spell RoboTrom-Nav, while the paper title spells RoboTron-Nav."
+    }
+  }
+}

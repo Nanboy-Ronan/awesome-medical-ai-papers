@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "scope": "Abstract-reviewed candidates requiring full-text verification",
+  "records": [
+    {
+      "id": "KDD:2022:estimatingindividualizedcausaleffectwithconfoundedinstruments",
+      "venue": "KDD",
+      "year": 2022,
+      "title": "Estimating Individualized Causal Effect with Confounded Instruments",
+      "url": "https://doi.org/10.1145/3534678.3539335",
+      "track": "research",
+      "abstract_source": "https://www.kdd.org/kdd2022/toc.html",
+      "review_method": "abstract_review_needs_full_text",
+      "reason": "Mendelian randomization is evaluated, but the abstract does not identify the disease or clinical endpoint.",
+      "abstract_sha256": "3cc07b04f3797c4503474b93b41dba9b998462a4b0a3d24351e017474926c1af"
+    }
+  ]
+}

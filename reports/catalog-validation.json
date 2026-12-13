@@ -1,0 +1,28 @@
+{
+  "baseline_commit": "77001fdb355282951d83749ecea152bf962071f8",
+  "paper_count": 127810,
+  "baseline_abstract_count": 81863,
+  "abstract_count": 127758,
+  "membership_preserved_after_verified_title_aliases": true,
+  "identity_aliases": 119,
+  "catalog_id_sha256": "2a89c890307c541337bce25889d60a1471a020b31781af998e8634d710686124",
+  "held_editions": 48,
+  "not_held_editions": 7,
+  "stale_scope_reviews": 0,
+  "abstract_source_provenance_complete": true,
+  "medical_status_counts": {
+    "unreviewed": 112356,
+    "pending_review": 13285,
+    "included": 1817,
+    "excluded": 352
+  },
+  "medical_index_records": 15102,
+  "audit_records_replayed": 48,
+  "audit_frame_records": 113101,
+  "snapshot_only_rebuild_byte_identical": true,
+  "unit_tests": {
+    "command": ".venv/bin/python -m unittest discover -s tests",
+    "passed": 76
+  },
+  "readme_catalog_matches": 1817
+}

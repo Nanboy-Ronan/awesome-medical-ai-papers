@@ -9,7 +9,7 @@ from pathlib import Path
 import re
 
 from .pipeline import read_readme
-from .sources import key
+from .sources import key, publication_status
 
 
 YEARS = (2023, 2024, 2025)
@@ -32,10 +32,12 @@ def display(value):
 
 def eligible(paper):
     """Exclude mixed-volume short formats; keep research and benchmark tracks."""
+    if publication_status(paper["title"]) == "withdrawn":
+        return False
     if paper["venue"] == "AAAI":
         track = paper["track"]
         return track.startswith(("AAAI Technical Track", "AAAI Special Track")) or track == "Intelligent Robots (ROB)"
-    return paper["track"] not in ("findings", "industry", "demo", "workshop", "proceedings-unclassified")
+    return paper["track"] not in ("findings", "industry", "demo", "workshop", "proceedings-unclassified", "keynote", "tutorial", "workshop-summary")
 
 
 class TopicRules:

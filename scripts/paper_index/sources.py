@@ -40,6 +40,11 @@ def key(title: str) -> str:
     return "".join(c for c in title if c.isalnum())
 
 
+def publication_status(title: str) -> str:
+    """Expose the explicit withdrawal marker retained in a source-list row."""
+    return "withdrawn" if re.match(r"^\*{0,2}WITHDRAWN/", title, re.I) else "listed"
+
+
 def soup(document: str) -> BeautifulSoup:
     return BeautifulSoup(document, "html.parser")
 
@@ -219,7 +224,12 @@ def parse_virtual(document: str, url: str, venue: str, year: int) -> tuple[list[
         title = clean(row.get("name") or row.get("title", ""))
         if not title:
             raise FetchError(f"Missing title in virtual export: {url}")
-        target = row.get("paper_url") or urljoin(url, row.get("virtualsite_url", ""))
+        review_links = {media.get("uri", "").replace("openreview.net/pdf?id=", "openreview.net/forum?id=")
+                        for media in row.get("eventmedia", [])
+                        if re.fullmatch(r"https://openreview\.net/(?:forum|pdf)\?id=[A-Za-z0-9_-]+", media.get("uri") or "")}
+        if len(review_links) > 1:
+            raise FetchError(f"Conflicting paper links in virtual export: {title}")
+        target = row.get("paper_url") or next(iter(review_links), "") or urljoin(url, row.get("virtualsite_url", ""))
         abstract = clean(row.get("abstract", ""))
         result.append(Paper(venue, year, title, target,
                             authors=[clean(a.get("fullname", "")) for a in row.get("authors", [])],
@@ -398,10 +408,11 @@ def edition_exists(venue: str, year: int) -> bool:
 
 
 class Indexer:
-    def __init__(self, client: Client, *, include_findings=False, supplement_abstracts=True):
+    def __init__(self, client: Client, *, include_findings=False, supplement_abstracts=True, metadata_reviews=None):
         self.client = client
         self.include_findings = include_findings
         self.supplement_abstracts = supplement_abstracts
+        self.metadata_reviews = metadata_reviews or {}
         self.aaai_lock = threading.Lock()
         self.aaai_issues: list[tuple[int, str, str]] | None = None
         self.aaai_archives: list[str] = []
@@ -479,7 +490,7 @@ class Indexer:
             cursor = data.get("next-cursor", "")
             if not cursor and len(seen) < total:
                 raise FetchError("Missing ACM 2022 continuation cursor")
-        metadata_url = "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-08-14,until-pub-date:2022-08-14,type:proceedings-article&rows=1000&select=DOI,title,author,abstract,published,container-title,type"
+        metadata_url = "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-08-14,until-pub-date:2022-08-14,type:proceedings-article&rows=1000&select=DOI,title,subtitle,author,abstract,published,container-title,type"
         urls.append(metadata_url)
         data = json.loads(self.client.get(metadata_url))["message"]
         metadata = {r["DOI"]: r for r in data["items"] if r["DOI"] in target_dois}
@@ -494,7 +505,11 @@ class Indexer:
             if row["DOI"] != doi or row["published"]["date-parts"][0][0] != 2022:
                 raise FetchError("KDD 2022 publisher metadata membership mismatch")
             abstract = clean(soup(row.get("abstract", "")).get_text(" "))
-            papers.append(Paper("KDD", 2022, clean(row["title"][0]), f"https://doi.org/{doi}",
+            title = clean(row["title"][0])
+            subtitle = clean(" ".join(row.get("subtitle", [])))
+            if subtitle:
+                title += ": " + subtitle
+            papers.append(Paper("KDD", 2022, title, f"https://doi.org/{doi}",
                                 "proceedings-unclassified",
                                 [clean(" ".join((a.get("given", ""), a.get("family", "")))) for a in row.get("author", [])],
                                 abstract, metadata_sources[doi] if abstract else "", [root_url, metadata_sources[doi]]))
@@ -579,6 +594,15 @@ class Indexer:
                 url = f"https://proceedings.mlr.press/v{volume}/"
                 coverage["sources"].append(url)
                 papers = parse_pmlr(self.client.get(url), url, year)
+                if self.supplement_abstracts:
+                    from .enrichment import parse_pmlr_yaml, merge_metadata
+                    metadata_url = url + "assets/bib/citeproc.yaml"
+                    try:
+                        metadata = parse_pmlr_yaml(self.client.get(metadata_url), metadata_url, year)
+                        merge_metadata(papers, metadata)
+                        coverage["sources"].append(metadata_url)
+                    except (FetchError, ValueError) as exc:
+                        coverage["notes"].append(f"PMLR bulk abstract metadata unavailable: {exc}")
             elif venue in ("ACL", "EMNLP", "NAACL"):
                 url = f"https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/{year}.{venue.lower()}.xml"
                 coverage["sources"].append(url)
@@ -608,10 +632,27 @@ class Indexer:
                         raise FetchError(f"No articles in AAAI issue: {url}")
                     papers.extend(part)
                 coverage["issue_count"] = len(selected)
-            elif venue == "KDD" and year == 2022:
-                papers, metadata_coverage = self.kdd_2022_metadata()
-                coverage.update(metadata_coverage)
-                coverage["notes"].append("Official KDD schedule JSON endpoints return 404. Membership uses ACM-deposited Crossref proceedings metadata, enumerating the full ACM 2022 DOI inventory and selecting the verified proceedings DOI prefix/year. Tracks remain unclassified and may include additional proceedings formats; metadata count does not establish an independent accepted-research total.")
+            elif venue == "KDD" and year in (2022, 2023):
+                from .enrichment import parse_acm_toc
+                url = ("https://www.kdd.org/kdd2022/toc.html" if year == 2022 else
+                       "https://kdd.org/kdd2023/wp-content/uploads/2023/08/toc.html")
+                coverage["sources"].append(url)
+                try:
+                    contents = parse_acm_toc(self.client.get(url), url, year)
+                    for paper in contents:
+                        proof = self.metadata_reviews.get(paper.url, {})
+                        if proof.get("source") == url and proof.get("source_title") == paper.title and proof.get("canonical_title"):
+                            paper.title = proof["canonical_title"]
+                    papers = contents if year == 2022 else [p for p in contents if p.track in ("research", "applied-data-science")]
+                    coverage["catalog_kind"] = "official_proceedings_contents"
+                    coverage["proceedings_record_count"] = len(contents)
+                    coverage["notes"].append("Official full proceedings contents provides complete titles, DOI links, abstracts, and publication sections. KDD 2022 retains all formats with explicit labels; KDD 2023 membership remains research and ADS.")
+                except (FetchError, ValueError) as exc:
+                    if year != 2022:
+                        raise
+                    papers, metadata_coverage = self.kdd_2022_metadata()
+                    coverage.update(metadata_coverage)
+                    coverage["notes"].append(f"Official contents unavailable ({exc}); ACM-deposited Crossref metadata fallback retains unclassified proceedings records.")
             elif venue == "KDD" and year == 2026:
                 url = "https://kdd2026.kdd.org/papers/"
                 coverage["sources"].append(url)
@@ -636,7 +677,7 @@ class Indexer:
             if len(papers) < 100:
                 raise FetchError(f"Suspiciously small catalog ({len(papers)} papers)")
             coverage["status"] = "indexed"
-            if self.supplement_abstracts and venue in ("CVPR", "ICCV", "ECCV", "NeurIPS", "ICML", "ICLR") and not ((venue == "ICLR" and year in (2022, 2023)) or (venue == "NeurIPS" and year == 2026)):
+            if self.supplement_abstracts and any(not p.abstract for p in papers) and venue in ("CVPR", "ICCV", "ECCV", "NeurIPS", "ICML", "ICLR") and not ((venue == "ICLR" and year in (2022, 2023)) or (venue == "NeurIPS" and year == 2026)):
                 url = bulk_url(venue, year)
                 coverage["supplement_url"] = url
                 try:

@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "verified": [
+    {
+      "id": "KDD:2024:howtoavoidjumpingtoconclusionsmeasuringtherobustnessofoutstandingfactsinknowledgegraphs",
+      "venue": "KDD",
+      "year": 2024,
+      "title": "How to Avoid Jumping to Conclusions: Measuring the Robustness of Outstanding Facts in Knowledge Graphs",
+      "url": "https://doi.org/10.1145/3637528.3671763",
+      "source": "https://api.openalex.org/works?filter=doi%3Ahttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671914%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671700%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3672055%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3672045%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671916%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671702%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671585%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671602%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671929%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671807%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671917%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671830%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671710%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3672044%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671603%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671627%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671622%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671812%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671925%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671643%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671821%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671961%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671946%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671610%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671861%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3672053%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671660%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3672038%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671987%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671789%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671763%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671589%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671744%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3672004%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671794%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671557%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671703%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671875%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671787%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671751&per-page=100&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+      "abstract_sha256": "d7a72148aff2492659ebcecfdd4ed412c8790d7da914b7878679c09dd46f03ed"
+    },
+    {
+      "id": "CVPR:2026:reasonedittowardsreasoningenhancedimageeditingmodels",
+      "venue": "CVPR",
+      "year": 2026,
+      "title": "ReasonEdit: Towards Reasoning-Enhanced Image Editing Models",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yin_ReasonEdit_Towards_Reasoning-Enhanced_Image_Editing_Models_CVPR_2026_paper.html",
+      "source": "https://openaccess.thecvf.com/content/CVPR2026/html/Yin_ReasonEdit_Towards_Reasoning-Enhanced_Image_Editing_Models_CVPR_2026_paper.html",
+      "abstract_sha256": "d0c349dacd4fc89127210ba1b7e9e72a1600c3f8c04c2fff9e82db797b05cc42"
+    },
+    {
+      "id": "AAAI:2026:causalercamultimodalframeworkwithcausalpromptingforemotionrecognitioninconversationswithlargelanguagemodels",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "Causal-ERC: A Multimodal Framework with Causal Prompting for Emotion Recognition in Conversations with Large Language Models",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40402",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/40402",
+      "abstract_sha256": "d1fc2db4f110cd2d414562c6afcd87220b08b5c52acbe622e5a67f327d21bb7b"
+    },
+    {
+      "id": "ICCV:2023:pretrainingfreeimagemanipulationlocalizationthroughnonmutuallyexclusivecontrastivelearning",
+      "venue": "ICCV",
+      "year": 2023,
+      "title": "Pre-Training-Free Image Manipulation Localization through Non-Mutually Exclusive Contrastive Learning",
+      "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Zhou_Pre-Training-Free_Image_Manipulation_Localization_through_Non-Mutually_Exclusive_Contrastive_Learning_ICCV_2023_paper.html",
+      "source": "https://openaccess.thecvf.com/content/ICCV2023/html/Zhou_Pre-Training-Free_Image_Manipulation_Localization_through_Non-Mutually_Exclusive_Contrastive_Learning_ICCV_2023_paper.html",
+      "abstract_sha256": "6666d90a4a5824e307a79033c21d82b561bd41aa5bfc794d00352476ca8fbfde"
+    },
+    {
+      "id": "CVPR:2022:openworldinstancesegmentationexploitingpseudogroundtruthfromlearnedpairwiseaffinity",
+      "venue": "CVPR",
+      "year": 2022,
+      "title": "Open-World Instance Segmentation: Exploiting Pseudo Ground Truth From Learned Pairwise Affinity",
+      "url": "https://openaccess.thecvf.com/content/CVPR2022/html/Wang_Open-World_Instance_Segmentation_Exploiting_Pseudo_Ground_Truth_From_Learned_Pairwise_CVPR_2022_paper.html",
+      "source": "https://openaccess.thecvf.com/content/CVPR2022/html/Wang_Open-World_Instance_Segmentation_Exploiting_Pseudo_Ground_Truth_From_Learned_Pairwise_CVPR_2022_paper.html",
+      "abstract_sha256": "bbac4c9197916fc6fb07d8bc6aaa7073fb2d0754f3e507a2cd8f8966cd2e34d7"
+    }
+  ],
+  "http_sources": [
+    {
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yin_ReasonEdit_Towards_Reasoning-Enhanced_Image_Editing_Models_CVPR_2026_paper.html",
+      "resolved_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yin_ReasonEdit_Towards_Reasoning-Enhanced_Image_Editing_Models_CVPR_2026_paper.html",
+      "fetched_at": "2026-12-13T12:15:07.120569+00:00",
+      "sha256": "90fe31b953ab11c66a045d6cfa196832dd7f7bc9a3b8788f4cb93d3700bce7b0",
+      "bytes": 6989,
+      "cached": true
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40402",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/40402",
+      "fetched_at": "2026-12-13T12:06:46.153468+00:00",
+      "sha256": "7d4bc4f6806847cf60a82d7f612447fca366dbdee7b6bddb2d90b4406afa6467",
+      "bytes": 24365,
+      "cached": true
+    },
+    {
+      "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Zhou_Pre-Training-Free_Image_Manipulation_Localization_through_Non-Mutually_Exclusive_Contrastive_Learning_ICCV_2023_paper.html",
+      "resolved_url": "https://openaccess.thecvf.com/content/ICCV2023/html/Zhou_Pre-Training-Free_Image_Manipulation_Localization_through_Non-Mutually_Exclusive_Contrastive_Learning_ICCV_2023_paper.html",
+      "fetched_at": "2026-12-13T12:27:16.029643+00:00",
+      "sha256": "fa5ff22e89d92add4adc17d3de4cd5232826a7ed01b08353eace5d2ccc79331f",
+      "bytes": 6685,
+      "cached": false
+    },
+    {
+      "url": "https://openaccess.thecvf.com/content/CVPR2022/html/Wang_Open-World_Instance_Segmentation_Exploiting_Pseudo_Ground_Truth_From_Learned_Pairwise_CVPR_2022_paper.html",
+      "resolved_url": "https://openaccess.thecvf.com/content/CVPR2022/html/Wang_Open-World_Instance_Segmentation_Exploiting_Pseudo_Ground_Truth_From_Learned_Pairwise_CVPR_2022_paper.html",
+      "fetched_at": "2026-12-13T12:27:16.511405+00:00",
+      "sha256": "394f2720cae43fdb84eec5d7b52cbe0f3a09c9390d1e40001f86776ba2ef8ad0",
+      "bytes": 6270,
+      "cached": false
+    }
+  ]
+}

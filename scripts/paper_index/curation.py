@@ -5,7 +5,7 @@ from __future__ import annotations
 from collections import Counter, defaultdict
 import re
 
-from .pipeline import escape, is_paper_url
+from .pipeline import escape, is_paper_url, review_is_stale
 from .sources import key
 
 
@@ -54,7 +54,7 @@ def validate_ledger(ledger: dict, index: dict[str, dict]) -> None:
                 raise ValueError(f"Missing exclusion reason: {identity}")
             continue
         source = index.get(identity)
-        if not source or any(row[field] != source[field] for field in ("venue", "year", "title", "track")):
+        if not source or review_is_stale(row, source):
             raise ValueError(f"Curated metadata differs from catalog: {identity}")
         if not row.get("summary") or not row.get("sources") or not is_paper_url(row["url"]):
             raise ValueError(f"Missing summary, provenance, or paper-specific URL: {identity}")
@@ -188,7 +188,7 @@ def apply_curation(document: str, ledger: dict, index: dict[str, dict]) -> tuple
 
 
 def render_audit(ledger: dict) -> str:
-    lines = ["# Metadata audit", "", "Reviewed against the 2023–2025 proceedings index. "
+    lines = ["# Metadata audit", "", "Reviewed against the 2022–2026 proceedings index. "
              "Corrections retain the original title and link in the machine-readable "
              "[curation ledger](../data/curation.json). Existing exact-title entries also use "
              "paper-specific official links where available.", "", "## Corrections", ""]
@@ -205,4 +205,10 @@ def render_audit(ledger: dict) -> str:
             continue
         lines += [f"### {escape(row['old_title'])}", "", row["original_entry"], "", row["reason"], "",
                   "Verification: " + ", ".join(f"[source {i}]({url})" for i, url in enumerate(row["sources"], 1)) + ".", ""]
+    lines += ["", "## Catalog enrichment and scope review", "",
+              "See the [enrichment report](../reports/enrichment.md), "
+              "[title proofs](../data/metadata_review.json), and "
+              "[identity aliases](../data/catalog_aliases.json) for the expanded catalog. "
+              "Reviewed inclusions are synchronized to README and the browse catalog. "
+              "The published 2023–2025 analyses retain their original study cohort."]
     return "\n".join(lines).rstrip() + "\n"

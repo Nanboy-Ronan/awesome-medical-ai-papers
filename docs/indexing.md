@@ -70,7 +70,7 @@ earlier runs.
 | ICLR 2022–2023 | Official accepted-presentation export; reported as a fallback | Included in the same export |
 | ACL, EMNLP, NAACL | Official ACL Anthology XML, main/long/short volumes and separately labeled Findings | Included in XML |
 | AAAI | All archive pages covering the requested years, then all technical and special-track volumes | Individual article metadata with `--abstracts candidates` or `all` |
-| KDD | Official Research and Applied Data Science lists; also Datasets and Benchmarks in 2025 | Crossref abstracts for DOI-bearing records with `--abstracts candidates` or `all`, when supplied |
+| KDD | Official 2022–2023 proceedings contents; later official accepted lists with tracks | Full 2022–2023 abstracts, verified 2024 DOI links, and supplemental OpenAlex DOI abstracts; source attribution retained |
 
 AAAI mixed special-track volumes retain their article section labels, so senior
 member presentations and journal-track material can be reviewed separately.
@@ -195,9 +195,9 @@ paper is missing. In particular:
 - Abstract coverage is reported for every edition. Titles without abstracts are
   searched by title only; `--abstracts all` can reduce that gap where the source
   exposes paper-specific metadata.
-- KDD's official accepted-paper lists are identified as such, rather than being
-  presented as a publisher-verified proceedings count. Older KDD lists do not
-  always provide individual paper links or abstracts.
+- KDD accepted-list sources remain distinguished from full proceedings contents.
+  The enrichment workflow resolves older shared links with publisher metadata
+  and retains track types, title variants, and abstract provenance.
 - An `indexed` catalog means its configured source pages were parsed. An
   independently stated total is checked when the source supplies one; otherwise
   the report explicitly says `no_independent_total`.
@@ -295,16 +295,16 @@ and medical scope state. The manifest includes source coverage, source response
 hashes, abstract counts, file checksums, and scope-review counts. A paper with no
 current keyword match remains in this complete catalog. Medical scope review
 and topic classification have independent outputs. Of the 127,810 records,
-81,863 have abstracts and 45,947 currently lack an indexed abstract.
+127,758 have abstracts and 52 currently lack an indexed abstract.
 
 | Medical status | Meaning | Current count |
 |---|---|---:|
-| `included` | Explicit inclusion or an existing curated README entry | 1,738 |
-| `pending_review` | A screening match or stale decision requiring scope review | 9,767 |
-| `excluded` | An explicit reviewed exclusion | 230 |
-| `unreviewed` | No current screening match and no reviewed scope decision | 116,075 |
+| `included` | Explicit inclusion or an existing curated README entry | 1,817 |
+| `pending_review` | A screening match or stale decision requiring scope review | 13,285 |
+| `excluded` | An explicit reviewed exclusion | 352 |
+| `unreviewed` | No current screening match and no reviewed scope decision | 112,356 |
 
-The compressed `medical_index.csv.gz` provides the 11,505 included or pending
+The compressed `medical_index.csv.gz` provides the 15,102 included or pending
 records for review, sorted by conference, year, and stable catalog identity.
 Rule-level biology exclusions remain pending until an explicit review resolves
 scope. Existing abstract-only matches are included in this queue. The full
@@ -315,6 +315,13 @@ The catalog and medical index contain no analysis topic assignments. Topic
 rules in `config/research_topics.json` are applied downstream, after selecting
 an explicit scope cohort. Pending and unreviewed counts must accompany any
 claim of medical coverage. Missing abstracts remain a retrieval gap.
+
+This enrichment pass added 45,895 abstracts and 79 approved medical records.
+The [progress report](../reports/enrichment.md) separates those additions from
+the remaining review queue, the fixed omission audit, and the 52 abstract gaps.
+Publication type and withdrawal status are retained separately from medical
+scope. The manifest records 119 title-identity aliases, and each affected shard
+retains the prior IDs.
 
 The snapshot can be validated and rebuilt without the ignored local JSONL.
 
@@ -342,19 +349,37 @@ completeness additionally requires broad candidate review and checks of
 unflagged records. Missing abstracts and unresolved tracks remain explicit.
 
 ECCV 2026 uses its official accepted-presentation export because the ECVA archive
-has no 2026 records at retrieval. KDD 2022's official schedule JSON returns 404,
-and ACM's site rejects automated access. Its catalog uses ACM-deposited Crossref
-metadata instead. The importer verifies the proceedings DOI and ISBN, enumerates
-all 28,140 ACM 2022 proceedings-article DOI records with a continuation cursor,
-and selects the 534 records whose DOI belongs to the KDD proceedings. Full
-metadata is retrieved for every selected DOI. The index labels these records
-`proceedings-unclassified`, since the volume also contains additional formats.
-They are excluded from research-only denominators until their tracks are
-resolved. The metadata count establishes publisher-record coverage for that
-volume and does not independently establish an accepted research-paper total.
+has no 2026 records at retrieval. KDD 2022 and 2023 now use the official full
+proceedings contents for full titles, individual DOI links, abstracts, and track
+labels. KDD 2022 retains all 534 proceedings records, explicitly separating 459
+research/ADS/Health Day papers from 75 keynote, tutorial, and workshop-summary
+records. KDD 2023 retains the existing 496 research and ADS papers.
+
+The earlier KDD 2022 Crossref inventory is retained as source provenance and as
+an importer fallback. That path verifies the proceedings DOI and ISBN, enumerates
+the ACM 2022 proceedings-article inventory, and selects the volume's DOI prefix.
+Fallback records remain unclassified until a section source resolves their type.
+KDD 2024's 562 accepted-list records now have publisher-verified independent DOI
+links. Supplemental OpenAlex abstracts use exact DOI/title joins and retain the
+conference year. [Enrichment methods](enrichment.md) describe these sources,
+identity aliases, recovery steps, scope reviews, and omission sampling.
 
 `--catalogs-only` skips optional bulk abstract downloads while retaining
 available abstracts from the previous output index, matched within the same
 conference and year. The existing published topic studies retain their
 2023–2025 comparison window. Broader topic sorting and trend analysis can use
 the new index after choosing and reviewing a medical cohort.
+
+## Synchronize the reviewed browse catalog
+
+After scope decisions are approved, run `scripts/apply_curation.py` to update
+README, `scripts/build_taxonomy.py` for the overview figure,
+`index_papers.py --rescreen --offline` to refresh an existing local JSONL index,
+and rebuild the full catalog. Then run `scripts/export_curated_catalog.py` and
+`scripts/build_site.py`. The complete browse CSV is stored in
+`data/curated/medical_papers.csv`, with input and output checksums in its
+manifest. It contains reviewed entries across 2022–2026.
+
+Website navigation labels use the existing title rules. The published
+2023–2025 analyses retain their original cohort and data files; publishing
+new reviewed papers does not expand those studies automatically.

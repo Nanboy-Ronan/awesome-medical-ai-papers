@@ -2,11 +2,13 @@
 
 > A curated list of medical AI, healthcare AI, and medical imaging papers published at top CS/AI conferences: **CVPR, NeurIPS, ICLR, ICML, ICCV, ECCV, ACL, EMNLP, NAACL, AAAI, KDD**, and more.
 
-The full conference index covers **2022–2026** across the 11 conference families. Curated sections currently cover **2023–2025**, plus **NeurIPS 2026** accepted papers. Organized by conference publication year, which may differ from the arXiv submission year. Contributions welcome — see [Contributing](#contributing).
+The full conference index covers **2022–2026** across the 11 conference families. Curated sections cover reviewed papers from **2022–2026**; historical scope review is ongoing. Organized by conference publication year, which may differ from the arXiv submission year. Contributions welcome — see [Contributing](#contributing).
 
 NeurIPS 2026 adds **308 reviewed medical papers** from the [official accepted-paper listing](https://neurips.cc/virtual/2026/papers.html). The [complete 9,108-paper catalog](data/neurips2026/papers.jsonl.gz) includes authors, abstracts, tracks, and source links for later analysis. See [coverage and reuse](docs/indexing.md#neurips-2026-accepted-paper-snapshot).
 
-[Full conference index](data/catalog/manifest.json) · [Medical inclusion and review index](data/catalog/medical_index.csv.gz) · [Index-first workflow](docs/indexing.md#persistent-catalog-and-medical-index)
+[Full conference index](data/catalog/manifest.json) · [Medical inclusion and review index](data/catalog/medical_index.csv.gz) · [Index-first workflow](docs/indexing.md#persistent-catalog-and-medical-index) · [Abstract enrichment and scope review](docs/enrichment.md)
+
+[Enrichment and scope-review progress](reports/enrichment.md) records abstract coverage, reviewed decisions, and remaining gaps. Approved papers are synchronized across the medical index, the conference sections below, and the searchable catalog. Pending candidates remain outside the curated list.
 
 [Browse papers](#cvpr) · [Problem-discovery reading guide](reports/science/README.md) · [Research and open data](reports/analysis/README.md) · [中文研究摘要](docs/research-summary.zh-CN.md) · [Searchable catalog](https://nanboy-ronan.github.io/awesome-medical-ai-papers/#catalog)
 
@@ -19,19 +21,19 @@ For agentic systems in medical imaging, see the companion list [Awesome Medical 
 ---
 
 <!-- curated-counts:start -->
-**1,738 papers** across 2023–2026. Entries use official proceedings or accepted-paper titles and conference years. See the [curation ledger](data/curation.json), [metadata corrections](docs/metadata-audit.md), and [remaining review queue](reports/candidates.md).
+**1,817 papers** across 2022–2026. Entries use official proceedings or accepted-paper titles and conference years. See the [curation ledger](data/curation.json), [metadata corrections](docs/metadata-audit.md), and [remaining review queue](reports/candidates.md).
 
-| Conference | 2023 | 2024 | 2025 | 2026 | Total |
-|---|---:|---:|---:|---:|---:|
-| CVPR | 43 | 77 | 89 | 0 | 209 |
-| NeurIPS | 57 | 98 | 161 | 308 | 624 |
-| ICML | 10 | 24 | 52 | 0 | 86 |
-| ICLR | 13 | 24 | 52 | 0 | 89 |
-| ICCV / ECCV | 40 | 69 | 86 | 0 | 195 |
-| ACL / EMNLP | 51 | 51 | 95 | 0 | 197 |
-| NAACL | 0 | 17 | 19 | 0 | 36 |
-| AAAI | 49 | 68 | 124 | 0 | 241 |
-| KDD | 19 | 15 | 27 | 0 | 61 |
+| Conference | 2022 | 2023 | 2024 | 2025 | 2026 | Total |
+|---|---:|---:|---:|---:|---:|---:|
+| CVPR | 0 | 43 | 77 | 89 | 0 | 209 |
+| NeurIPS | 4 | 57 | 98 | 161 | 308 | 628 |
+| ICML | 5 | 10 | 24 | 52 | 0 | 91 |
+| ICLR | 5 | 13 | 24 | 52 | 0 | 94 |
+| ICCV / ECCV | 4 | 40 | 69 | 86 | 0 | 199 |
+| ACL / EMNLP | 8 | 51 | 51 | 95 | 0 | 205 |
+| NAACL | 4 | 0 | 17 | 19 | 0 | 40 |
+| AAAI | 5 | 49 | 68 | 124 | 0 | 246 |
+| KDD | 43 | 19 | 15 | 27 | 1 | 105 |
 
 Counts describe this curated list, not all relevant papers in each proceedings. Datasets, benchmarks, and special tracks are labeled when applicable; workshops, doctoral/student abstracts, and pure molecular/genomics work are outside the current scope.
 <!-- curated-counts:end -->
@@ -1103,6 +1105,23 @@ Publication share and submission acceptance rate have different denominators. Se
 
 ---
 
+### NeurIPS 2022
+
+#### 🔬 Medical Imaging & Segmentation
+
+- **[AMOS: A Large-Scale Abdominal Multi-Organ Benchmark for Versatile Medical Image Segmentation](https://proceedings.neurips.cc/paper_files/paper/2022/hash/ee604e1bedbd069d9fc9328b7b9584be-Abstract-Datasets_and_Benchmarks.html)** — Introduces the AMOS abdominal organ segmentation benchmark with 500 CT and 100 MRI scans and annotations for 15 organs. *[Datasets and Benchmarks]*
+
+#### 🧫 Computational Pathology & Microscopy
+
+- **[Bi-directional Weakly Supervised Knowledge Distillation for Whole Slide Image Classification](https://proceedings.neurips.cc/paper_files/paper/2022/hash/62c9aa4d48329a85d1e36d5b6d0a6a32-Abstract-Conference.html)** — Uses bidirectional knowledge distillation between bag and instance classifiers for weakly supervised whole-slide pathology classification.
+
+#### 📋 Clinical NLP, EHR & Healthcare
+
+- **[Additive MIL: Intrinsically Interpretable Multiple Instance Learning for Pathology](https://proceedings.neurips.cc/paper_files/paper/2022/hash/82764461a05e933cc2fd9d312e107d12-Abstract-Conference.html)** — Makes pathology multiple-instance classifiers spatially interpretable, checking attribution against regions used by pathologists and model failure cases.
+- **[Benchmarking Heterogeneous Treatment Effect Models through the Lens of Interpretability](https://proceedings.neurips.cc/paper_files/paper/2022/hash/4fd7b4ed13f78b9ba7afcd9d01615896-Abstract-Datasets_and_Benchmarks.html)** — Benchmarks treatment-effect interpretation on semi-synthetic data built from Twins and TCGA covariates, with simulated treatment assignments and outcomes. *[Datasets and Benchmarks]*
+
+---
+
 ## ICML
 
 ### ICML 2025
@@ -1239,6 +1258,24 @@ Publication share and submission acceptance rate have different denominators. Se
 
 - **[Functional Neural Networks: Shift invariant models for functional data with applications to EEG classification](https://proceedings.mlr.press/v202/heinrichs23a.html)** — Models smooth functional signals with shift-invariant networks, including EEG classification.
 - **[Sliced-Wasserstein on Symmetric Positive Definite Matrices for M/EEG Signals](https://proceedings.mlr.press/v202/bonet23a.html)** — Compares covariance distributions of M/EEG signals using a sliced-Wasserstein distance on positive-definite matrices.
+
+---
+
+### ICML 2022
+
+#### 🔬 Medical Imaging & Segmentation
+
+- **[Dual Decomposition of Convex Optimization Layers for Consistent Attention in Medical Images](https://proceedings.mlr.press/v162/ron22a.html)** — Enforces consistent attention explanations across network layers for prediction from weakly annotated medical images.
+
+#### 📋 Clinical NLP, EHR & Healthcare
+
+- **[A Tree-based Model Averaging Approach for Personalized Treatment Effect Estimation from Heterogeneous Data Sources](https://proceedings.mlr.press/v162/tan22a.html)** — Estimates personalized treatment effects across heterogeneous sites, evaluated on oxygen therapy effects on hospital survival and simulations.
+- **[Disentangling Disease-related Representation from Obscure for Disease Prediction](https://proceedings.mlr.press/v162/wang22f.html)** — Classifies benign and malignant mammogram masses under tissue obscuration, evaluated on DDSM and three clinical datasets.
+- **[Learning of Cluster-based Feature Importance for Electronic Health Record Time-series](https://proceedings.mlr.press/v162/aguiar22a.html)** — Clusters EHR trajectories into clinically interpretable phenotypes for disease progression and deterioration prediction, evaluated in two medical settings.
+
+#### 🧠 Neuroimaging, EEG & Brain AI
+
+- **[A Deep Learning Approach for the Segmentation of Electroencephalography Data in Eye Tracking Applications](https://proceedings.mlr.press/v162/wolf22a.html)** — Segments ocular events from human EEG and evaluates generalization to EEG sleep-stage segmentation.
 
 ---
 
@@ -1396,6 +1433,21 @@ Publication share and submission acceptance rate have different denominators. Se
 #### 🫀 Physiological Signals & Medical Time Series
 
 - **[BSTT: A Bayesian Spatial-Temporal Transformer for Sleep Staging](https://openreview.net/forum?id=ZxdkjTgK_Dl)** — Uses a Bayesian spatial-temporal transformer for sleep staging.
+
+---
+
+### ICLR 2022
+
+#### 🔬 Medical Imaging & Segmentation
+
+- **[A Biologically Interpretable Graph Convolutional Network to Link Genetic Risk Pathways and Imaging Phenotypes of Disease](https://openreview.net/forum?id=Lwr8We4MIxn)** — Combines genetic pathways and functional MRI for schizophrenia classification and interpretable disease-associated imaging biomarkers.
+- **[Solving Inverse Problems in Medical Imaging with Score-Based Generative Models](https://openreview.net/forum?id=vaRCHVj0uGI)** — Reconstructs CT and MRI from partial measurements using score-based generative image priors, testing generalization across measurement processes.
+
+#### 🧠 Neuroimaging, EEG & Brain AI
+
+- **[CADDA: Class-wise Automatic Differentiable Data Augmentation for EEG Signals](https://openreview.net/forum?id=6IYp-35L-xJ)** — Learns class-specific augmentation policies for EEG signals, including sleep-stage classification.
+- **[DriPP: Driven Point Processes to Model Stimuli Induced Patterns in M/EEG Signals](https://openreview.net/forum?id=d_2lcDh0Y9c)** — Models stimulus-linked human EEG and MEG events with driven point processes, evaluated on standard MEG datasets.
+- **[Self-Supervised Graph Neural Networks for Improved Electroencephalographic Seizure Analysis](https://openreview.net/forum?id=k9bx1EfHI_-)** — Detects, classifies and localizes epileptic seizures using graph representations and self-supervised learning on a large EEG dataset.
 
 ---
 
@@ -1662,6 +1714,20 @@ Publication share and submission acceptance rate have different denominators. Se
 - **[Enhancing Modality-Agnostic Representations via Meta-Learning for Brain Tumor Segmentation](https://openaccess.thecvf.com/content/ICCV2023/html/Konwer_Enhancing_Modality-Agnostic_Representations_via_Meta-Learning_for_Brain_Tumor_Segmentation_ICCV_2023_paper.html)** — Meta-learns brain tumor representations robust to missing or changing modalities.
 - **[Scratch Each Other's Back: Incomplete Multi-Modal Brain Tumor Segmentation via Category Aware Group Self-Support Learning](https://openaccess.thecvf.com/content/ICCV2023/html/Qiu_Scratch_Each_Others_Back_Incomplete_Multi-Modal_Brain_Tumor_Segmentation_via_ICCV_2023_paper.html)** — Uses class-aware self-support learning for incomplete-modality brain tumor segmentation.
 - **[SFHarmony: Source Free Domain Adaptation for Distributed Neuroimaging Analysis](https://openaccess.thecvf.com/content/ICCV2023/html/Dinsdale_SFHarmony_Source_Free_Domain_Adaptation_for_Distributed_Neuroimaging_Analysis_ICCV_2023_paper.html)** — Adapts distributed neuroimaging models without source-domain data.
+
+---
+
+### ECCV 2022
+
+#### 🔬 Medical Imaging & Segmentation
+
+- **[Auto-FedRL: Federated Hyperparameter Optimization for Multi-Institutional Medical Image Segmentation](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/1129_ECCV_2022_paper.php)** — Optimizes federated learning hyperparameters for COVID-19 CT lesion and abdominal CT pancreas segmentation, alongside CIFAR-10 experiments.
+- **[ConCL: Concept Contrastive Learning for Dense Prediction Pre-training in Pathology Images](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/3250_ECCV_2022_paper.php)** — Benchmarks and pre-trains self-supervised representations for dense detection and segmentation in pathology images.
+- **["Delving into Universal Lesion Segmentation: Method, Dataset, and Benchmark"](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/6472_ECCV_2022_paper.php)** — Introduces SegLesion and a benchmark for universal lesion segmentation from CT slices, with a knowledge-embedding segmentation baseline.
+
+#### 📋 Clinical NLP, EHR & Healthcare
+
+- **[Check and Link: Pairwise Lesion Correspondence Guides Mammogram Mass Detection](https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/263_ECCV_2022_paper.php)** — Detects breast masses in paired mammograms using supervised lesion correspondence, evaluated on DDSM and an in-house dataset.
 
 ---
 
@@ -1954,6 +2020,34 @@ Publication share and submission acceptance rate have different denominators. Se
 
 ---
 
+### ACL 2022
+
+#### 🤖 Foundation Models & Vision-Language
+
+- **[Differentiable Multi-Agent Actor-Critic for Multi-Step Radiology Report Summarization](https://aclanthology.org/2022.acl-long.109/)** — Summarizes radiology reports through sentence and keyword extraction followed by generation, evaluated at two clinical sites.
+
+#### 📋 Clinical NLP, EHR & Healthcare
+
+- **[A Novel Framework Based on Medical Concept Driven Attention for Explainable Medical Code Prediction via External Knowledge](https://aclanthology.org/2022.findings-acl.110/)** — Predicts clinical codes from medical notes with concept-based explanations and external knowledge, evaluated on a coding benchmark. *[findings]*
+- **[A Risk-Averse Mechanism for Suicidality Assessment on Social Media](https://aclanthology.org/2022.acl-short.70/)** — Assesses suicide risk from Reddit posts with a classifier that abstains on uncertain predictions, using the C-SSRS severity framework.
+- **[Discriminative Marginalized Probabilistic Neural Method for Multi-Document Summarization of Medical Literature](https://aclanthology.org/2022.acl-long.15/)** — Generates multi-document summaries of medical literature, evaluated on biomedical systematic-review data.
+
+#### 🧠 Neuroimaging, EEG & Brain AI
+
+- **[Decoding Part-of-Speech from Human EEG Signals](https://aclanthology.org/2022.acl-long.156/)** — Decodes linguistic categories from human EEG recorded during reading, within human brain-signal decoding scope.
+
+---
+
+### EMNLP 2022
+
+#### 📋 Clinical NLP, EHR & Healthcare
+
+- **[A Speaker-Aware Co-Attention Framework for Medical Dialogue Information Extraction](https://aclanthology.org/2022.emnlp-main.315/)** — Extracts structured medical information from doctor-patient dialogues using speaker-aware attention, evaluated on public medical dialogue datasets.
+- **[ClinicalT5: A Generative Language Model for Clinical Text](https://aclanthology.org/2022.findings-emnlp.398/)** — Pre-trains a T5 generative model on clinical text and evaluates multiple clinical NLP tasks and datasets. *[findings]*
+- **[D4: a Chinese Dialogue Dataset for Depression-Diagnosis-Oriented Chat](https://aclanthology.org/2022.emnlp-main.156/)** — Builds psychiatrist-annotated simulated depression consultations and benchmarks diagnosis-oriented dialogue, symptom summaries, depression severity and suicide risk.
+
+---
+
 ## NAACL
 
 ### NAACL 2025
@@ -2012,6 +2106,20 @@ Publication share and submission acceptance rate have different denominators. Se
 #### 🧠 Neuroimaging, EEG & Brain AI
 
 - **[MapGuide: A Simple yet Effective Method to Reconstruct Continuous Language from Brain Activities](https://aclanthology.org/2024.naacl-long.211/)** — Reconstructs continuous language from brain activity.
+
+---
+
+### NAACL 2022
+
+#### 🤖 Foundation Models & Vision-Language
+
+- **[Improving Neural Models for Radiology Report Retrieval with Lexicon-based Automated Annotation](https://aclanthology.org/2022.naacl-main.253/)** — Retrieves radiology findings and patient cohorts from clinical reports using lexicon-based annotation and sentence models.
+
+#### 📋 Clinical NLP, EHR & Healthcare
+
+- **[Event Detection for Suicide Understanding](https://aclanthology.org/2022.findings-naacl.150/)** — Introduces suicide-related event detection from public discussion posts, including suicide actions, ideation, risk factors and protective factors. *[findings]*
+- **[Literature-Augmented Clinical Outcome Prediction](https://aclanthology.org/2022.findings-naacl.33/)** — Combines patient notes with retrieved medical literature for clinical outcome prediction, including in-hospital mortality. *[findings]*
+- **[Natural Language Inference with Self-Attention for Veracity Assessment of Pandemic Claims](https://aclanthology.org/2022.naacl-main.107/)** — Introduces COVID-19 claim verification data and models for evidence retrieval and public-health misinformation assessment.
 
 ---
 
@@ -2327,7 +2435,36 @@ Publication share and submission acceptance rate have different denominators. Se
 
 ---
 
+### AAAI 2022
+
+#### 🔬 Medical Imaging & Segmentation
+
+- **[Deep Implicit Statistical Shape Models for 3D Medical Image Delineation](https://ojs.aaai.org/index.php/AAAI/article/view/20110)** — Uses implicit statistical shape representations for liver and larynx delineation, with internal and external clinical imaging evaluation.
+
+#### 🤖 Foundation Models & Vision-Language
+
+- **[Clinical-BERT: Vision-Language Pre-training for Radiograph Diagnosis and Reports Generation](https://ojs.aaai.org/index.php/AAAI/article/view/20204)** — Pre-trains a radiograph vision-language model for diagnosis and report generation, evaluated on MIMIC-CXR, IU X-Ray, COV-CTR and NIH.
+
+#### 📋 Clinical NLP, EHR & Healthcare
+
+- **[Context-Aware Health Event Prediction via Transition Functions on Dynamic Disease Graphs](https://ojs.aaai.org/index.php/AAAI/article/view/20380)** — Predicts health events from dynamic disease graphs and patient visits, evaluated on two real-world EHR datasets.
+- **[Diaformer: Automatic Diagnosis via Symptoms Sequence Generation](https://ojs.aaai.org/index.php/AAAI/article/view/20365)** — Generates symptom-inquiry and diagnosis sequences for automatic disease diagnosis on three public datasets.
+
+#### 🧠 Neuroimaging, EEG & Brain AI
+
+- **[Clustering Interval-Censored Time-Series for Disease Phenotyping](https://ojs.aaai.org/index.php/AAAI/article/view/20570)** — Corrects interval censoring when clustering clinical time series for heart failure and Parkinson's disease phenotyping.
+
+---
+
 ## KDD
+
+### KDD 2026
+
+#### 🔬 Medical Imaging & Segmentation
+
+- **[FUSEP: A Multi-Center Benchmark for Diverse Tasks in Fetal Ultrasound Screening Early Pregnancy](https://doi.org/10.1145/3770855.3817453)** — Introduces 4,017 early-pregnancy fetal ultrasound images from three hospitals, with anatomical box annotations and object-detection and domain-adaptation benchmarks. *[Datasets and Benchmarks]*
+
+---
 
 ### KDD 2025
 
@@ -2416,28 +2553,90 @@ Publication share and submission acceptance rate have different denominators. Se
 - **[A Look into Causal Effects under Entangled Treatment in Graphs: Investigating the Impact of Contact on MRSA Infection](https://doi.org/10.1145/3580305.3599763)** — Estimates effects of contact on MRSA infection under entangled graph treatments. *[Applied Data Science]*
 - **[Assisting Clinical Decisions for Scarcely Available Treatment via Disentangled Latent Representation](https://doi.org/10.1145/3580305.3599774)** — Uses disentangled representations to support decisions about sparsely observed treatments. *[Applied Data Science]*
 - **[Conditional Neural ODE Processes for Individual Disease Progression Forecasting: A Case Study on COVID-19](https://doi.org/10.1145/3580305.3599792)** — Forecasts individual disease progression with conditional neural ODE processes. *[Applied Data Science]*
-- **[Deep Offline Reinforcement Learning for Real-World Treatment Optimization Applications](https://doi.org/10.1145/3580305.3599800)** — Applies offline deep reinforcement learning to real-world treatment optimization. *[Applied Data Science]*
+- **[Deep Offline Reinforcement Learning for Real-world Treatment Optimization Applications](https://doi.org/10.1145/3580305.3599800)** — Applies offline deep reinforcement learning to real-world treatment optimization. *[Applied Data Science]*
 - **[Doctor Specific Tag Recommendation for Online Medical Record Management](https://doi.org/10.1145/3580305.3599810)** — Recommends clinician-specific tags for managing medical records. *[Applied Data Science]*
-- **[Expert Knowledge-Aware Image Difference Graph Representation Learning for Difference-Aware Medical Visual Question Answering](https://arxiv.org/abs/2307.11986)** — Knowledge graph encoding expert-defined difference relationships between paired medical images for difference-aware VQA on MIMIC-Diff-VQA benchmark. *[Applied Data Science]*
+- **[Expert Knowledge-Aware Image Difference Graph Representation Learning for Difference-Aware Medical Visual Question Answering](https://doi.org/10.1145/3580305.3599819)** — Knowledge graph encoding expert-defined difference relationships between paired medical images for difference-aware VQA on MIMIC-Diff-VQA benchmark. *[Applied Data Science]*
 - **[FedPseudo: Privacy-Preserving Pseudo Value-Based Deep Learning Models for Federated Survival Analysis](https://doi.org/10.1145/3580305.3599348)** — Preserves privacy in federated survival analysis with pseudo values.
 - **[Granger Causal Chain Discovery for Sepsis-Associated Derangements via Continuous-Time Hawkes Processes](https://doi.org/10.1145/3580305.3599369)** — Models causal chains of sepsis-related derangements with continuous-time Hawkes processes.
 - **[MedLink: De-Identified Patient Health Record Linkage](https://doi.org/10.1145/3580305.3599427)** — Links de-identified patient health records across data sources.
 - **[Self-supervised Classification of Clinical Multivariate Time Series using Time Series Dynamics](https://doi.org/10.1145/3580305.3599954)** — Uses temporal dynamics for self-supervised classification of clinical multivariate time series. *[Applied Data Science]*
 - **[Towards Suicide Prevention from Bipolar Disorder with Temporal Symptom-Aware Multitask Learning](https://doi.org/10.1145/3580305.3599917)** — Models temporal symptoms for multitask suicide-risk analysis in bipolar disorder. *[Applied Data Science]*
 - **[TWIN: Personalized Clinical Trial Digital Twin Generation](https://doi.org/10.1145/3580305.3599534)** — Generates personalized digital twins of clinical trials.
-- **[Warpformer: A Multi-Scale Modeling Approach for Irregular Clinical Time Series](https://doi.org/10.1145/3580305.3599543)** — Models irregular clinical time series through multiscale temporal warping.
-- **[Web-Based Long-Term Spine Treatment Outcome Forecasting](https://doi.org/10.1145/3580305.3599545)** — Forecasts long-term outcomes of spine treatments.
+- **[Warpformer: A Multi-scale Modeling Approach for Irregular Clinical Time Series](https://doi.org/10.1145/3580305.3599543)** — Models irregular clinical time series through multiscale temporal warping.
+- **[Web-based Long-term Spine Treatment Outcome Forecasting](https://doi.org/10.1145/3580305.3599545)** — Forecasts long-term outcomes of spine treatments.
 
 #### 🧠 Neuroimaging, EEG & Brain AI
 
 - **[Interpretable Sparsification of Brain Graphs: Better Practices and Effective Designs for Graph Neural Networks](https://doi.org/10.1145/3580305.3599394)** — Studies interpretable sparsification of brain graphs for graph neural networks.
-- **[MBrain: A Multi-Channel Self-Supervised Learning Framework for Brain Signals](https://doi.org/10.1145/3580305.3599426)** — Pretrains multichannel brain-signal representations through self-supervision.
-- **[Multimodal Indoor Localisation in Parkinson’s Disease for Detecting Medication Use: Observational Pilot Study in a Free-Living Setting](https://doi.org/10.1145/3580305.3599872)** — Studies multimodal indoor localization for detecting medication use in Parkinson's disease. *[Applied Data Science]*
+- **[MBrain: A Multi-channel Self-Supervised Learning Framework for Brain Signals](https://doi.org/10.1145/3580305.3599426)** — Pretrains multichannel brain-signal representations through self-supervision.
+- **[Multimodal Indoor Localisation in Parkinson's Disease for Detecting Medication Use: Observational Pilot Study in a Free-Living Setting](https://doi.org/10.1145/3580305.3599872)** — Studies multimodal indoor localization for detecting medication use in Parkinson's disease. *[Applied Data Science]*
 - **[One-shot Joint Extraction, Registration and Segmentation of Neuroimaging Data](https://doi.org/10.1145/3580305.3599452)** — Jointly extracts, registers, and segments neuroimaging data from a single example.
 
 #### 🫀 Physiological Signals & Medical Time Series
 
 - **[ECGGAN: A Framework for Effective and Interpretable Electrocardiogram Anomaly Detection](https://doi.org/10.1145/3580305.3599812)** — Detects ECG anomalies with an interpretable generative adversarial framework. *[Applied Data Science]*
+
+---
+
+### KDD 2022
+
+#### 🔬 Medical Imaging & Segmentation
+
+- **[DP-GAT: A Framework for Image-based Disease Progression Prediction](https://doi.org/10.1145/3534678.3539113)** — Predicts disease progression and performs 3D medical image segmentation on real medical imaging datasets. *[Applied Data Science]*
+- **[Predicting Age-Related Macular Degeneration Progression with Contrastive Attention and Time-Aware LSTM](https://doi.org/10.1145/3534678.3539163)** — Uses longitudinal fundus images and patient information to predict late age-related macular degeneration and identify progression subphenotypes. *[Applied Data Science]*
+
+#### 📋 Clinical NLP, EHR & Healthcare
+
+- **[4SDrug: Symptom-based Set-to-set Small and Safe Drug Recommendation](https://doi.org/10.1145/3534678.3539089)** — Recommends compact, safe drug sets from symptoms using real-world EHR data and drug-interaction penalties. *[Applied Data Science]*
+- **[Activity Trajectory Generation via Modeling Spatiotemporal Dynamics](https://doi.org/10.1145/3534678.3542671)** — Generates activity trajectories and evaluates their utility for COVID-19 spread simulation. *[health-day]*
+- **[Automatic Phenotyping by a Seed-guided Topic Model](https://doi.org/10.1145/3534678.3542675)** — Infers longitudinal disease phenotypes from multimodal EHR codes using phenotype-guided topic modeling. *[health-day]*
+- **[Characterizing Covid Waves via Spatio-Temporal Decomposition](https://doi.org/10.1145/3534678.3539136)** — Decomposes COVID-19 case data into epidemic waves and their spatial epicenters. *[Applied Data Science]*
+- **[ChemicalX: A Deep Learning Library for Drug Pair Scoring](https://doi.org/10.1145/3534678.3539023)** — Provides a deep-learning library and benchmarks for drug interactions, polypharmacy side effects, and combination scoring. *[Applied Data Science]*
+- **[COSSUM: Towards Conversation-Oriented Structured Summarization for Automatic Medical Insurance Assessment](https://doi.org/10.1145/3534678.3539116)** — Generates structured summaries of claimant conversations for medical insurance assessment. *[Applied Data Science]*
+- **[Counseling Summarization Using Mental Health Knowledge Guided Utterance Filtering](https://doi.org/10.1145/3534678.3539187)** — Summarizes psychotherapy conversations using PHQ-9-informed counseling components and clinical evaluation. *[Applied Data Science]*
+- **[Counterfactual Phenotyping with Censored Time-to-Events](https://doi.org/10.1145/3534678.3539110)** — Discovers treatment-response phenotypes from censored outcomes in randomized cardiovascular clinical trials. *[Applied Data Science]*
+- **[DDR: Dialogue Based Doctor Recommendation for Online Medical Service](https://doi.org/10.1145/3534678.3539201)** — Recommends doctors for online consultations using patient profiles and patient-doctor dialogue. *[Applied Data Science]*
+- **[Deconfounding Actor-Critic Network with Policy Adaptation for Dynamic Treatment Regimes](https://doi.org/10.1145/3534678.3539413)** — Uses electronic health records to learn individualized mechanical ventilation policies, evaluated on semi-synthetic and two real-world datasets with patient outcome rewards.
+- **[Disentangled Dynamic Heterogeneous Graph Learning for Opioid Overdose Prediction](https://doi.org/10.1145/3534678.3539279)** — Predicts opioid over-prescribing risk using one year of prescription drug monitoring records, directly addressing medication safety and overdose prevention.
+- **[Dynamic Network Anomaly Modeling of Cell-Phone Call Detail Records for Infectious Disease Surveillance](https://doi.org/10.1145/3534678.3542678)** — Links mobile call records to influenza diagnoses for individual diagnosis-date prediction and population infectious disease surveillance. *[health-day]*
+- **[Effective Social Network-Based Allocation of COVID-19 Vaccines](https://doi.org/10.1145/3534678.3542673)** — Evaluates COVID-19 vaccine allocation on a Virginia contact network using infections, hospitalizations, and deaths as outcomes. *[health-day]*
+- **[Fair and Interpretable Models for Survival Analysis](https://doi.org/10.1145/3534678.3539259)** — Studies fairness and interpretability in censored survival prediction, with cancer death as a clinical target and three real-world survival datasets.
+- **[Fast Mining and Forecasting of Co-evolving Epidemiological Data Streams](https://doi.org/10.1145/3534678.3539078)** — Models and forecasts epidemiological case, death, and recovery time series across locations, with real outbreak data evaluation. *[Applied Data Science]*
+- **[Generative Adversarial Networks Enhanced Pre-training for Insufficient Electronic Health Records Modeling](https://doi.org/10.1145/3534678.3539020)** — Augments scarce electronic health records with generative pre-training, evaluated on three healthcare datasets and a maternal and child hospital deployment. *[Applied Data Science]*
+- **[HiPAL: A Deep Framework for Physician Burnout Prediction Using Activity Logs in Electronic Health Records](https://doi.org/10.1145/3534678.3539056)** — Predicts physician burnout using more than 15 million EHR activity logs from a medical center, addressing healthcare workforce health. *[Applied Data Science]*
+- **[Improving Data-driven Heterogeneous Treatment Effect Estimation Under Structure Uncertainty](https://doi.org/10.1145/3534678.3539444)** — Evaluates causal feature selection on the semi-synthetic IHDP infant development benchmark, alongside synthetic and other real-world datasets.
+- **[Interpretability, Then What? Editing Machine Learning Models to Reflect Human Knowledge and Values](https://doi.org/10.1145/3534678.3539074)** — Provides interactive editing of interpretable models used by physicians to investigate and correct pneumonia and sepsis risk predictors. *[Applied Data Science]*
+- **[Interpretable Personalized Experimentation](https://doi.org/10.1145/3534678.3539175)** — Evaluates interpretable treatment policies on a semi-synthetic COVID-19 Remdesivir trial benchmark and IHDP infant-cognition data, alongside Meta and marketing applications. *[Applied Data Science]*
+- **[Learning Causal Effects on Hypergraphs](https://doi.org/10.1145/3534678.3539299)** — Evaluates treatment-effect estimation on a human contact network with simulated face-covering interventions and infection-risk outcomes; covariates and outcomes are synthetic.
+- **[Learning Differential Operators for Interpretable Time Series Modeling](https://doi.org/10.1145/3534678.3539245)** — Forecasts respiration rate from irregular ICU measurements in the PhysioNet 2012 challenge dataset, alongside finance and energy benchmarks.
+- **[M3Care: Learning with Missing Modalities in Multimodal Healthcare Data](https://doi.org/10.1145/3534678.3539388)** — Handles missing modalities in multimodal patient electronic health records to perform clinical prediction on real healthcare datasets.
+- **[Medical Dialogue Response Generation with Pivotal Information Recalling](https://doi.org/10.1145/3534678.3542674)** — Generates medical dialogue responses using patient conversation history and medical knowledge, evaluated on two medical dialogue datasets. *[health-day]*
+- **[Medical Symptom Detection in Intelligent Pre-Consultation Using Bi-directional Hard-Negative Noise Contrastive Estimation](https://doi.org/10.1145/3534678.3539124)** — Extracts medical symptoms from patient pre-consultation queries to prepare clinical records and support doctors. *[Applied Data Science]*
+- **[MetaV: A Meta-Verifier Approach to Task-Agnostic Model Fingerprinting](https://doi.org/10.1145/3534678.3539257)** — Evaluates model ownership verification on a skin cancer diagnosis network, providing a medical AI model security application.
+- **[Multi-fidelity Hierarchical Neural Processes](https://doi.org/10.1145/3534678.3539364)** — Evaluates multi-fidelity surrogate modeling on epidemiology simulations, including high-dimensional disease modeling outputs.
+- **[Multiwave COVID-19 Prediction from Social Awareness Using Web Search and Mobility Data](https://doi.org/10.1145/3534678.3539172)** — Forecasts COVID-19 waves in Tokyo from mobility and symptom-related search history, evaluated across four pandemic waves. *[Applied Data Science]*
+- **[Precise Mobility Intervention for Epidemic Control Using Unobservable Information via Deep Reinforcement Learning](https://doi.org/10.1145/3534678.3539195)** — Learns mobility interventions for COVID-19 control, accounting for asymptomatic infections and delayed epidemic outcomes. *[Applied Data Science]*
+- **[Reinforcement Learning Enhances the Experts: Large-scale COVID-19 Vaccine Allocation with Multi-factor Contact Network](https://doi.org/10.1145/3534678.3542679)** — Optimizes COVID-19 vaccine allocation on city contact networks, evaluating infections and deaths in three metropolitan areas. *[health-day]*
+- **[Retrieval-Based Gradient Boosting Decision Trees for Disease Risk Assessment](https://doi.org/10.1145/3534678.3539052)** — Predicts disease risk from clinical records and reports hospital deployment for venous thromboembolism risk assessment. *[Applied Data Science]*
+- **[SAMCNet: Towards a Spatially Explainable AI Approach for Classifying MxIF Oncology Data](https://doi.org/10.1145/3534678.3539168)** — Classifies multiplex immunofluorescence oncology data using spatial cell interactions, evaluated on multiple cancer datasets. *[Applied Data Science]*
+- **[Scalable Online Disease Diagnosis via Multi-Model-Fused Actor-Critic Reinforcement Learning](https://doi.org/10.1145/3534678.3542672)** — Learns symptom inquiry and disease classification for online patient dialogue agents, evaluated on synthetic and real-world diagnostic data. *[health-day]*
+- **[User Engagement in Mobile Health Applications](https://doi.org/10.1145/3534678.3542681)** — Analyzes engagement with the Safe Delivery health-worker app in India and Ethiopia to support maternal healthcare training and digital health delivery. *[health-day]*
+
+#### 🧠 Neuroimaging, EEG & Brain AI
+
+- **[BrainNet: Epileptic Wave Detection from SEEG with Hierarchical Graph Diffusion Learning](https://doi.org/10.1145/3534678.3539178)** — Detects epileptic waves in patient SEEG recordings with hierarchical graph diffusion learning. *[Applied Data Science]*
+- **[Data-Efficient Brain Connectome Analysis via Multi-Task Meta-Learning](https://doi.org/10.1145/3534678.3542680)** — Transfers graph representations across brain-connectome datasets for data-efficient disease-related analysis. *[health-day]*
+- **[Deep Learning for Prognosis Using Task-fMRI: A Novel Architecture and Training Scheme](https://doi.org/10.1145/3534678.3539362)** — Uses task fMRI to predict treatment improvement in recent-onset childhood schizophrenia, with subject-wise evaluation.
+- **[Deep Representations for Time-varying Brain Datasets](https://doi.org/10.1145/3534678.3539301)** — Models human brain dynamics from fMRI and diffusion imaging, including brain subnetworks and subject-level neuroimaging representations.
+- **[ERNet: Unsupervised Collective Extraction and Registration in Neuroimaging Data](https://doi.org/10.1145/3534678.3539227)** — Jointly extracts and registers brain regions in 3D MRI, evaluated on real neuroimaging datasets.
+
+#### 🫀 Physiological Signals & Medical Time Series
+
+- **[What Makes Good Contrastive Learning on Small-Scale Wearable-based Tasks?](https://doi.org/10.1145/3534678.3539134)** — Evaluates wearable inertial-signal activity recognition on UniMiB SHAR, including eight types of falls, alongside daily-activity benchmarks. *[Applied Data Science]*
+
+#### 🏥 Surgical AI
+
+- **[Perioperative Predictions with Interpretable Latent Representation](https://doi.org/10.1145/3534678.3539190)** — Predicts postoperative complications, surgery duration, ICU stay, and mortality using two perioperative datasets and MIMIC-III. *[Applied Data Science]*
 
 ---
 

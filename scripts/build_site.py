@@ -3,6 +3,7 @@
 
 from collections import Counter, defaultdict
 import csv
+import hashlib
 from html import escape as h
 import json
 from pathlib import Path
@@ -40,16 +41,25 @@ class Site:
         self.repo = self.config["repository"]
         self.report = root / "reports/analysis"
         self.summary = json.loads((self.report / "summary.json").read_text())
-        self.rows = load_csv(self.report / "medical_papers.csv")
+        current = root / "data/curated/medical_papers.csv"
+        if current.exists():
+            current_manifest = json.loads((current.parent / "manifest.json").read_text())
+            if (current_manifest["readme_sha256"] != hashlib.sha256((root / "README.md").read_bytes()).hexdigest()
+                    or current_manifest["medical_papers_sha256"] != hashlib.sha256(current.read_bytes()).hexdigest()):
+                raise ValueError("Browse catalog checksums differ; rerun export_curated_catalog.py")
+        self.rows = load_csv(current if current.exists() else self.report / "medical_papers.csv")
         self.catalog_fields = list(self.rows[0])
-        for supplement in sorted((root / "data").glob("*/medical_papers.csv")):
-            self.rows.extend(load_csv(supplement))
+        if not current.exists():
+            for supplement in sorted((root / "data").glob("*/medical_papers.csv")):
+                self.rows.extend(load_csv(supplement))
         self.years = sorted({int(row["year"]) for row in self.rows})
         self.period = f"{min(self.years)}–{max(self.years)}"
         readme = read_readme(root / "README.md")
         presentations = json.loads((root / "data/presentations.json").read_text())["papers"]
         if {(r['venue'],int(r['year']),key(r['title'])) for r in self.rows} != {(r['venue'],r['year'],key(r['title'])) for r in readme}:
-            raise ValueError("Analysis corpus is stale relative to README; rerun analyze_research.py")
+            raise ValueError("Browse catalog is stale relative to README; rerun export_curated_catalog.py")
+        if len(self.rows) != len(readme):
+            raise ValueError("Duplicate papers in the browse catalog")
         descriptions = {}
         for line in (root / "README.md").read_text().splitlines():
             match = re.match(r"- \*\*\[(.+?)\]\(https?://[^\s)]+\)\*\*.*? — (.+)", line)
@@ -139,7 +149,7 @@ class Site:
 <p class="muted" id="result-count" role="status">A selection of recent papers. Enable JavaScript to search the complete catalog.</p><div id="search-results" class="papers">{self.cards(self.rows[:12])}</div><button class="button secondary" id="show-more" hidden>Show more papers</button>
 <noscript><p>All papers remain available without JavaScript through the conference, year, and topic pages.</p></noscript></section>
 <section class="section"><div class="section-title"><h2>Browse research domains</h2><p>Multi-label title rules; a paper may belong to more than one domain.</p></div><div class="browse-grid topics">{topic_links}</div></section>
-<section class="faq"><h2>Questions about the collection</h2><details><summary>What is included?</summary><p>Medical AI and healthcare papers from CVPR, NeurIPS, ICML, ICLR, ICCV, ECCV, ACL, EMNLP, NAACL, AAAI, and KDD in 2023–2025, plus NeurIPS 2026 accepted papers. Research datasets, benchmarks, and named special tracks are labeled. Specialist medical conferences, workshops, doctoral abstracts, and pure molecular discovery are outside this snapshot.</p></details>
+<section class="faq"><h2>Questions about the collection</h2><details><summary>What is included?</summary><p>Medical AI and healthcare papers from CVPR, NeurIPS, ICML, ICLR, ICCV, ECCV, ACL, EMNLP, NAACL, AAAI, and KDD in {self.period}. Research datasets, benchmarks, and named special tracks are labeled. Specialist medical conferences, workshops, doctoral abstracts, and pure molecular discovery are outside this snapshot.</p></details>
 <details><summary>Is the list exhaustive?</summary><p>No. We index full conference catalogs before screening, then curate relevant papers. Broader candidates remain in a public review queue. The observed medical shares are lower bounds within the indexed corpus.</p></details>
 <details><summary>Are publication shares acceptance rates?</summary><p>No. A publication share divides medical accepted papers by all accepted papers. A submission acceptance rate requires accepted and rejected submissions. Our decision-rate study is limited to ICLR public snapshots.</p></details>
 <details><summary>How can I contribute or cite this?</summary><p>Submit a paper with its official title, conference year, paper-specific source, and a short summary through <a href="{self.repo}/issues/new/choose">GitHub</a>. Use <a href="{self.repo}/blob/main/CITATION.cff">CITATION.cff</a> for attribution. If the resource helps your work, a GitHub star makes it easy to bookmark and discover.</p></details></section>'''
@@ -207,7 +217,7 @@ class Site:
             self.listing("topics/"+slug(topic)+"/",topic+f" Papers, {self.period}",[r for r in self.rows if topic in r["domains"]],"This topic page uses explicit multi-label title rules. Papers can appear on more than one topic page; no match is not evidence of no relevant research.")
         self.research_pages()
         self.layout("about/","Medical AI Dataset Methodology, Sources & Citation","How this medical AI paper collection is indexed, curated, analyzed, and cited, including limitations of topic proxies and conference acceptance-rate estimates.",
-                    f'<section class="page-heading"><p class="eyebrow">Sources, methods, and attribution</p><h1>A research resource you can inspect.</h1><p>We enumerate official conference catalogs before screening, keep unflagged records locally, and curate relevant medical and healthcare research. Every analysis publishes its data, rules, and denominator.</p></section><h2>Scope</h2><p>The catalog covers eleven conference families in 2023–2025, plus NeurIPS 2026 accepted papers. The published research studies cover 2023–2025. It includes research papers and labeled benchmark/special tracks. It excludes workshops, student/doctoral abstracts, faculty highlights, and pure molecular research.</p><h2>Coverage and uncertainty</h2><p>The collection is not exhaustive. Pending candidates remain public, and accepted-list fallbacks and missing abstracts are documented. Medical shares are observed lower bounds in the indexed corpus. ICLR decision rates use a third-party historical submission snapshot and a consistent title proxy; they do not identify causal reviewer preferences.</p><h2>Reproduce and cite</h2><p><a href="{self.repo}/blob/main/docs/research-methodology.md">Research methodology</a> · <a href="{self.repo}/blob/main/docs/indexing.md">Indexing documentation</a> · <a href="{self.repo}/blob/main/reports/coverage.md">Coverage report</a> · <a href="{self.repo}/blob/main/CITATION.cff">Citation metadata</a></p><pre>python scripts/index_papers.py --abstracts candidates\npython scripts/fetch_submissions.py --source snapshot\npython scripts/analyze_research.py\npython scripts/build_site.py</pre><h2>Licensing</h2><p>Repository curation, code, and original analysis are dedicated under CC0. Original papers and external datasets retain their respective rights. Links and derived metadata do not transfer ownership of the underlying works.</p>')
+                    f'<section class="page-heading"><p class="eyebrow">Sources, methods, and attribution</p><h1>A research resource you can inspect.</h1><p>We enumerate official conference catalogs before screening, keep unflagged records locally, and curate relevant medical and healthcare research. Every analysis publishes its data, rules, and denominator.</p></section><h2>Scope</h2><p>The curated catalog covers eleven conference families in {self.period}. Historical scope review is ongoing. The published research studies cover 2023–2025. It includes research papers and labeled benchmark/special tracks. It excludes workshops, student/doctoral abstracts, faculty highlights, and pure molecular research.</p><h2>Coverage and uncertainty</h2><p>The collection is not exhaustive. Pending candidates remain public, and accepted-list fallbacks and missing abstracts are documented. Medical shares are observed lower bounds in the indexed corpus. ICLR decision rates use a third-party historical submission snapshot and a consistent title proxy; they do not identify causal reviewer preferences.</p><h2>Reproduce and cite</h2><p><a href="{self.repo}/blob/main/docs/research-methodology.md">Research methodology</a> · <a href="{self.repo}/blob/main/docs/indexing.md">Indexing documentation</a> · <a href="{self.repo}/blob/main/reports/coverage.md">Coverage report</a> · <a href="{self.repo}/blob/main/CITATION.cff">Citation metadata</a></p><pre>python scripts/index_papers.py --abstracts candidates\npython scripts/fetch_submissions.py --source snapshot\npython scripts/analyze_research.py\npython scripts/build_site.py</pre><h2>Licensing</h2><p>Repository curation, code, and original analysis are dedicated under CC0. Original papers and external datasets retain their respective rights. Links and derived metadata do not transfer ownership of the underlying works.</p>')
         ns="http://www.sitemaps.org/schemas/sitemap/0.9"
         ET.register_namespace("",ns)
         tree=ET.Element("{"+ns+"}urlset")

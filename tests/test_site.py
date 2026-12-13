@@ -11,10 +11,24 @@ import xml.etree.ElementTree as ET
 from bs4 import BeautifulSoup
 
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
-from build_site import Site
+from build_site import Site, load_csv, ROOT
+from paper_index.pipeline import read_readme
+from paper_index.sources import key
 
 
 class CatalogSite(unittest.TestCase):
+    def test_current_catalog_includes_reviewed_history_and_keeps_study_cohort(self):
+        site = Site()
+        identities = {(r['venue'], r['year'], key(r['title'])) for r in site.rows}
+        self.assertEqual(identities, {(r['venue'], r['year'], key(r['title'])) for r in read_readme(ROOT / 'README.md')})
+        self.assertIn(2022, site.years)
+        self.assertTrue(any(r['venue'] == 'KDD' and r['year'] == 2026 for r in site.rows))
+        study = load_csv(ROOT / 'reports/analysis/medical_papers.csv')
+        study_keys = {(r['venue'], int(r['year']), key(r['title'])) for r in study}
+        self.assertTrue(study_keys <= identities)
+        self.assertEqual(len(study), site.summary['curated_papers'])
+        self.assertTrue(all(year in (2023, 2024, 2025) for _, year, _ in study_keys))
+
     def test_all_internal_paths_resolve_and_titles_are_unique(self):
         with tempfile.TemporaryDirectory() as directory:
             out=Path(directory)

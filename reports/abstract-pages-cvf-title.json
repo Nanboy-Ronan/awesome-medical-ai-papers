@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-13T13:05:14.421487+00:00",
+  "venues": [
+    "ICCV"
+  ],
+  "years": [
+    2025
+  ],
+  "requested": 1,
+  "verified_count": 1,
+  "failed_count": 0,
+  "verified": [
+    {
+      "id": "ICCV:2025:robotronnavaunifiedframeworkforembodiednavigationintegratingperceptionplanningandprediction",
+      "venue": "ICCV",
+      "year": 2025,
+      "title": "RoboTron-Nav: A Unified Framework for Embodied Navigation Integrating Perception, Planning, and Prediction",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhong_RoboTrom-Nav_A_Unified_Framework_for_Embodied_Navigation_Integrating_Perception_Planning_ICCV_2025_paper.html",
+      "source": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhong_RoboTrom-Nav_A_Unified_Framework_for_Embodied_Navigation_Integrating_Perception_Planning_ICCV_2025_paper.html",
+      "abstract_sha256": "2c55ba160fae6248e0abfcce72810483a4c4bfc7acaf4294b2422cdfd66c1a15"
+    }
+  ],
+  "failures": [],
+  "http_sources": [
+    {
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhong_RoboTrom-Nav_A_Unified_Framework_for_Embodied_Navigation_Integrating_Perception_Planning_ICCV_2025_paper.html",
+      "resolved_url": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhong_RoboTrom-Nav_A_Unified_Framework_for_Embodied_Navigation_Integrating_Perception_Planning_ICCV_2025_paper.html",
+      "fetched_at": "2026-12-13T12:44:19.085615+00:00",
+      "sha256": "5a3b270649080a0fb7e945c62a2a0d1b281bf8e0b71d7d559191728fa378abf9",
+      "bytes": 6393,
+      "cached": true
+    }
+  ]
+}

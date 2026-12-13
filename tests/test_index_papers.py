@@ -110,6 +110,16 @@ class Parsers(unittest.TestCase):
         with self.assertRaises(FetchError):
             parse_virtual(json.dumps({**data, "next": "page2"}), "url", "ICLR", 2023)
 
+    def test_legacy_virtual_openreview_links_from_event_media(self):
+        row = {"name": "Clinical Study", "eventtype": "Poster", "abstract": "A study", "eventmedia": [
+            {"name": "OpenReview", "uri": "https://openreview.net/forum?id=paper_1"},
+            {"name": "Slides", "uri": "/slides.pdf"}]}
+        papers, _ = parse_virtual(json.dumps([row]), "https://iclr.cc/export", "ICLR", 2022)
+        self.assertEqual(papers[0].url, "https://openreview.net/forum?id=paper_1")
+        row["eventmedia"].append({"name": "OpenReview", "uri": "https://openreview.net/forum?id=other"})
+        with self.assertRaises(FetchError):
+            parse_virtual(json.dumps([row]), "https://iclr.cc/export", "ICLR", 2022)
+
     def test_pmlr_catalog(self):
         html = '<div class="paper"><p class="title">ECG Model</p><span class="authors">A, B</span><a href="x25.html">abs</a><a href="x.pdf">pdf</a></div>'
         rows = parse_pmlr(html, "https://proceedings.mlr.press/v267/", 2025)

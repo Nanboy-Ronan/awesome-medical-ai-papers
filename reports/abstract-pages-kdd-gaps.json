@@ -1,0 +1,726 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-13T12:50:47.877020+00:00",
+  "venues": [
+    "KDD"
+  ],
+  "years": [
+    2025,
+    2026
+  ],
+  "requested": 55,
+  "verified_count": 0,
+  "failed_count": 55,
+  "verified": [],
+  "failures": [
+    {
+      "id": "KDD:2025:anoptimizationframeworkfordifferentiallyprivatesparsefinetuning",
+      "url": "https://doi.org/10.1145/3711896.3736842",
+      "error": "Crossref DOI or title differs from catalog"
+    },
+    {
+      "id": "KDD:2025:collaborativelargelanguagemodelsandsequentialrecommendationmodelsfordevicecloudrecommendation",
+      "url": "https://doi.org/10.1145/3690624.3709335",
+      "error": "Crossref DOI or title differs from catalog"
+    },
+    {
+      "id": "KDD:2025:foodpuzzletowarddevelopinglargelanguagemodelsasautonomousflavorscientists",
+      "url": "https://doi.org/10.1145/3711896.3737384",
+      "error": "Crossref DOI or title differs from catalog"
+    },
+    {
+      "id": "KDD:2026:actanadaptivecombinatorialtestingframeworkatscale",
+      "url": "https://doi.org/10.1145/3770854.3783948",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:activationbackdoorbackdooringlargelanguagemodelsincollaborativeinferenceviaintermediateactivations",
+      "url": "https://doi.org/10.1145/3770855.3818136",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:adaptivepseudolabelingviawordcoherencefortopicmodeling",
+      "url": "https://doi.org/10.1145/3770855.3817722",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:agentcityanaimaintainedcontinuousbenchmarkfortrafficprediction",
+      "url": "https://doi.org/10.1145/3770855.3817547",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:aspiditanamortizeddiffusiontransformerframeworkforillposedmechanisticparameterinversion",
+      "url": "https://doi.org/10.1145/3770855.3818909",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:automatingendtoendhybridqueryprocessingbenchmarksolutionandinsights",
+      "url": "https://doi.org/10.1145/3770855.3817487",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:awakenthegiantactivatingllmsviadeepmodelguidanceforboundaryawaremedicationrecommendation",
+      "url": "https://doi.org/10.1145/3770854.3780297",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:castnormcoupledadaptivespatiotemporalnormalizationformultivariatetimeseriesforecasting",
+      "url": "https://doi.org/10.1145/3770855.3817667",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:cssgacontinuousspatiotemporalgraphlearningframeworkwithscalablespatialgranularity",
+      "url": "https://doi.org/10.1145/3770854.3780161",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:designingascalablellmagentframeworkforlargescaleurbansegregationsimulation",
+      "url": "https://doi.org/10.1145/3770855.3818944",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:diffusionbasedspatiotemporalinterpolationwithdynamicsensorsets",
+      "url": "https://doi.org/10.1145/3770855.3817811",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:dontjustencodebutseeadatacentricparadigmforvisualmolecularunderstandinginlargelanguagemodels",
+      "url": "https://doi.org/10.1145/3770855.3818826",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:dynamicdiscarddeeplearningforriceyieldpredictiononmixedaccuracydatasets",
+      "url": "https://doi.org/10.1145/3770855.3818874",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:emergentbridgeimprovingzeroshotcrossmodaltransferincorealignedmultimodalmodels",
+      "url": "https://doi.org/10.1145/3770855.3818172",
+      "error": "Crossref DOI or title differs from catalog"
+    },
+    {
+      "id": "KDD:2026:endtoendstructuredinformationextractionfrommixedscriptdocumentsinopencompositionalsymbolsystems",
+      "url": "https://doi.org/10.1145/3770855.3817959",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:enggtanedgenodeguidedgraphtransformerforspatialdomainparsingwithaccurateboundaries",
+      "url": "https://doi.org/10.1145/3770855.3818969",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:fedttafederatedspatiotemporallearningframeworkforcrosscitytrafficknowledgetransfer",
+      "url": "https://doi.org/10.1145/3770855.3818124",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:fusepamulticenterbenchmarkfordiversetasksinearlypregnancyfetalultrasoundscreening",
+      "url": "https://doi.org/10.1145/3770855.3817453",
+      "error": "Crossref DOI or title differs from catalog"
+    },
+    {
+      "id": "KDD:2026:galsfoldgeometryawarelongshortrnainversefoldingwithlinearscaling",
+      "url": "https://doi.org/10.1145/3770855.3818980",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:hurstheterogeneityadaptiveurbanfoundationmodelsforspatiotemporalpredictionviaselfpartitionalmixtureofspatialexperts",
+      "url": "https://doi.org/10.1145/3770855.3817747",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:isfairnesstrulyfairtowardsreliablelipschitzfairnessinmultitasklearningviafixeddeltaalignment",
+      "url": "https://doi.org/10.1145/3770855.3817938",
+      "error": "Crossref DOI or title differs from catalog"
+    },
+    {
+      "id": "KDD:2026:latentcausalflowcontinuousbackdooradjustmentfortimeseriesgeneration",
+      "url": "https://doi.org/10.1145/3770855.3818059",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:learninggraphrationalestocompresslongchainsofthoughtinmultimodalreasoning",
+      "url": "https://doi.org/10.1145/3770855.3817627",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:linelmanoperationallanguagemodelforminimizingexpertcurationeffortinlargescalegeospatialvectorlines",
+      "url": "https://doi.org/10.1145/3770855.3818441",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:microbequestacontextawaremultimodalbenchmarkformicrobiologyinformationextraction",
+      "url": "https://doi.org/10.1145/3770855.3817537",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:mirrorbenchabenchmarktoevaluateconversationaluserproxyagentsforhumanlikeness",
+      "url": "https://doi.org/10.1145/3770855.3817496",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:mitigatingneurosymbolicreasoningshortcutswithdatadrivenknowledgeaugmentation",
+      "url": "https://doi.org/10.1145/3770855.3817988",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:mitigatingspuriouscorrelationsinmentalhealthanalysisacontrastivelearningapproachforcrossdomainrobustness",
+      "url": "https://doi.org/10.1145/3770855.3818907",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:mixtureofresidualsmeetsllmsemanticgenemodulationspatialtranscriptomicinferencefromheimages",
+      "url": "https://doi.org/10.1145/3770855.3819011",
+      "error": "Crossref DOI or title differs from catalog"
+    },
+    {
+      "id": "KDD:2026:offlinelongtermcausaleffectestimationwithshorttermexperimentaldataforrecommendationsystems",
+      "url": "https://doi.org/10.1145/3770855.3817735",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:polarformerradialangularlatentmodelingforunconditionaltimeseriesgeneration",
+      "url": "https://doi.org/10.1145/3770855.3817753",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:protopsrprototypeguidedpairwisesimilarityregularizationforrobustspatialmultiomicsintegration",
+      "url": "https://doi.org/10.1145/3770855.3818837",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:racemedaraceawareapproachtoaccurateandfairmedicationrecommendation",
+      "url": "https://doi.org/10.1145/3770855.3818065",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:rankinganomaloussubsequencesinlargescalestreamingdataforefficienttriage",
+      "url": "https://doi.org/10.1145/3770855.3818465",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:rapidascalableandcontrollablephysicsinformeddiffusionframeworkforrealtimepedestriantrajectorygeneration",
+      "url": "https://doi.org/10.1145/3770855.3818466",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:rethinkinggeneralizationingraphsahierarchicalinteractionperspectiveforgeneralistdetection",
+      "url": "https://doi.org/10.1145/3770855.3817838",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:selfregulatingpromptexpansionforcontinuallearning",
+      "url": "https://doi.org/10.1145/3770855.3817717",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:semanticsymbolicknowledgeconsensusformultilingualquestionanswering",
+      "url": "https://doi.org/10.1145/3770855.3817970",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:sigfjproplightweightandscalablesignedgraphlearningviaopiniondynamics",
+      "url": "https://doi.org/10.1145/3770855.3817624",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:sighpscalableinformationguidedhypergraphpartitioner",
+      "url": "https://doi.org/10.1145/3770854.3780266",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:tamingmultidimensionaltailafactorizedtailinteractionframeworkforhyperscalecloudworkloadforecasting",
+      "url": "https://doi.org/10.1145/3770855.3817771",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:thewordsofproteinsmotiflevellanguagemodelingforinterpretableproteingeneration",
+      "url": "https://doi.org/10.1145/3770855.3819054",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:thinklessactwarrantedefficienttoolintegratedreasoningviadualefficiencyregularization",
+      "url": "https://doi.org/10.1145/3770855.3817650",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:towardsefficientembodiedreasoningmixtureofdepthcomputeallocationforvisionlanguageactionmodel",
+      "url": "https://doi.org/10.1145/3770855.3817651",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:towardsquantumprogrambugdatasetsandbenchmarking",
+      "url": "https://doi.org/10.1145/3770855.3817560",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:trustppideformationstabilityasanarchitecturespanningreliabilitysignalforproteinproteininteractionprediction",
+      "url": "https://doi.org/10.1145/3770855.3819039",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:twostageauctionswithbidrefinementforonlineadvertising",
+      "url": "https://doi.org/10.1145/3770855.3817645",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:ucbbasedfeatureengineeringforcoldstartinrecommenders",
+      "url": "https://doi.org/10.1145/3770855.3817886",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:uniadunifiedadversarialalignmentforunsupervisedcrossdomainindustrialanomalydetection",
+      "url": "https://doi.org/10.1145/3770855.3817905",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:unieditagraphbasedmoealternativetosequencegenerationformolecularediting",
+      "url": "https://doi.org/10.1145/3770855.3818878",
+      "error": "No abstract in source metadata"
+    },
+    {
+      "id": "KDD:2026:whengradientboostingmeetsadaptionexploringweaklearnerprincipleforparameterefficientfinetuningofllms",
+      "url": "https://doi.org/10.1145/3770855.3817971",
+      "error": "Crossref DOI or title differs from catalog"
+    },
+    {
+      "id": "KDD:2026:withdrawnnewsubmissionidforauthorshiporderchange62426scalablenetworkawareexperimentdesignfortwosidedmarketplaces",
+      "url": "https://doi.org/10.1145/3770855.3818478",
+      "error": "https://api.crossref.org/works/10.1145/3770855.3818478: HTTP 404: https://api.crossref.org/works/10.1145/3770855.3818478"
+    }
+  ],
+  "http_sources": [
+    {
+      "url": "https://api.crossref.org/works/10.1145/3690624.3709335",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3690624.3709335",
+      "fetched_at": "2026-12-13T12:50:42.997840+00:00",
+      "sha256": "b3c64d7d51ba1cf1cfed4ac138a31f3d004cd846db0038e4dc984bb2dc005d33",
+      "bytes": 21692,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3711896.3736842",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3711896.3736842",
+      "fetched_at": "2026-12-13T12:50:39.357075+00:00",
+      "sha256": "1211cb2009e85606ef8f63e886db13fec952c3d265f97958d0b95f1dde6df67f",
+      "bytes": 16490,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3711896.3737384",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3711896.3737384",
+      "fetched_at": "2026-12-13T12:50:39.522111+00:00",
+      "sha256": "2b4f3f6896b1c8e84c81aadbbe9f5199782b758dd49907ac9792647d996dfb08",
+      "bytes": 14760,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770854.3780161",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770854.3780161",
+      "fetched_at": "2026-12-13T12:50:16.927763+00:00",
+      "sha256": "ec5790f2ad6961fa5f792090013efd091b167905817d7ab8da24fbbe833b7b67",
+      "bytes": 15797,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770854.3780266",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770854.3780266",
+      "fetched_at": "2026-12-13T12:50:31.165036+00:00",
+      "sha256": "2469e5c89b43247e9fcb5b4419d06eb90228813626ef8363fa6725fe21645b58",
+      "bytes": 13212,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770854.3780297",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770854.3780297",
+      "fetched_at": "2026-12-13T12:50:14.839563+00:00",
+      "sha256": "7ca6f6dda51b1087ec8f566a0f952b2acb7b8613e18d44306ae6514cabd57ecc",
+      "bytes": 13936,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770854.3783948",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770854.3783948",
+      "fetched_at": "2026-12-13T12:50:11.931849+00:00",
+      "sha256": "1044821decbcacff359bd7b5fc1224f391afb2584b64fd15cdd3c78cd1a76e1c",
+      "bytes": 9059,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817453",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817453",
+      "fetched_at": "2026-12-13T12:50:20.734022+00:00",
+      "sha256": "351aecdafc5d91e6d431a0fb36330dd6b25a31bce96957765081f46ad1768f0c",
+      "bytes": 22115,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817487",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817487",
+      "fetched_at": "2026-12-13T12:50:14.356816+00:00",
+      "sha256": "c5128823656ab9019b718c6744de97eb2837a6840486b33c55b7623368a25fd2",
+      "bytes": 14111,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817496",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817496",
+      "fetched_at": "2026-12-13T12:50:24.266845+00:00",
+      "sha256": "1fed6880eea22974806711724b3846988ad46208da65b5bb799a3574c3869712",
+      "bytes": 14718,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817537",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817537",
+      "fetched_at": "2026-12-13T12:50:25.228698+00:00",
+      "sha256": "00222d9cd974aa54a713df4dc4f98fe80dbc4b7d3f44ba1d4f272b52733249df",
+      "bytes": 18503,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817547",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817547",
+      "fetched_at": "2026-12-13T12:50:14.431430+00:00",
+      "sha256": "b882c761b4ecece0f60da85bf6345352c83b1ffd577482a575f2e26d3310ffc0",
+      "bytes": 29647,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817560",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817560",
+      "fetched_at": "2026-12-13T12:50:34.788402+00:00",
+      "sha256": "9a5c3703b9f28af15e07a5540bcb0a2cb701b454ef2d570b129bd3cdf52a6fc8",
+      "bytes": 12989,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817624",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817624",
+      "fetched_at": "2026-12-13T12:50:32.662328+00:00",
+      "sha256": "81992631b099f8283e3c289d076a826a97d585f1983ed181a650aedcc9394173",
+      "bytes": 12909,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817627",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817627",
+      "fetched_at": "2026-12-13T12:50:23.726060+00:00",
+      "sha256": "63604404a32f54f8a8e6b019117ed673925e31b8e214fb76895d8dd8cb67b1c5",
+      "bytes": 25973,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817645",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817645",
+      "fetched_at": "2026-12-13T12:50:37.248107+00:00",
+      "sha256": "e5b09f5f5da8bbec23bf11be20c6002c3a383b6083cd2ff2598daa30343a6063",
+      "bytes": 9160,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817650",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817650",
+      "fetched_at": "2026-12-13T12:50:36.290807+00:00",
+      "sha256": "3cd479a8af3b8f2f88c20a583d8115b14cbe2bd9d4d7318eb729a273bfcb0787",
+      "bytes": 18562,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817651",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817651",
+      "fetched_at": "2026-12-13T12:50:36.953613+00:00",
+      "sha256": "e453423be9d3b55c39ccb1829b29d499df4b92dec3f81d9068decf4479bbb355",
+      "bytes": 28485,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817667",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817667",
+      "fetched_at": "2026-12-13T12:50:14.497662+00:00",
+      "sha256": "81024ac0a13d244d4e6be9f2845051dc4dc026fbe8ab075bacc8b9b36b90e167",
+      "bytes": 14804,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817717",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817717",
+      "fetched_at": "2026-12-13T12:50:33.368326+00:00",
+      "sha256": "d28db38098cf82641e3cf96e65ab699c9289341d178da07fd6d3ad0483f54593",
+      "bytes": 14371,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817722",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817722",
+      "fetched_at": "2026-12-13T12:50:14.050793+00:00",
+      "sha256": "267e07ebeb8ca072e3d22d18e90e284b3c3e329bdbbde9804d2484689730953b",
+      "bytes": 22178,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817735",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817735",
+      "fetched_at": "2026-12-13T12:50:27.118785+00:00",
+      "sha256": "507ee222da5aab8ef1b820eb8e369a1d1487801a507a28869d9220953889f674",
+      "bytes": 13644,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817747",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817747",
+      "fetched_at": "2026-12-13T12:50:25.273670+00:00",
+      "sha256": "61e0d727ec8aca4a23dee1b0070ec432497605c8b5c693bb20d4b57c02153cc1",
+      "bytes": 17665,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817753",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817753",
+      "fetched_at": "2026-12-13T12:50:29.587331+00:00",
+      "sha256": "2d76cb624d3eeba7db74b2e1d1041cff65643f05b001a417c6b6f29d38367b33",
+      "bytes": 19133,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817771",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817771",
+      "fetched_at": "2026-12-13T12:50:32.011436+00:00",
+      "sha256": "93119e095f596bf905313a99eef671d255c9b4a59ce7ad7c776e51c39c758e0f",
+      "bytes": 14352,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817811",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817811",
+      "fetched_at": "2026-12-13T12:50:18.759969+00:00",
+      "sha256": "c7135bd81188cc0d61edd446cd98489a9aacecbc3c3517d995067d0c1142f159",
+      "bytes": 12051,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817838",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817838",
+      "fetched_at": "2026-12-13T12:50:29.029237+00:00",
+      "sha256": "269f66c86e6cc0ea57ef3dc910bebae330b24db498f6983d011a5842fedb465a",
+      "bytes": 13694,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817886",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817886",
+      "fetched_at": "2026-12-13T12:50:41.855798+00:00",
+      "sha256": "f9111533ba44c423d18241b2b514660e0bb7859a8d0747b5696d311232c61ad9",
+      "bytes": 14286,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817905",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817905",
+      "fetched_at": "2026-12-13T12:50:36.601514+00:00",
+      "sha256": "1ad9c8700f7b7d2ae790b0265d4750a4fdbb8494c00fcce06811019cc26a2d70",
+      "bytes": 14763,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817938",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817938",
+      "fetched_at": "2026-12-13T12:50:24.266493+00:00",
+      "sha256": "2d1644e0865f4ffe4eee668e5bef20f3e53e99ed46676859cfec47c34bc81c2c",
+      "bytes": 16854,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817959",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817959",
+      "fetched_at": "2026-12-13T12:50:18.848309+00:00",
+      "sha256": "31907bb72947b4d15f505c20b479d5cffb158a6f7c518985c5aff78002d25e8f",
+      "bytes": 14901,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817970",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817970",
+      "fetched_at": "2026-12-13T12:50:31.700144+00:00",
+      "sha256": "35ed0ccc3d730dbea703a5d6dcf63691f0e14f83ebe34cbb3bc04f25e1a51ed3",
+      "bytes": 14286,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817971",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817971",
+      "fetched_at": "2026-12-13T12:50:47.872688+00:00",
+      "sha256": "9a907fddd9d0dd2a2765ddade7f7090c960b205774adf78a354ad750c30793ee",
+      "bytes": 22931,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3817988",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3817988",
+      "fetched_at": "2026-12-13T12:50:27.424933+00:00",
+      "sha256": "3e27ed98c0bf9ae3d3277bbee795dc0aead31d687380910efb61c4193beeef1f",
+      "bytes": 14184,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3818059",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3818059",
+      "fetched_at": "2026-12-13T12:50:22.303992+00:00",
+      "sha256": "39d995a705ba163b4ae425b07e42d8248d9238865386fe2fd6304c72ec19851e",
+      "bytes": 19874,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3818065",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3818065",
+      "fetched_at": "2026-12-13T12:50:30.296593+00:00",
+      "sha256": "fbc6810929e806a81d308aae6298844eae095eeaa8ed9a52d40908dd2d9b9eb0",
+      "bytes": 13054,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3818124",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3818124",
+      "fetched_at": "2026-12-13T12:50:20.596235+00:00",
+      "sha256": "6c0320e05cd07eb933778cc471ba30085905588f05d3b5693c6c89d584f03b20",
+      "bytes": 17963,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3818136",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3818136",
+      "fetched_at": "2026-12-13T12:50:15.799789+00:00",
+      "sha256": "78e6e6572ed2443df7ed87e8c5d793af2fd2d471df913f4ff31d0c452cd2a417",
+      "bytes": 17060,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3818172",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3818172",
+      "fetched_at": "2026-12-13T12:50:18.328486+00:00",
+      "sha256": "7be39981dc0585e27e8f565979eddb9f4eec28694986be274077456704be3cb2",
+      "bytes": 23314,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3818441",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3818441",
+      "fetched_at": "2026-12-13T12:50:23.999261+00:00",
+      "sha256": "90fbe4a39596f260cafb1fdc9061c6b96f71d30acd7636e9168ccebfbc1ed8a3",
+      "bytes": 15044,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3818465",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3818465",
+      "fetched_at": "2026-12-13T12:50:34.900371+00:00",
+      "sha256": "14ab0ea4029dbf64e0ab55669364d19584cdbcad90e3a1528e7510e9e3d3c5f7",
+      "bytes": 11543,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3818466",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3818466",
+      "fetched_at": "2026-12-13T12:50:35.668365+00:00",
+      "sha256": "95f4e1bb7e546b993be4001aca44b408379732eef14d3d620664445297912929",
+      "bytes": 14941,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3818826",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3818826",
+      "fetched_at": "2026-12-13T12:50:18.242708+00:00",
+      "sha256": "96e6fd236941693268811d57c264403e40e9805cb0ed048649cf3073af83a4fe",
+      "bytes": 16618,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3818837",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3818837",
+      "fetched_at": "2026-12-13T12:50:33.600201+00:00",
+      "sha256": "6d86994fb04b9eb443e6bcf8d6e49ac5b7e2878b6514cdbef9c297d93a24d1e4",
+      "bytes": 13605,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3818874",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3818874",
+      "fetched_at": "2026-12-13T12:50:23.636633+00:00",
+      "sha256": "449536ac21b87e1de9da866b97fdb292aa953035eb02cf34460ec3a3fdc589ab",
+      "bytes": 15345,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3818878",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3818878",
+      "fetched_at": "2026-12-13T12:50:41.568348+00:00",
+      "sha256": "d092483abef6342aa2cf34e76ec812cfec69d13efc94727e410d81f6a0a1d6c4",
+      "bytes": 21473,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3818907",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3818907",
+      "fetched_at": "2026-12-13T12:50:28.257059+00:00",
+      "sha256": "782931b8ce51559f9fa8431e39b8e23d1539291cf25fdd2c5d28787fd2d836b0",
+      "bytes": 27466,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3818909",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3818909",
+      "fetched_at": "2026-12-13T12:50:18.372673+00:00",
+      "sha256": "4e3eb9afe3a1bdf93ae0173f823d0ddc55eabba1562e8071dea00435ae368913",
+      "bytes": 15130,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3818944",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3818944",
+      "fetched_at": "2026-12-13T12:50:18.771480+00:00",
+      "sha256": "7f4ded94f19c1219672be1e6827adf4cf239be2df37bfa6ca3123342d182ddf2",
+      "bytes": 14554,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3818969",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3818969",
+      "fetched_at": "2026-12-13T12:50:20.899573+00:00",
+      "sha256": "d0fa8dad8526b87f80e4bc94a4ed33a4cdbd0ab9658a49a92cf9b6a7a3cd5bf3",
+      "bytes": 11226,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3818980",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3818980",
+      "fetched_at": "2026-12-13T12:50:20.795878+00:00",
+      "sha256": "d0c3c80c6fe18a0e78d2a988428569ee79e37ffd8080ca587a7c9689de882690",
+      "bytes": 15353,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3819011",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3819011",
+      "fetched_at": "2026-12-13T12:50:33.061434+00:00",
+      "sha256": "c3724907871a30e9e8a90195aed88d7e323f280a79057a9ecc97363d1cd25a84",
+      "bytes": 19763,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3819039",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3819039",
+      "fetched_at": "2026-12-13T12:50:40.067561+00:00",
+      "sha256": "20f48681c938d0e42f7941de5d4985050302ce9116dddaa4b1dd09606a857c73",
+      "bytes": 19267,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3770855.3819054",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3770855.3819054",
+      "fetched_at": "2026-12-13T12:50:38.344227+00:00",
+      "sha256": "b9c45941397f38e652c2a9a72c81b887ea1d43a55bf748fbfe62d3f8cada47d0",
+      "bytes": 11092,
+      "cached": false
+    }
+  ]
+}

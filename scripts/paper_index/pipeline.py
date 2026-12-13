@@ -13,7 +13,7 @@ from pathlib import Path
 import re
 from urllib.parse import urlparse
 
-from .sources import Client, Paper, clean, key, soup
+from .sources import Client, FetchError, Paper, clean, key, soup
 
 
 def canonical_url(url: str) -> str:
@@ -194,6 +194,17 @@ def parse_abstract(document: str) -> str:
     return ""
 
 
+def crossref_abstract(document, paper):
+    obj = json.loads(document)["message"]
+    doi = canonical_url(paper.url).split("doi.org/", 1)[-1]
+    title = clean(soup(" ".join(obj.get("title", []))).get_text(""))
+    subtitle = clean(soup(" ".join(obj.get("subtitle", []))).get_text(""))
+    full_title = title + (": " + subtitle if subtitle else "")
+    if obj.get("DOI", "").casefold() != doi.casefold() or key(full_title) != key(paper.title):
+        raise FetchError("Crossref DOI or title differs from catalog")
+    return clean(soup(obj.get("abstract", "")).get_text(" "))
+
+
 def enrich_missing(papers: list[Paper], rules: Rules, client: Client, mode: str, workers: int) -> list[dict]:
     failures = []
     selected = [p for p in papers if not p.abstract and is_paper_url(p.url)
@@ -206,11 +217,16 @@ def enrich_missing(papers: list[Paper], rules: Rules, client: Client, mode: str,
         if "doi.org" in paper.url:
             doi = paper.url.split("doi.org/", 1)[1]
             source = f"https://api.crossref.org/works/{doi}"
-            obj = json.loads(client.get(source))["message"]
-            abstract = clean(soup(obj.get("abstract", "")).get_text(" "))
+            abstract = crossref_abstract(client.get(source), paper)
         else:
             source = paper.url
-            abstract = parse_abstract(client.get(source))
+            document = client.get(source)
+            tree = soup(document)
+            citation = tree.select_one('meta[name="citation_title"]')
+            title = citation.get("content", "") if citation else ""
+            if title and key(title) != key(paper.title):
+                raise FetchError(f"Abstract page title differs from catalog: {title}")
+            abstract = parse_abstract(document)
         return paper, abstract, source
 
     with ThreadPoolExecutor(max_workers=workers) as pool:
@@ -237,6 +253,13 @@ def escape(value: str) -> str:
     return value.replace("<", "&lt;").replace(">", "&gt;").replace("|", "\\|").replace("[", "\\[").replace("]", "\\]").replace("\n", " ")
 
 
+def review_is_stale(review, row):
+    if any(review.get(field) != row[field] for field in ("title", "venue", "year", "track")):
+        return True
+    abstract_hash = review.get("abstract_sha256")
+    return bool(abstract_hash and abstract_hash != hashlib.sha256(row.get("abstract", "").encode()).hexdigest())
+
+
 def write_reports(papers: list[Paper], coverage: list[dict], rules: Rules, readme_path: Path,
                   data_dir: Path, report_dir: Path, client: Client, enrichment_failures: list[dict], options: dict,
                   curation: dict | None = None) -> dict:
@@ -254,7 +277,7 @@ def write_reports(papers: list[Paper], coverage: list[dict], rules: Rules, readm
             row = {**paper.to_dict(), **rules.screen(paper), **matches[paper.identity]}
             review = reviews.get(paper.identity)
             if review:
-                if any(review.get(field) != row[field] for field in ("title", "venue", "year", "track")):
+                if review_is_stale(review, row):
                     stale_curations.append(paper.identity)
                 else:
                     row["manual_decision"] = review["decision"]

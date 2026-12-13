@@ -1,0 +1,837 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-13T12:21:42.267696+00:00",
+  "venues": [
+    "NeurIPS",
+    "ECCV"
+  ],
+  "years": [
+    2023,
+    2024,
+    2025
+  ],
+  "requested": 48,
+  "verified_count": 48,
+  "failed_count": 0,
+  "verified": [
+    {
+      "id": "ECCV:2024:montagemonitoringtrainingforattributionofgenerativediffusionmodels",
+      "venue": "ECCV",
+      "year": 2024,
+      "title": "MONTAGE: Monitoring Training for Attribution of Generative Diffusion Models",
+      "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/9513_ECCV_2024_paper.php",
+      "source": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/9513_ECCV_2024_paper.php",
+      "abstract_sha256": "9118b392db82f5de46acd63792d60053e0d0972abd3401f62c4ddb404ec94828"
+    },
+    {
+      "id": "NeurIPS:2025:3dagentatrimodalmultiagentresponsiveframeworkforcomprehensive3dobjectannotation",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "3D-Agent: A Tri-Modal Multi-Agent Responsive Framework for Comprehensive 3D Object Annotation",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6030db5195150ac86d942186f4abdad8-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6030db5195150ac86d942186f4abdad8-Abstract-Conference.html",
+      "abstract_sha256": "0c461185be28649aa49974df94e6e4010a56c72f5ecb448beaad8dcb3d9a8416"
+    },
+    {
+      "id": "NeurIPS:2025:3drsmllmsneed3dawarerepresentationsupervisionforsceneunderstanding",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "3DRS: MLLMs Need 3D-Aware Representation Supervision for Scene Understanding",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/62133b95efaa6f10a5395eb10ca087cd-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/62133b95efaa6f10a5395eb10ca087cd-Abstract-Conference.html",
+      "abstract_sha256": "2ad4893e821d0d31544dc66be6a191fe6dcf6a0e1f7d1823b88f0af7cd3f7dba"
+    },
+    {
+      "id": "NeurIPS:2025:advbmtbidirectionalmotiontransformerforsafetycriticaltrafficscenariogeneration",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Adv-BMT: Bidirectional Motion Transformer for Safety-Critical Traffic Scenario Generation",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4faa13a048b13a42ee093c26cf062993-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4faa13a048b13a42ee093c26cf062993-Abstract-Conference.html",
+      "abstract_sha256": "4c750c2284d6d40d75a66ed6b453e2a2d8bcfd7d8039c4fd47611670ebabc679"
+    },
+    {
+      "id": "NeurIPS:2025:alphabetaisnotasgoodasyouthinkasimpleclassofsyntheticgamesforabetteranalysisofdeterministicgamesolvingalgorithms",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "AlphaBeta is not as good as you think: a simple class of synthetic games for a better analysis of deterministic game-solving algorithms",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/eccc6e11878857e87ec7dd109eaa9eeb-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/eccc6e11878857e87ec7dd109eaa9eeb-Abstract-Conference.html",
+      "abstract_sha256": "f7056b8ac8e50fd05da45bb955963e5e8c5d568fc299c61c7187e072d4575f33"
+    },
+    {
+      "id": "NeurIPS:2025:bidirectionalrepresentationsaugmentedautoregressivebiologicalsequencegeneration",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Bidirectional Representations Augmented Autoregressive Biological Sequence Generation",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4a29e8bc94b4c5d21d58a4fffdff800b-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4a29e8bc94b4c5d21d58a4fffdff800b-Abstract-Conference.html",
+      "abstract_sha256": "30692dd8518c59e83641e57ec49ae639f1427f8196a22d5215748ef77b84aff0"
+    },
+    {
+      "id": "NeurIPS:2025:coevolvingllmcoderandunittesterviareinforcementlearning",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Co-Evolving LLM Coder and Unit Tester via Reinforcement Learning",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/d38653cdaa8e992549e1e9e1621610d7-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/d38653cdaa8e992549e1e9e1621610d7-Abstract-Conference.html",
+      "abstract_sha256": "5d0bcf6ad775da18750df1daefe9faedd8e79df91cc44b35f2755b6bc1da8a42"
+    },
+    {
+      "id": "NeurIPS:2025:cosmoscompressedandsmoothlatentspacefortextdiffusionmodeling",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Cosmos: Compressed and Smooth Latent Space for Text Diffusion Modeling",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/1506930fb75c82246e4d8648a66e4b27-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/1506930fb75c82246e4d8648a66e4b27-Abstract-Conference.html",
+      "abstract_sha256": "efc3146f684ae27a4f6708429c837279afe99c60c95a3dd51c1e79e410488d7a"
+    },
+    {
+      "id": "NeurIPS:2025:curiouscausalityseekingagentsinopenendedworlds",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Curious Causality-Seeking Agents in Open-ended Worlds",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e21c92a1661709c3caf21fdd958bac99-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e21c92a1661709c3caf21fdd958bac99-Abstract-Conference.html",
+      "abstract_sha256": "f9113ce6725ce6632d1a10861b3ac90ec267305a4500650af390e0ea2be2c1d2"
+    },
+    {
+      "id": "NeurIPS:2025:diffusionnetworkinferenceforcrosslayercascades",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Diffusion Network Inference for Cross-layer Cascades",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/5f1d328711b162e1cf9896c7d6aaecdd-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/5f1d328711b162e1cf9896c7d6aaecdd-Abstract-Conference.html",
+      "abstract_sha256": "cae6dc75675a5fcb27f04a4e8dbfc955a0d3f975471028581b19e4361d740f26"
+    },
+    {
+      "id": "NeurIPS:2025:evolminsearchoflosttrainingdynamicsforlanguagemodelreasoning",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "EvoLM: In Search of Lost Training Dynamics for Language Model Reasoning",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/778cc31583604ebf246726055e9f737f-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/778cc31583604ebf246726055e9f737f-Abstract-Conference.html",
+      "abstract_sha256": "f66e9c2b97f212903f30981948a104de363160b74c325ab2454872154777b4ae"
+    },
+    {
+      "id": "NeurIPS:2025:fanfourieranalysisnetworks",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "FAN: Fourier Analysis Networks",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/5fbdcd4d2190682b913c6b39b58e95f0-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/5fbdcd4d2190682b913c6b39b58e95f0-Abstract-Conference.html",
+      "abstract_sha256": "3604dfc84b4eb647cd0fce609ab8d89df14c79c1702b9f907c0a81046540f847"
+    },
+    {
+      "id": "NeurIPS:2025:gaudpreinventingmultiagentcollaborationthroughgaussianimagesynergyindiffusionpolicies",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "GauDP: Reinventing Multi-Agent Collaboration through Gaussian-Image Synergy in Diffusion Policies",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/0895de150660b6c2aef9b0f098cb1dcd-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/0895de150660b6c2aef9b0f098cb1dcd-Abstract-Conference.html",
+      "abstract_sha256": "3eb773645924e6d7a14a1fe6733530ff2643f37590cbbac34724ba6c6120fc44"
+    },
+    {
+      "id": "NeurIPS:2025:generativedistributionembeddingsliftingautoencoderstothespaceofdistributionsformultiscalerepresentationlearning",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Generative Distribution Embeddings: Lifting autoencoders to the space of distributions for multiscale representation learning",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/233b892889d0a18f9da39226ee5c9dc5-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/233b892889d0a18f9da39226ee5c9dc5-Abstract-Conference.html",
+      "abstract_sha256": "c3c5c5facec38eacba1412b066ad83e25d4ba1ed04c7e9a9d426c7f4a4a2ba43"
+    },
+    {
+      "id": "NeurIPS:2025:generativepropertyenhancerimplicitguidedgenerationthroughconditionaldensityestimation",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Generative property enhancer: implicit guided generation through conditional density estimation",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/7fb7cbd43263f65f485ae12cb3698a7c-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/7fb7cbd43263f65f485ae12cb3698a7c-Abstract-Conference.html",
+      "abstract_sha256": "c4ed2ec1f2049014697cf5752797f967628da1774031b5a7f32e1f52abfb38d2"
+    },
+    {
+      "id": "NeurIPS:2025:hyperparametertransferenablesconsistentgainsofmatrixpreconditionedoptimizersacrossscales",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Hyperparameter Transfer Enables Consistent Gains of Matrix-Preconditioned Optimizers Across Scales",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/bdcd9f6327db5877dee502cdec183159-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/bdcd9f6327db5877dee502cdec183159-Abstract-Conference.html",
+      "abstract_sha256": "e76b68512f9a426fe8c953ce5157f3488ef8efab7b4f3c408b513453bcfac66f"
+    },
+    {
+      "id": "NeurIPS:2025:integrationmattersforlearningpdeswithbackwardsdes",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Integration Matters for Learning PDEs with Backward SDEs",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4aab410455f9aab47c4e312dd855ee3a-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4aab410455f9aab47c4e312dd855ee3a-Abstract-Conference.html",
+      "abstract_sha256": "a0d03f3e6b31ab6a36ee392129ced07816376086758233c747fcf8fd9938c50b"
+    },
+    {
+      "id": "NeurIPS:2025:inverseqlearningdonerightofflineimitationlearninginqpirealizablemdps",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Inverse Q-Learning Done Right: Offline Imitation Learning in $Q^\\pi$-Realizable MDPs",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e8aafe8b2b771540af5ee68c531b4fa9-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e8aafe8b2b771540af5ee68c531b4fa9-Abstract-Conference.html",
+      "abstract_sha256": "0b17613e23f618d883d95089df0cbbddb62f870d1b6f0288c222d59777434151"
+    },
+    {
+      "id": "NeurIPS:2025:iterativemissingdataimputationwithmodelformadaptationandnonmissingfeaturesupervision",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Iterative Missing Data Imputation with Model Form Adaptation and Non-Missing Feature Supervision",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/1deebc57976495c915f109a132910d8a-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/1deebc57976495c915f109a132910d8a-Abstract-Conference.html",
+      "abstract_sha256": "3665bae4f03370f755db4e52768c127ccff6cbb24ffe35bf044103ce0a275bcf"
+    },
+    {
+      "id": "NeurIPS:2025:knowingwhentostopefficientcontextprocessingvialatentsufficiencysignals",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Knowing When to Stop: Efficient Context Processing via Latent Sufficiency Signals",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3afa7f9b7ac8da474b3d915570d58291-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3afa7f9b7ac8da474b3d915570d58291-Abstract-Conference.html",
+      "abstract_sha256": "8936176cd5a9baf9c05406a74cebe6860729e0092b1892b4e217ece7c6ee0db5"
+    },
+    {
+      "id": "NeurIPS:2025:lavidaalargediffusionlanguagemodelformultimodalunderstanding",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "LaViDa: A Large Diffusion Language Model for Multimodal Understanding",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/975affbe7b5f3b55fba62247b6877b1c-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/975affbe7b5f3b55fba62247b6877b1c-Abstract-Conference.html",
+      "abstract_sha256": "617a3c6deb580b18ead1bd805cd249819510db766c945d40d290bcbbef3cc05e"
+    },
+    {
+      "id": "NeurIPS:2025:learningaugmentedfacilitylocationmechanismsforenvyratio",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Learning-Augmented Facility Location Mechanisms for Envy Ratio",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/eecc0a5d47f9ade2672ee2389376f4d5-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/eecc0a5d47f9ade2672ee2389376f4d5-Abstract-Conference.html",
+      "abstract_sha256": "6b20b118b2297050833c79551c3e65f87f5ccb563cdfb5a3bb0e5a4c381e54bc"
+    },
+    {
+      "id": "NeurIPS:2025:literealitygraphicsready3dscenereconstructionfromrgbdscans",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "LiteReality: Graphics-Ready 3D Scene Reconstruction from RGB-D Scans",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/ee4bfd01b0b7278aaa8c8127632f4635-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/ee4bfd01b0b7278aaa8c8127632f4635-Abstract-Conference.html",
+      "abstract_sha256": "f3ce07dac34236c890f972adde63e34ae6d47a289011d4b7b0fc3b3b06e96ad1"
+    },
+    {
+      "id": "NeurIPS:2025:optimizingretrievalforragviareinforcementlearning",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Optimizing Retrieval for RAG via Reinforcement Learning",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/34c7759ccc1f8b32e46c9ad94beb5638-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/34c7759ccc1f8b32e46c9ad94beb5638-Abstract-Conference.html",
+      "abstract_sha256": "b532ba2f6037cfd296086da1242267493d42c23cee7004f87a4a7c9d9a4f8560"
+    },
+    {
+      "id": "NeurIPS:2025:outofdistributiondetectionwithrelativeangles",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Out-of-Distribution Detection with Relative Angles",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/863d42e2c34d5f65b9ccec5b0ddc2827-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/863d42e2c34d5f65b9ccec5b0ddc2827-Abstract-Conference.html",
+      "abstract_sha256": "32756233ef332522e17cfa049a97753d65a21eba2d0d842461338ef905299be4"
+    },
+    {
+      "id": "NeurIPS:2025:parallelizationofnonlinearstatespacemodelsscalingupliquidresistanceliquidcapacitancenetworksforefficientsequencemodeling",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Parallelization of Non-linear State-Space Models: Scaling Up Liquid-Resistance Liquid-Capacitance Networks for Efficient Sequence Modeling",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/f778e9efdb4392e56332d25647b87c09-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/f778e9efdb4392e56332d25647b87c09-Abstract-Conference.html",
+      "abstract_sha256": "5c80ae76ac2047f7e2f5ea6a0f05426676f438f93ff59569a8dbb461169dc8e7"
+    },
+    {
+      "id": "NeurIPS:2025:pidcontrolledlangevindynamicsforfastersamplingofgenerativemodels",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "PID-controlled Langevin Dynamics for Faster Sampling of Generative Models",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6fb2b551ddf6f67f7b918312eb3f8276-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6fb2b551ddf6f67f7b918312eb3f8276-Abstract-Conference.html",
+      "abstract_sha256": "8c6d866e4990f5907a21229a4101d3db971d062e4f4d6cb3524154755617b1ce"
+    },
+    {
+      "id": "NeurIPS:2025:pro3deditoraprogressiveviewsperspectiveforconsistentandprecise3dediting",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Pro3D-Editor: A Progressive-Views Perspective for Consistent and Precise 3D Editing",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/bc6a1f968f8b1dae3e880f3f723d7d46-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/bc6a1f968f8b1dae3e880f3f723d7d46-Abstract-Conference.html",
+      "abstract_sha256": "c5d904b0c092da2fd993eca371a1c24701b00df2fdc2591311d40ed2e1054fa7"
+    },
+    {
+      "id": "NeurIPS:2025:proxyspexinferenceefficientinterpretabilityviasparsefeatureinteractionsinllms",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "ProxySPEX: Inference-Efficient Interpretability via Sparse Feature Interactions in LLMs",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/68dced1638d71d4d21598f79ae91262e-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/68dced1638d71d4d21598f79ae91262e-Abstract-Conference.html",
+      "abstract_sha256": "06003a3ea12a9d7cb06864c85e2b5002716ccd8a6ab93ee57ebce4384a918cdf"
+    },
+    {
+      "id": "NeurIPS:2025:radialattentiononlognsparseattentionwithenergydecayforlongvideogeneration",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Radial Attention: $\\mathcal{O}(n\\log n)$ Sparse Attention with Energy Decay for Long Video Generation",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/18a367688479c1b08b001584218a4443-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/18a367688479c1b08b001584218a4443-Abstract-Conference.html",
+      "abstract_sha256": "0df5260dfc7cff837e256fe7818adacfadce585c9a8dbae11fd6d3ce7a919f64"
+    },
+    {
+      "id": "NeurIPS:2025:rapidhandrobustaffordableperceptionintegrateddexterousmanipulationplatformforembodiedintelligence",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "RAPID Hand: Robust, Affordable, Perception-Integrated, Dexterous Manipulation Platform for Embodied Intelligence",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/8bead340bb510de5c8356f60ca039efc-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/8bead340bb510de5c8356f60ca039efc-Abstract-Conference.html",
+      "abstract_sha256": "1b739732f15ff002d5cce32a6612e9173f2f12aba6f8778a23e64fe202237e6b"
+    },
+    {
+      "id": "NeurIPS:2025:realdrlteachandlearnatruntime",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Real-DRL: Teach and Learn at Runtime",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e78399fc43dbb2d87b7e1e6906ce5baf-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e78399fc43dbb2d87b7e1e6906ce5baf-Abstract-Conference.html",
+      "abstract_sha256": "d3ee956bc62b7d5cb6db15f3d4b8172000b071ae639d1d1bd3f3b1b74f671f2a"
+    },
+    {
+      "id": "NeurIPS:2025:recongscontinuumpreservedgaussianstreamingforfastandcompactreconstructionofdynamicscenes",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "ReCon-GS: Continuum-Preserved Gaussian Streaming for Fast and Compact Reconstruction of Dynamic Scenes",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/c3e969ea20542a6a11e6caeac736a0b9-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/c3e969ea20542a6a11e6caeac736a0b9-Abstract-Conference.html",
+      "abstract_sha256": "ff53e9a3383cff6f0e5d154d6e261fd1e3ee04f610112f241c4d06fa058d3a1c"
+    },
+    {
+      "id": "NeurIPS:2025:recursivetransformerboostingreasoningabilitywithstatestack",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Recursive Transformer: Boosting Reasoning Ability with State Stack",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/84c6c76526783f4afd82687829d3aa97-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/84c6c76526783f4afd82687829d3aa97-Abstract-Conference.html",
+      "abstract_sha256": "b2d0176d1c1ebb2078ffb17e88906ab997fd7b9d9089027fdce39670902cd3dd"
+    },
+    {
+      "id": "NeurIPS:2025:semanticretrievalaugmentedcontrastivelearningforsequentialrecommendation",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Semantic Retrieval Augmented Contrastive Learning for Sequential Recommendation",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/ee2841db84cd09a5f6e3e313ce3d79d9-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/ee2841db84cd09a5f6e3e313ce3d79d9-Abstract-Conference.html",
+      "abstract_sha256": "ce505ae265311c573f28b5c8ba46b6f86f9fa758cac29d48b0b8f64e439b0827"
+    },
+    {
+      "id": "NeurIPS:2025:simworldroboticssynthesizingphotorealisticanddynamicurbanenvironmentsformultimodalrobotnavigationandcollaboration",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "SimWorld-Robotics: Synthesizing Photorealistic and Dynamic Urban Environments for Multimodal Robot Navigation and Collaboration",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4a81c1aad3064fb8243b8938a49ecca0-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4a81c1aad3064fb8243b8938a49ecca0-Abstract-Conference.html",
+      "abstract_sha256": "4ee3d4caac8f78501761c8eb455a9112893638ddec9e3e89019b64b5df002582"
+    },
+    {
+      "id": "NeurIPS:2025:spectralconvolutionalconditionalneuralprocesses",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Spectral Convolutional Conditional Neural Processes",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/39a5e95b048d8184d530bd0c81afa46a-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/39a5e95b048d8184d530bd0c81afa46a-Abstract-Conference.html",
+      "abstract_sha256": "9550a7b99c11e9d3012bc188f1e478b9fa5187688a8c1491765e9f7e95212484"
+    },
+    {
+      "id": "NeurIPS:2025:spmdmenhancingmaskeddiffusionmodelsthroughsimplifyingsamplingpath",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "SPMDM: Enhancing Masked Diffusion Models through Simplifying Sampling Path",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/c34057f0cfb685eadf7d8d7cc99f734a-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/c34057f0cfb685eadf7d8d7cc99f734a-Abstract-Conference.html",
+      "abstract_sha256": "1e9e3045ae9cd6b7c8748c3cf99c9fdf44ad91ff6d0c293771d37a7268c64400"
+    },
+    {
+      "id": "NeurIPS:2025:streamflowstreamingaudiogenerationfromdiscretetokensviastreamingflowmatching",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "StreamFlow: Streaming Audio Generation from Discrete Tokens via Streaming Flow Matching",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/0713495297dab18fabca4795cb9ef8ef-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/0713495297dab18fabca4795cb9ef8ef-Abstract-Conference.html",
+      "abstract_sha256": "a97c908f8aa99ece1122ad49b23f87a8ac0b3810a420da843b93f0079cffe52f"
+    },
+    {
+      "id": "NeurIPS:2025:temporalincontextfinetuningwithtemporalreasoningforversatilecontrolofvideodiffusionmodels",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Temporal In‑Context Fine‑Tuning with Temporal Reasoning for Versatile Control of Video Diffusion Models",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6c03ebd7344bcc0c12c4ba8aa8487c00-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6c03ebd7344bcc0c12c4ba8aa8487c00-Abstract-Conference.html",
+      "abstract_sha256": "bb091a21c656a79d5cb481e0d72ff9482dcd835e3d9653abb7151395baa916a7"
+    },
+    {
+      "id": "NeurIPS:2025:tensordecompositionnetworksforfastmachinelearninginteratomicpotentialcomputations",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Tensor Decomposition Networks for Fast Machine Learning Interatomic Potential Computations",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/7fe3f83c15c1c96daf4689d358c9cadf-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/7fe3f83c15c1c96daf4689d358c9cadf-Abstract-Conference.html",
+      "abstract_sha256": "c49aa8c508e9106693dc8814bab413552e904cccb6faab850323048501005450"
+    },
+    {
+      "id": "NeurIPS:2025:theindrarepresentationhypothesisformultimodalalignment",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "The Indra Representation Hypothesis for Multimodal Alignment",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e63e91b27d16867cdd09c4722f3b0942-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e63e91b27d16867cdd09c4722f3b0942-Abstract-Conference.html",
+      "abstract_sha256": "9cc5b1366c28746eddcdcadd686a1b2bb086cac019006b1999dd7d27a7953824"
+    },
+    {
+      "id": "NeurIPS:2025:understandingouteroptimizersinlocalsgdlearningratesmomentumandacceleration",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Understanding Outer Optimizers in Local SGD: Learning Rates, Momentum, and Acceleration",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/90ad0e850532986dff56da49bc599904-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/90ad0e850532986dff56da49bc599904-Abstract-Conference.html",
+      "abstract_sha256": "80dd03d0cd1299344a3e9844172f167acecfe7552eba3df8b99b6d8a3232d6af"
+    },
+    {
+      "id": "NeurIPS:2025:variationaltransdimensionalinference",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "Variational Transdimensional Inference",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/2cd2e3213d3a1c942758a75ea3e8e6d7-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/2cd2e3213d3a1c942758a75ea3e8e6d7-Abstract-Conference.html",
+      "abstract_sha256": "ca59739dccf3f8aefb174de3ffab65b373529fcd11ac5f240b6ae01a5cb5037e"
+    },
+    {
+      "id": "NeurIPS:2025:wedgesynthesizingperformanceconstraintsforevaluatingandimprovingcodeefficiency",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "WEDGE: Synthesizing Performance Constraints for Evaluating and Improving Code Efficiency",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6a4d5d85f7a52f062d23d98d544a5578-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6a4d5d85f7a52f062d23d98d544a5578-Abstract-Conference.html",
+      "abstract_sha256": "2f67b5d7691b67a0ebd53420c4c816ad5a6dd9a45730b3d0c57e74fb19b4beac"
+    },
+    {
+      "id": "NeurIPS:2025:whamtowardsatranslativemodelofspermwhalevocalization",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "WhAM: Towards A Translative Model of Sperm Whale Vocalization",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/24d13f93b7715e4768d792ba7b4ffd3e-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/24d13f93b7715e4768d792ba7b4ffd3e-Abstract-Conference.html",
+      "abstract_sha256": "34b4a7e85a3a13c640053e5c95cad89b1fa28358e8a7315dd5b820ebdb75cdc9"
+    },
+    {
+      "id": "NeurIPS:2025:whenandhowunlabeleddataprovablyimproveincontextlearning",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "When and How Unlabeled Data Provably Improve In-Context Learning",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/2dea235ca617af4afe4e1ac50d1d19ba-Abstract-Conference.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/2dea235ca617af4afe4e1ac50d1d19ba-Abstract-Conference.html",
+      "abstract_sha256": "b12992b925ff2712fbe34c2025bd42113a7eaa2526947f0d2d7411403df94517"
+    },
+    {
+      "id": "NeurIPS:2023:thecambridgelawcorpusadatasetforlegalairesearch",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "title": "The Cambridge Law Corpus: A Dataset for Legal AI Research",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/819b8452be7d6af1351d4c4f9cbdbd9b-Abstract-Datasets_and_Benchmarks.html",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/819b8452be7d6af1351d4c4f9cbdbd9b-Abstract-Datasets_and_Benchmarks.html",
+      "abstract_sha256": "7c2243aedd930dccacbe02f0a756156a0c681a4cbfb8e1c40589d2d086c2286d"
+    }
+  ],
+  "failures": [],
+  "http_sources": [
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/819b8452be7d6af1351d4c4f9cbdbd9b-Abstract-Datasets_and_Benchmarks.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/819b8452be7d6af1351d4c4f9cbdbd9b-Abstract-Datasets_and_Benchmarks.html",
+      "fetched_at": "2026-12-13T12:21:21.154160+00:00",
+      "sha256": "89d61c7bb33f7783bc42a1ff7b466f0645c3883817e9cf4024e982c4bb44e2f1",
+      "bytes": 9439,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/0713495297dab18fabca4795cb9ef8ef-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/0713495297dab18fabca4795cb9ef8ef-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:17.184200+00:00",
+      "sha256": "694f8fb95b30eed17497f272af5363a41603dc5c4ded9944b53330b14482c624",
+      "bytes": 9704,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/0895de150660b6c2aef9b0f098cb1dcd-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/0895de150660b6c2aef9b0f098cb1dcd-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:20:57.178360+00:00",
+      "sha256": "a9cc10f1536b8883cb393f3f0826e810215c2e19c9bf04f3fe5a4cae48e8aed1",
+      "bytes": 10240,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/1506930fb75c82246e4d8648a66e4b27-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/1506930fb75c82246e4d8648a66e4b27-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:09.617073+00:00",
+      "sha256": "b0eb9b2f3827102c09b9b87cdae405e896bc5e39292af94756879473aff342dc",
+      "bytes": 10152,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/18a367688479c1b08b001584218a4443-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/18a367688479c1b08b001584218a4443-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:11.591374+00:00",
+      "sha256": "6b4e25d3938ad472f7ae329192590b06598c202037df7a029866aa9830685da9",
+      "bytes": 10981,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/1deebc57976495c915f109a132910d8a-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/1deebc57976495c915f109a132910d8a-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:01.478021+00:00",
+      "sha256": "0f62310493d05cf3936ed0739048763b72672d5e696f94a69a1d0360ba8844d7",
+      "bytes": 9916,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/233b892889d0a18f9da39226ee5c9dc5-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/233b892889d0a18f9da39226ee5c9dc5-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:03.909230+00:00",
+      "sha256": "4431547d7449c4508703df7f13d9a61de5bab279b6a3759575859c61faee882d",
+      "bytes": 10270,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/24d13f93b7715e4768d792ba7b4ffd3e-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/24d13f93b7715e4768d792ba7b4ffd3e-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:20.197362+00:00",
+      "sha256": "3a83c0c16cb501235aa96a1ebcea2e624c26507f3ef67e4836d43e919014561f",
+      "bytes": 9821,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/2cd2e3213d3a1c942758a75ea3e8e6d7-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/2cd2e3213d3a1c942758a75ea3e8e6d7-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:17.633028+00:00",
+      "sha256": "59f3a6c1056b7024cc6178d903dd6b1a0801a0c980e9e9478fd5273467f31463",
+      "bytes": 9526,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/2dea235ca617af4afe4e1ac50d1d19ba-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/2dea235ca617af4afe4e1ac50d1d19ba-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:19.885968+00:00",
+      "sha256": "55ce4b893d0b8942ec2a57f53e0df9925ff85911d180f8ae742017b6c9cd1385",
+      "bytes": 10130,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/34c7759ccc1f8b32e46c9ad94beb5638-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/34c7759ccc1f8b32e46c9ad94beb5638-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:05.412789+00:00",
+      "sha256": "b0459b3eaeaef3dc2600f66c68ad24423fad2e3dd5b9539eeb0493dd10d27866",
+      "bytes": 9344,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/39a5e95b048d8184d530bd0c81afa46a-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/39a5e95b048d8184d530bd0c81afa46a-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:14.355180+00:00",
+      "sha256": "a2ea67cff8ce81f9434fa8183d922ea4899e35db924e89b7d51dd1e391219b2c",
+      "bytes": 9890,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3afa7f9b7ac8da474b3d915570d58291-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/3afa7f9b7ac8da474b3d915570d58291-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:03.731833+00:00",
+      "sha256": "48dfdd25e41eac955754ff501f104c4a9783f15966e1667ea661cdab098377f8",
+      "bytes": 10012,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4a29e8bc94b4c5d21d58a4fffdff800b-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4a29e8bc94b4c5d21d58a4fffdff800b-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:20:53.137921+00:00",
+      "sha256": "ac0df5cedc1bececd7436b0711940c0a74e2cc215a49205713d9126c5e98660c",
+      "bytes": 10362,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4a81c1aad3064fb8243b8938a49ecca0-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4a81c1aad3064fb8243b8938a49ecca0-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:12.704427+00:00",
+      "sha256": "489a1b330f71ad65b5128599b24ba6b3d08e5e73f6642323894b1ce6b072d3f4",
+      "bytes": 10868,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4aab410455f9aab47c4e312dd855ee3a-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4aab410455f9aab47c4e312dd855ee3a-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:02.651587+00:00",
+      "sha256": "5cf62fe655b1844c58a037ccffd5780f0d01ee24fd790a190a4dcd886f732e68",
+      "bytes": 9780,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4faa13a048b13a42ee093c26cf062993-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/4faa13a048b13a42ee093c26cf062993-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:20:55.388614+00:00",
+      "sha256": "93b41f2e5cc8a6f3989a3d0ec89571544af275472c9a4d2af90378748d1a1369",
+      "bytes": 9749,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/5f1d328711b162e1cf9896c7d6aaecdd-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/5f1d328711b162e1cf9896c7d6aaecdd-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:20:58.927550+00:00",
+      "sha256": "282a82fb70199075956ec3131ee605af93cad8f247d7f0fb1399872c91bd034d",
+      "bytes": 9871,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/5fbdcd4d2190682b913c6b39b58e95f0-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/5fbdcd4d2190682b913c6b39b58e95f0-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:00.407037+00:00",
+      "sha256": "c27380190dda9ab42efd8638bd2c7b179c03b7eb96e0fd3cc8c4be50e2ebc980",
+      "bytes": 10154,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6030db5195150ac86d942186f4abdad8-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6030db5195150ac86d942186f4abdad8-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:26.290204+00:00",
+      "sha256": "d4e44ab24e275bfb623633853b5f13ea904884304955b4f84559781c7f37e40d",
+      "bytes": 9776,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/62133b95efaa6f10a5395eb10ca087cd-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/62133b95efaa6f10a5395eb10ca087cd-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:20:54.321330+00:00",
+      "sha256": "5ff6a866f0c9dafd5efca9400b32d450b63e84fdadc13b584ce74d690baa5e41",
+      "bytes": 9483,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/68dced1638d71d4d21598f79ae91262e-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/68dced1638d71d4d21598f79ae91262e-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:09.539332+00:00",
+      "sha256": "37a3353f3722522da24c6019faa94edf5dc4c39a6c8d4c90fc76ea9b4678f0e0",
+      "bytes": 10470,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6a4d5d85f7a52f062d23d98d544a5578-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6a4d5d85f7a52f062d23d98d544a5578-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:19.751834+00:00",
+      "sha256": "5a05c71398a63cd368d949be4b1405c7fc2ebba10e770225ecb2e41c767e56b9",
+      "bytes": 9992,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6c03ebd7344bcc0c12c4ba8aa8487c00-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6c03ebd7344bcc0c12c4ba8aa8487c00-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:16.340691+00:00",
+      "sha256": "a397897aeeba6413856780fbef0366dd1db6f524c236b7c8d866d863ce42b2ab",
+      "bytes": 9930,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6fb2b551ddf6f67f7b918312eb3f8276-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/6fb2b551ddf6f67f7b918312eb3f8276-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:09.408324+00:00",
+      "sha256": "cc467a5cfe335774878b9a1c7ae9793fa217d76ef8f6a79a8df8571ca805d508",
+      "bytes": 9603,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/778cc31583604ebf246726055e9f737f-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/778cc31583604ebf246726055e9f737f-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:20:59.147281+00:00",
+      "sha256": "9f075cad949b4534d269dfc32ba09da85403c6967b5d9c5845e056eb28f3c495",
+      "bytes": 10121,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/7fb7cbd43263f65f485ae12cb3698a7c-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/7fb7cbd43263f65f485ae12cb3698a7c-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:02.607092+00:00",
+      "sha256": "9d4aa3d8c74fd5f92051f4759af033111031d9d77f8bf4522862b395b63d657a",
+      "bytes": 9937,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/7fe3f83c15c1c96daf4689d358c9cadf-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/7fe3f83c15c1c96daf4689d358c9cadf-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:17.526354+00:00",
+      "sha256": "adb6e4af9c2def5456ab670c6f5cc63c39fdc8d679202660448f35d3bba0e4b6",
+      "bytes": 10260,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/84c6c76526783f4afd82687829d3aa97-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/84c6c76526783f4afd82687829d3aa97-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:11.951025+00:00",
+      "sha256": "5908bd96924fb38c8afabcedcc6f7b22c24b25a0473c116e7d57c8676687ad6f",
+      "bytes": 10488,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/863d42e2c34d5f65b9ccec5b0ddc2827-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/863d42e2c34d5f65b9ccec5b0ddc2827-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:08.279180+00:00",
+      "sha256": "c1bbf1cb3a2a3ce222647c1d36c8a59556de59cdf5f04102ebfad40aad10e309",
+      "bytes": 9665,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/8bead340bb510de5c8356f60ca039efc-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/8bead340bb510de5c8356f60ca039efc-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:11.449102+00:00",
+      "sha256": "99afda9885701b7b628189c035cbaaa656a96a165c3497198b0922d64146451c",
+      "bytes": 10470,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/90ad0e850532986dff56da49bc599904-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/90ad0e850532986dff56da49bc599904-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:21.169228+00:00",
+      "sha256": "0fcf8d9dd6829af3aedafab428e7408ff6ed59b37c6a8b7ef175e046239b4b41",
+      "bytes": 10060,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/975affbe7b5f3b55fba62247b6877b1c-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/975affbe7b5f3b55fba62247b6877b1c-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:12.142334+00:00",
+      "sha256": "0c8792526be82b2f53d88237bad36e1bd5ae8c600eeb7297cbbe578e7b294956",
+      "bytes": 10455,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/bc6a1f968f8b1dae3e880f3f723d7d46-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/bc6a1f968f8b1dae3e880f3f723d7d46-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:09.151724+00:00",
+      "sha256": "0d1148230b35b418c6dcaf00326f3179afcc85aebd65ec33deef01f4f90a9a69",
+      "bytes": 9803,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/bdcd9f6327db5877dee502cdec183159-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/bdcd9f6327db5877dee502cdec183159-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:05.761078+00:00",
+      "sha256": "f5b4f24f7f1a18f23da65cf9c289a49591cd57c9d47bc3a48aaa8d4de82971e0",
+      "bytes": 10129,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/c34057f0cfb685eadf7d8d7cc99f734a-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/c34057f0cfb685eadf7d8d7cc99f734a-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:14.930185+00:00",
+      "sha256": "d5f1ba786d40b202458714316c0c806431fb76c36e5a538f90af94e4715c8387",
+      "bytes": 9496,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/c3e969ea20542a6a11e6caeac736a0b9-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/c3e969ea20542a6a11e6caeac736a0b9-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:15.467681+00:00",
+      "sha256": "3a6649c437e9bc154027d40ee9117b2c54bb5e47e7a76aecffa2409a0139b680",
+      "bytes": 10279,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/d38653cdaa8e992549e1e9e1621610d7-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/d38653cdaa8e992549e1e9e1621610d7-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:20:57.072251+00:00",
+      "sha256": "d5e893fe311c397b00aba3a6f324c5e7f50304eb74bdf56a10c63cffe0cb1bba",
+      "bytes": 10123,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e21c92a1661709c3caf21fdd958bac99-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e21c92a1661709c3caf21fdd958bac99-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:20:56.142610+00:00",
+      "sha256": "c7246ce19586423379b063b9334842a59060a950e7f2b5e491b117eb5d3974c1",
+      "bytes": 10208,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e63e91b27d16867cdd09c4722f3b0942-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e63e91b27d16867cdd09c4722f3b0942-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:17.916178+00:00",
+      "sha256": "eb4bdea35badfafad374fbe7cfe0dcf2adb190e44c04f7e0a8ca902ad4458046",
+      "bytes": 10073,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e78399fc43dbb2d87b7e1e6906ce5baf-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e78399fc43dbb2d87b7e1e6906ce5baf-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:42.257315+00:00",
+      "sha256": "4182a443c70b2c5ca314e81268de0099afba78637864c7a723aefff2e3d7d395",
+      "bytes": 9820,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e8aafe8b2b771540af5ee68c531b4fa9-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/e8aafe8b2b771540af5ee68c531b4fa9-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:02.593186+00:00",
+      "sha256": "d43f77752056ed07120f74f756cbe807aa2e2708ae067af4abff476578d25cfd",
+      "bytes": 9680,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/eccc6e11878857e87ec7dd109eaa9eeb-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/eccc6e11878857e87ec7dd109eaa9eeb-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:20:58.658772+00:00",
+      "sha256": "d3ca7b769ce66d889b77410ec3bb6bf030b56550f62aa98c0cf7160ac3dadd41",
+      "bytes": 10404,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/ee2841db84cd09a5f6e3e313ce3d79d9-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/ee2841db84cd09a5f6e3e313ce3d79d9-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:19.714904+00:00",
+      "sha256": "80bad09e1a08ee8870ecb422ada7c58c9b20365de5230bff9b1412703a3a21d7",
+      "bytes": 10387,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/ee4bfd01b0b7278aaa8c8127632f4635-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/ee4bfd01b0b7278aaa8c8127632f4635-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:05.400992+00:00",
+      "sha256": "7203d76a025cce8969067ff99062d0d40ad5437fd89de2a16c5ad957dd66c7ac",
+      "bytes": 10133,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/eecc0a5d47f9ade2672ee2389376f4d5-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/eecc0a5d47f9ade2672ee2389376f4d5-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:05.405056+00:00",
+      "sha256": "405f9a7b71e9b974b388c1419376d0dda0def8fd5e47edb86c06512762f03271",
+      "bytes": 9345,
+      "cached": false
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/f778e9efdb4392e56332d25647b87c09-Abstract-Conference.html",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/f778e9efdb4392e56332d25647b87c09-Abstract-Conference.html",
+      "fetched_at": "2026-12-13T12:21:09.555398+00:00",
+      "sha256": "d1c0b1a6e1c1a9536f858781f4284d11b91f86b7c7154c5fe84de94b6df3b147",
+      "bytes": 9438,
+      "cached": false
+    },
+    {
+      "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/9513_ECCV_2024_paper.php",
+      "resolved_url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/9513_ECCV_2024_paper.php",
+      "fetched_at": "2026-12-13T12:20:53.416333+00:00",
+      "sha256": "e7603288f04cbebe650b300fd5662cf289dbe0164aa9af9e32637b8d2b7e3613",
+      "bytes": 5086,
+      "cached": false
+    }
+  ]
+}

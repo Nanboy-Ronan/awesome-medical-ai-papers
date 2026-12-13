@@ -1,0 +1,477 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-12-13T12:30:50.016601+00:00",
+  "venues": [
+    "AAAI"
+  ],
+  "years": [
+    2026
+  ],
+  "requested": 27,
+  "verified_count": 27,
+  "failed_count": 0,
+  "verified": [
+    {
+      "id": "AAAI:2026:dataheterogeneityandforgottenlabelsinsplitfederatedlearning",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "Data Heterogeneity and Forgotten Labels in Split Federated Learning",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39794",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/39794",
+      "abstract_sha256": "23c9e7ac43124ad1a5676e7ba2fed9fcc5f2c4d7455c4fb362e92324283bb941"
+    },
+    {
+      "id": "AAAI:2026:efficientreinforcementlearningforzeroshotcoordinationinevolvinggames",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "Efficient Reinforcement Learning for Zero-Shot Coordination in Evolving Games",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39366",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/39366",
+      "abstract_sha256": "1bfa006f0fd6b6040eca3349fcde0ae5a8070f0da1fd73a459aca2920056c56c"
+    },
+    {
+      "id": "AAAI:2026:enhancingchemicalexplainabilitythroughcounterfactualmasking",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "Enhancing Chemical Explainability Through Counterfactual Masking",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39371",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/39371",
+      "abstract_sha256": "96291b3174180f738acf901ccf00c3cfa3e3a7521c52e09c3775a9581ba349a1"
+    },
+    {
+      "id": "AAAI:2026:enhancingpibtviamultiactionoperations",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "Enhancing PIBT via Multi-Action Operations",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40233",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/40233",
+      "abstract_sha256": "804f71424d7b043935981e338d2453d7eaca34697f2be2fd97b8cdccc1e91c67"
+    },
+    {
+      "id": "AAAI:2026:eohsevolutionofheuristicsetusingllmsforautomatedheuristicdesign",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "EoH-S: Evolution of Heuristic Set Using LLMs for Automated Heuristic Design",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/41038",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/41038",
+      "abstract_sha256": "458e859f5101dbde3e0b5d95d329806de5e46ce3d77f84d6ca26c047d7575a9d"
+    },
+    {
+      "id": "AAAI:2026:equacodeamultistrategyjailbreakapproachforlargelanguagemodelsviaequationsolvingandcodecompletion",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "EquaCode: A Multi-Strategy Jailbreak Approach for Large Language Models via Equation Solving and Code Completion",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40465",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/40465",
+      "abstract_sha256": "f2e30bceb4aadd06d3a3497eb822fc990995c8f99053778f38389ea61ceff08a"
+    },
+    {
+      "id": "AAAI:2026:esgbenchbenchmarkinglongcontextesgreportsforhallucinationmitigation",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "ESG-Bench: Benchmarking Long-Context ESG Reports for Hallucination Mitigation",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/41281",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/41281",
+      "abstract_sha256": "87eade9ded7febaf6e629640b002c5359b65296d0b45c3aab4a3b2eff524a312"
+    },
+    {
+      "id": "AAAI:2026:evoempirbenchdynamicspatialreasoningwithagentexpver",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "EvoEmpirBench: Dynamic Spatial Reasoning with Agent-ExpVer",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40979",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/40979",
+      "abstract_sha256": "d83753146816d890750026e87a07d035c057771d7f27e0abbe3378cc4dfee411"
+    },
+    {
+      "id": "AAAI:2026:evogradevolutionaryweightedgradientandhessianlearningforblackboxoptimization",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "EvoGrad: Evolutionary-Weighted Gradient and Hessian Learning for Black-Box Optimization",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/41027",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/41027",
+      "abstract_sha256": "dfa5ca2538f57ba9ca77405796237c793438fa22c6aecb9ec03a0ddc65406277"
+    },
+    {
+      "id": "AAAI:2026:expairtllmexactlearningforllmcodeselectionbypairwisequeries",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "ExPairT-LLM: Exact Learning for LLM Code Selection by Pairwise Queries",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40755",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/40755",
+      "abstract_sha256": "edf0ffcf66eae97bbd26128d31ecc22293075b3e434d4066a4c09835c357da23"
+    },
+    {
+      "id": "AAAI:2026:experientialfairnessbridgingthegapbetweenuserexperienceandresourcecentricfairnessinonlinellmservices",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "Experiential Fairness: Bridging the Gap Between User Experience and Resource-Centric Fairness in Online LLM Services",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40946",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/40946",
+      "abstract_sha256": "36327d5424b1a48a01099cad7247961c08d94eeed1f66e8edcaf63203b5de5e4"
+    },
+    {
+      "id": "AAAI:2026:explainablemelanomadiagnosiswithcontrastivelearningandllmbasedreportgeneration",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "Explainable Melanoma Diagnosis with Contrastive Learning and LLM-based Report Generation",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/41154",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/41154",
+      "abstract_sha256": "28c42a0342c1b93ee1f1993ca4f6155b4361ca61ee3dea870c2e2bb6846afba5"
+    },
+    {
+      "id": "AAAI:2026:exploreandestablishsynergisticeffectsbetweenweightpruningandcoresetselectioninneuralnetworktraining",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "Explore and Establish Synergistic Effects Between Weight Pruning and Coreset Selection in Neural Network Training",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39814",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/39814",
+      "abstract_sha256": "c3167753554238d9c90650e4311b802aafd20d8f06121914a45bad3c89245628"
+    },
+    {
+      "id": "AAAI:2026:exploringnonconvexdiscreteenergylandscapesanefficientlangevinlikesamplerwithreplicaexchange",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "Exploring Non-Convex Discrete Energy Landscapes: An Efficient Langevin-Like Sampler with Replica Exchange",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/41003",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/41003",
+      "abstract_sha256": "6bd179130b0fd33d84fa88402d41cd55007f40f09efb9dfab85c4d0cb1068bf6"
+    },
+    {
+      "id": "AAAI:2026:f2sstfrequencytospatialsemantictransferforfewshotimageclassification",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "F2SST: Frequency-to-Spatial Semantic Transfer for Few-Shot Image Classification",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39123",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/39123",
+      "abstract_sha256": "d64f0c82da3cd0b180cd84eedba0f032a6f27725dcf35e9d9a040a872b45a2d5"
+    },
+    {
+      "id": "AAAI:2026:facilitatingearlymaladaptiveschemaguidedpoliteandempatheticpsychotherapeuticsupportanllmdrivenmoerlbaseddialoguesystem",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "Facilitating Early Maladaptive Schema–Guided Polite and Empathetic Psychotherapeutic Support: An LLM-Driven MoE-RL-Based Dialogue System",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40552",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/40552",
+      "abstract_sha256": "5759bec999d5a621cd75ce1d75ea42e44ea4b79eadab0635c3b94621a651afa6"
+    },
+    {
+      "id": "AAAI:2026:fairbayesiandataselectionviageneralizeddiscrepancymeasures",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "Fair Bayesian Data Selection via Generalized Discrepancy Measures",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40078",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/40078",
+      "abstract_sha256": "5c323c48705e124fc127367a1b6d716fd8d197b3545c3c6b208faca651761674"
+    },
+    {
+      "id": "AAAI:2026:featurecentricunsupervisednoderepresentationlearningwithouthomophilyassumption",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "Feature-Centric Unsupervised Node Representation Learning Without Homophily Assumption",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39420",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/39420",
+      "abstract_sha256": "1f0ce4cf7e5fad0de7cc8bf0edc8dd5a58904b1596fadd5b452009691f4d04c6"
+    },
+    {
+      "id": "AAAI:2026:fedadamwacommunicationefficientoptimizerwithconvergenceandgeneralizationguaranteesforfederatedlargemodels",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "FedAdamW: A Communication-Efficient Optimizer with Convergence and Generalization Guarantees for Federated Large Models",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39549",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/39549",
+      "abstract_sha256": "3f7c3fed4b2bea463f95ef893c3b9c885fc0fdc5e8abfc6fbdf325df3b3173da"
+    },
+    {
+      "id": "AAAI:2026:fedcuremitigatingparticipationbiasinsemiasynchronousfederatedlearningwithnoniiddata",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "FedCure: Mitigating Participation Bias in Semi-Asynchronous Federated Learning with Non-IID Data",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39176",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/39176",
+      "abstract_sha256": "d327347115f8c713bfaaaf0b8d9259be38defb9b6dd45bb753a58ed64f1db65c"
+    },
+    {
+      "id": "AAAI:2026:federatedgraphlevelclusteringnetworkwithattributeinference",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "Federated Graph-level Clustering Network with Attribute Inference",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39307",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/39307",
+      "abstract_sha256": "b83bc928d1af0f97d1fdb1875565f83af8b4651f8de5affe562ed85a3073b070"
+    },
+    {
+      "id": "AAAI:2026:federatedincompletemultiviewclusteringwithtensorizedlowrankconstraint",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "Federated Incomplete Multi-View Clustering with Tensorized Low-Rank Constraint",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39251",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/39251",
+      "abstract_sha256": "ff428923e4886e972014f8110b86f4a4446b27f876def4bb5831f8592383d15e"
+    },
+    {
+      "id": "AAAI:2026:flowpathlearningdatadrivenmanifoldswithinvertibleflowsforrobustirregularlysampledtimeseriesclassification",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "FlowPath: Learning Data-Driven Manifolds with Invertible Flows for Robust Irregularly-sampled Time Series Classification",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39643",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/39643",
+      "abstract_sha256": "2eaef008c0bd4cf916d9d99aed7c417bc46d77ced2df191b5cf54e71d279e1e8"
+    },
+    {
+      "id": "AAAI:2026:flrqfasterllmquantizationwithflexiblelowrankmatrixsketching",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "FLRQ: Faster LLM Quantization with Flexible Low-Rank Matrix Sketching",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39283",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/39283",
+      "abstract_sha256": "bd4e37fd4c0a48839293222f15ae3b5115b571243f230e2d6f6755e8bf134b6d"
+    },
+    {
+      "id": "AAAI:2026:genprmscalingtesttimecomputeofprocessrewardmodelsviagenerativereasoning",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "GenPRM: Scaling Test-Time Compute of Process Reward Models via Generative Reasoning",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40797",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/40797",
+      "abstract_sha256": "349777981616bb164d41228ff08de60b2b9575ac23845fd35d049180c01f8c6c"
+    },
+    {
+      "id": "AAAI:2026:graphofmarkpromotespatialreasoninginmultimodallanguagemodelswithgraphbasedvisualprompting",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "Graph-of-Mark: Promote Spatial Reasoning in Multimodal Language Models with Graph-Based Visual Prompting",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40329",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/40329",
+      "abstract_sha256": "1a6080744b176a8e8976c86dab41c82fd23dd164cc41ad95e95e740d328931da"
+    },
+    {
+      "id": "AAAI:2026:iclrouterincontextlearnedmodelrepresentationsforllmrouting",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "ICL-Router: In-Context Learned Model Representations for LLM Routing",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40628",
+      "source": "https://ojs.aaai.org/index.php/AAAI/article/view/40628",
+      "abstract_sha256": "311d824168724e70b0b85e4b4df9576ef03a22c7cf26a830d235994bb58d2e60"
+    }
+  ],
+  "failures": [],
+  "http_sources": [
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39123",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/39123",
+      "fetched_at": "2026-12-13T12:30:34.259594+00:00",
+      "sha256": "53807a8335b0eceab83e9499409fd6fe2820bba96cf42d720a7392c7d6a87499",
+      "bytes": 24849,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39176",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/39176",
+      "fetched_at": "2026-12-13T12:30:41.179386+00:00",
+      "sha256": "e7207ed7ae628ba469450a60def425ad32fa45ca97827a6f281b93c825f1c53f",
+      "bytes": 27274,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39251",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/39251",
+      "fetched_at": "2026-12-13T12:30:46.022194+00:00",
+      "sha256": "2130892c00db83e0812e1844b8cc501f1b887ff49b20f38f7376eca894e80496",
+      "bytes": 24675,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39283",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/39283",
+      "fetched_at": "2026-12-13T12:30:46.218062+00:00",
+      "sha256": "e1fe0a5b3ba341bf6278670de16162acb8a691379fd393645d8ad0384386bdb8",
+      "bytes": 24782,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39307",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/39307",
+      "fetched_at": "2026-12-13T12:30:40.994138+00:00",
+      "sha256": "f30ccd6b84337d8264e5ebc2f7f9e97f2738d04328620263bc95ef44f70320f3",
+      "bytes": 25691,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39366",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/39366",
+      "fetched_at": "2026-12-13T12:30:13.064098+00:00",
+      "sha256": "5113c4c765e1c6a8c1d37647d3c0666a0453dee1c1a00fac815ab9814007ae81",
+      "bytes": 25336,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39371",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/39371",
+      "fetched_at": "2026-12-13T12:30:32.703236+00:00",
+      "sha256": "a86adc33a7c456bbed8d945b1909ecda24818fac4466dec1d14c04e7a4d31588",
+      "bytes": 25699,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39420",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/39420",
+      "fetched_at": "2026-12-13T12:30:39.024638+00:00",
+      "sha256": "3ed846c9755bdddb2a5d07a9ea818518e974039a7ea1c27d59f20f80902a8950",
+      "bytes": 25326,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39549",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/39549",
+      "fetched_at": "2026-12-13T12:30:44.737838+00:00",
+      "sha256": "614b54188826dafd13b3778006d398768f3deffe0fa5cea5fe283a01417080d3",
+      "bytes": 26565,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39643",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/39643",
+      "fetched_at": "2026-12-13T12:30:45.421793+00:00",
+      "sha256": "dc922ad77cdd42873a402a166be87fa55cb77e9da51ee65fc1be8050bc2e646f",
+      "bytes": 24166,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39794",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/39794",
+      "fetched_at": "2026-12-13T12:30:15.540215+00:00",
+      "sha256": "3503664bbc33849c0a2fe13c6a6a66d164cfd7f300b2dfcaa04bb0dea2b4a71f",
+      "bytes": 23885,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/39814",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/39814",
+      "fetched_at": "2026-12-13T12:30:26.441172+00:00",
+      "sha256": "767d05c4f6bd510b4d05fa266e32f2ff92f64b45ab7dd27ece07f544e7da980c",
+      "bytes": 26459,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40078",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/40078",
+      "fetched_at": "2026-12-13T12:30:39.394983+00:00",
+      "sha256": "c5c98f6c690e981a8e508ffe8a416d133dbe2c405bbb79a992ed579230dad49d",
+      "bytes": 24238,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40233",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/40233",
+      "fetched_at": "2026-12-13T12:30:15.982867+00:00",
+      "sha256": "831e504a967472203d084893844241ef4e03be52d74c4efa24e570d77d4b0fe6",
+      "bytes": 22254,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40329",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/40329",
+      "fetched_at": "2026-12-13T12:30:49.994211+00:00",
+      "sha256": "f22d061ae5381e2eff08cae7849320f9b66f625324ad3e0143b2633db80d7b3a",
+      "bytes": 24098,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40465",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/40465",
+      "fetched_at": "2026-12-13T12:30:16.813960+00:00",
+      "sha256": "c6a3e1f4ad38b60421b1b1b693deed3421917552f19b83a9686d424c2cec63a9",
+      "bytes": 24121,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40552",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/40552",
+      "fetched_at": "2026-12-13T12:30:38.008263+00:00",
+      "sha256": "12ba8255c3c9170be0a6c40ceff621345d315acfb77c24d60eb4fde1d1bf5b39",
+      "bytes": 24294,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40628",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/40628",
+      "fetched_at": "2026-12-13T12:30:47.980297+00:00",
+      "sha256": "4941a71aa0f80b9e5e01235225e5cf3eb2bf1e10008328f484f141f3aca310ce",
+      "bytes": 25878,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40755",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/40755",
+      "fetched_at": "2026-12-13T12:30:22.762886+00:00",
+      "sha256": "bed3d3b54e95265ec6f4b3396779d84705bb47dea297a35ad16013eb76a3f4d6",
+      "bytes": 22946,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40797",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/40797",
+      "fetched_at": "2026-12-13T12:30:46.740688+00:00",
+      "sha256": "73efc9f63abdc2439ec1f613ff22a3ccf8782dfbe22782c5ea5046ecab3f67e4",
+      "bytes": 27569,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40946",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/40946",
+      "fetched_at": "2026-12-13T12:30:23.676428+00:00",
+      "sha256": "b60139e944c213d0748de80993f7db6b63d32ef4dbdb690732503209904108f7",
+      "bytes": 25064,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40979",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/40979",
+      "fetched_at": "2026-12-13T12:30:36.871025+00:00",
+      "sha256": "782c30fa95d950820a7bd1c7966feb4ba735328fc6c2bf0c2a87acbb71382339",
+      "bytes": 24405,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/41003",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/41003",
+      "fetched_at": "2026-12-13T12:30:32.268699+00:00",
+      "sha256": "3b405bf55ad1c2a0c3559ba384dd52197737300ef7b714b928aba8387600db67",
+      "bytes": 23684,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/41027",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/41027",
+      "fetched_at": "2026-12-13T12:30:22.987182+00:00",
+      "sha256": "a7fbe7d3db46442d79a5967e634208d7e184349c6e4f5f740ac6c3357bfb694a",
+      "bytes": 25609,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/41038",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/41038",
+      "fetched_at": "2026-12-13T12:30:17.242682+00:00",
+      "sha256": "06b382e9882ff644e7225eb6e7b3a2e73377c656cab729e6db9231710c42ebb2",
+      "bytes": 24344,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/41154",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/41154",
+      "fetched_at": "2026-12-13T12:30:43.044094+00:00",
+      "sha256": "9d07b2f792ae022a18a69bc9dfc799a82402741cb56e3e208ee942ee41c845cf",
+      "bytes": 26647,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/41281",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/article/view/41281",
+      "fetched_at": "2026-12-13T12:30:21.292673+00:00",
+      "sha256": "c2c56b8526c3fc36c192618b0960bc431b6452661ed50157d76360b8c0387aa0",
+      "bytes": 25447,
+      "cached": false
+    }
+  ]
+}

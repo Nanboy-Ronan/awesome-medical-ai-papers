@@ -11,18 +11,18 @@ import io
 import json
 from pathlib import Path
 
-from paper_index.pipeline import Rules, read_readme
-from paper_index.sources import Paper, VENUES, YEARS, key
+from paper_index.pipeline import Rules, read_readme, review_is_stale
+from paper_index.sources import Paper, VENUES, YEARS, key, publication_status
 
 ROOT = Path(__file__).resolve().parents[1]
 PAPER_FIELDS = {field.name for field in fields(Paper)}
 
 
 def index_record(paper, rules, reviews, listed):
+    metadata = paper.to_dict()
     screening = rules.screen(paper)
     review = reviews.get(paper.identity)
-    stale = bool(review and any(review.get(field) != getattr(paper, field)
-                                for field in ("title", "venue", "year", "track")))
+    stale = bool(review and review_is_stale(review, metadata))
     reason = ""
     if stale:
         status, reason = "pending_review", "Existing review metadata differs from the catalog"
@@ -35,7 +35,8 @@ def index_record(paper, rules, reviews, listed):
         status = "pending_review"
     else:
         status = "unreviewed"
-    return {**paper.to_dict(), "medical_status": status, "review_reason": reason,
+    return {**metadata, "publication_status": publication_status(paper.title), "abstract_available": bool(paper.abstract), "medical_status": status, "review_reason": reason,
+            "review_method": review.get("review_method", "curation_ledger") if review and not stale else "",
             "screening_decision": screening["decision"], "stale_review": stale,
             "screening_evidence": [{"field": item["field"], "terms": item["terms"]}
                                    for item in screening["evidence"]]}
@@ -59,7 +60,7 @@ def load_papers(path):
                 yield Paper(**{name: row[name] for name in PAPER_FIELDS if name in row})
 
 
-def write_index(papers, coverage, rules, ledger, readme, output):
+def write_index(papers, coverage, rules, ledger, readme, output, aliases=None):
     listed = {(r["venue"], r["year"], key(r["title"])) for r in read_readme(readme)}
     grouped = defaultdict(list)
     identities = set()
@@ -68,6 +69,20 @@ def write_index(papers, coverage, rules, ledger, readme, output):
             raise ValueError(f"Duplicate catalog identity {paper.identity}")
         identities.add(paper.identity)
         grouped[(paper.venue, paper.year)].append(index_record(paper, rules, ledger["reviewed"], listed))
+    reverse_aliases = defaultdict(list)
+    for old_id, new_id in (aliases or {}).items():
+        visited = {old_id}
+        while new_id in (aliases or {}):
+            if new_id in visited:
+                raise ValueError("Catalog alias cycle")
+            visited.add(new_id)
+            new_id = aliases[new_id]
+        if new_id not in identities:
+            raise ValueError(f"Catalog alias target missing: {new_id}")
+        reverse_aliases[new_id].append(old_id)
+    for rows in grouped.values():
+        for row in rows:
+            row["alternate_ids"] = sorted(reverse_aliases[row["id"]])
     editions = {(e["venue"], e["year"]): e for e in coverage["coverage"]}
     for edition, rows in grouped.items():
         if edition not in editions or editions[edition]["status"] != "indexed":
@@ -107,9 +122,14 @@ def write_index(papers, coverage, rules, ledger, readme, output):
                                      "medical_status_counts": dict(statuses), "sha256": hashlib.sha256(payload).hexdigest()})
         medical_rows.extend(r for r in rows if r["medical_status"] in ("included", "pending_review"))
     manifest["medical_status_counts"] = dict(counts)
+    manifest["publication_status_counts"] = dict(Counter(row["publication_status"] for rows in grouped.values() for row in rows))
+    manifest["abstract_count"] = sum(e["abstract_count"] for e in manifest["editions"])
+    manifest["missing_abstract_count"] = len(identities) - manifest["abstract_count"]
+    manifest["catalog_id_sha256"] = hashlib.sha256("\n".join(sorted(identities)).encode()).hexdigest()
+    manifest["identity_alias_count"] = len(aliases or {})
     manifest["medical_index_count"] = len(medical_rows)
     buffer = io.StringIO(newline="")
-    columns = ["id", "venue", "year", "track", "title", "url", "medical_status", "screening_decision", "stale_review", "review_reason"]
+    columns = ["id", "venue", "year", "track", "title", "url", "publication_status", "medical_status", "screening_decision", "stale_review", "review_method", "review_reason", "abstract_available", "abstract_source"]
     writer = csv.DictWriter(buffer, fieldnames=columns, extrasaction="ignore", lineterminator="\n")
     writer.writeheader()
     writer.writerows(medical_rows)
@@ -135,7 +155,9 @@ def main():
     ledger = json.loads((ROOT / "data/curation.json").read_text())
     # Load an existing snapshot before replacing any of its shards.
     papers = list(load_papers(source))
-    result = write_index(papers, coverage, rules, ledger, ROOT / "README.md", args.output)
+    aliases_path = ROOT / "data/catalog_aliases.json"
+    aliases = json.loads(aliases_path.read_text())["aliases"] if aliases_path.exists() else {}
+    result = write_index(papers, coverage, rules, ledger, ROOT / "README.md", args.output, aliases)
     print(json.dumps({"papers": result["paper_count"], "medical_status_counts": result["medical_status_counts"],
                       "editions": len(result["editions"]), "output": str(args.output)}, indent=2))
 

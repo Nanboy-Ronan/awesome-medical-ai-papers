@@ -1,0 +1,1600 @@
+{
+  "schema_version": 1,
+  "seed": "medical-scope-audit-2026-12-13-v1",
+  "selection": "Lowest SHA-256(seed + newline + catalog ID) per venue/year among unflagged, uncurated, unreviewed records; independent of abstract availability.",
+  "screening_rules_sha256": "d44354d3c864e331702262f5844445db8730491ad93ff4c693bfc52df184f862",
+  "per_edition": 1,
+  "populations": [
+    {
+      "venue": "AAAI",
+      "year": 2022,
+      "unflagged_population": 1210,
+      "sample_count": 1
+    },
+    {
+      "venue": "AAAI",
+      "year": 2023,
+      "unflagged_population": 1771,
+      "sample_count": 1
+    },
+    {
+      "venue": "AAAI",
+      "year": 2024,
+      "unflagged_population": 2298,
+      "sample_count": 1
+    },
+    {
+      "venue": "AAAI",
+      "year": 2025,
+      "unflagged_population": 2867,
+      "sample_count": 1
+    },
+    {
+      "venue": "AAAI",
+      "year": 2026,
+      "unflagged_population": 3992,
+      "sample_count": 1
+    },
+    {
+      "venue": "ACL",
+      "year": 2022,
+      "unflagged_population": 954,
+      "sample_count": 1
+    },
+    {
+      "venue": "ACL",
+      "year": 2023,
+      "unflagged_population": 1835,
+      "sample_count": 1
+    },
+    {
+      "venue": "ACL",
+      "year": 2024,
+      "unflagged_population": 1769,
+      "sample_count": 1
+    },
+    {
+      "venue": "ACL",
+      "year": 2025,
+      "unflagged_population": 2774,
+      "sample_count": 1
+    },
+    {
+      "venue": "ACL",
+      "year": 2026,
+      "unflagged_population": 3725,
+      "sample_count": 1
+    },
+    {
+      "venue": "CVPR",
+      "year": 2022,
+      "unflagged_population": 2023,
+      "sample_count": 1
+    },
+    {
+      "venue": "CVPR",
+      "year": 2023,
+      "unflagged_population": 2199,
+      "sample_count": 1
+    },
+    {
+      "venue": "CVPR",
+      "year": 2024,
+      "unflagged_population": 2497,
+      "sample_count": 1
+    },
+    {
+      "venue": "CVPR",
+      "year": 2025,
+      "unflagged_population": 2623,
+      "sample_count": 1
+    },
+    {
+      "venue": "CVPR",
+      "year": 2026,
+      "unflagged_population": 3837,
+      "sample_count": 1
+    },
+    {
+      "venue": "ECCV",
+      "year": 2022,
+      "unflagged_population": 1537,
+      "sample_count": 1
+    },
+    {
+      "venue": "ECCV",
+      "year": 2024,
+      "unflagged_population": 2213,
+      "sample_count": 1
+    },
+    {
+      "venue": "ECCV",
+      "year": 2026,
+      "unflagged_population": 2476,
+      "sample_count": 1
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2022,
+      "unflagged_population": 1271,
+      "sample_count": 1
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2023,
+      "unflagged_population": 1937,
+      "sample_count": 1
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2024,
+      "unflagged_population": 2063,
+      "sample_count": 1
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2025,
+      "unflagged_population": 2885,
+      "sample_count": 1
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2026,
+      "unflagged_population": 4000,
+      "sample_count": 1
+    },
+    {
+      "venue": "ICCV",
+      "year": 2023,
+      "unflagged_population": 2099,
+      "sample_count": 1
+    },
+    {
+      "venue": "ICCV",
+      "year": 2025,
+      "unflagged_population": 2470,
+      "sample_count": 1
+    },
+    {
+      "venue": "ICLR",
+      "year": 2022,
+      "unflagged_population": 998,
+      "sample_count": 1
+    },
+    {
+      "venue": "ICLR",
+      "year": 2023,
+      "unflagged_population": 1444,
+      "sample_count": 1
+    },
+    {
+      "venue": "ICLR",
+      "year": 2024,
+      "unflagged_population": 2045,
+      "sample_count": 1
+    },
+    {
+      "venue": "ICLR",
+      "year": 2025,
+      "unflagged_population": 3332,
+      "sample_count": 1
+    },
+    {
+      "venue": "ICLR",
+      "year": 2026,
+      "unflagged_population": 4663,
+      "sample_count": 1
+    },
+    {
+      "venue": "ICML",
+      "year": 2022,
+      "unflagged_population": 1130,
+      "sample_count": 1
+    },
+    {
+      "venue": "ICML",
+      "year": 2023,
+      "unflagged_population": 1653,
+      "sample_count": 1
+    },
+    {
+      "venue": "ICML",
+      "year": 2024,
+      "unflagged_population": 2383,
+      "sample_count": 1
+    },
+    {
+      "venue": "ICML",
+      "year": 2025,
+      "unflagged_population": 2996,
+      "sample_count": 1
+    },
+    {
+      "venue": "ICML",
+      "year": 2026,
+      "unflagged_population": 5615,
+      "sample_count": 1
+    },
+    {
+      "venue": "KDD",
+      "year": 2022,
+      "unflagged_population": 374,
+      "sample_count": 1
+    },
+    {
+      "venue": "KDD",
+      "year": 2023,
+      "unflagged_population": 408,
+      "sample_count": 1
+    },
+    {
+      "venue": "KDD",
+      "year": 2024,
+      "unflagged_population": 536,
+      "sample_count": 1
+    },
+    {
+      "venue": "KDD",
+      "year": 2025,
+      "unflagged_population": 625,
+      "sample_count": 1
+    },
+    {
+      "venue": "KDD",
+      "year": 2026,
+      "unflagged_population": 1085,
+      "sample_count": 1
+    },
+    {
+      "venue": "NAACL",
+      "year": 2022,
+      "unflagged_population": 593,
+      "sample_count": 1
+    },
+    {
+      "venue": "NAACL",
+      "year": 2024,
+      "unflagged_population": 791,
+      "sample_count": 1
+    },
+    {
+      "venue": "NAACL",
+      "year": 2025,
+      "unflagged_population": 1094,
+      "sample_count": 1
+    },
+    {
+      "venue": "NeurIPS",
+      "year": 2022,
+      "unflagged_population": 2527,
+      "sample_count": 1
+    },
+    {
+      "venue": "NeurIPS",
+      "year": 2023,
+      "unflagged_population": 3133,
+      "sample_count": 1
+    },
+    {
+      "venue": "NeurIPS",
+      "year": 2024,
+      "unflagged_population": 3977,
+      "sample_count": 1
+    },
+    {
+      "venue": "NeurIPS",
+      "year": 2025,
+      "unflagged_population": 5115,
+      "sample_count": 1
+    },
+    {
+      "venue": "NeurIPS",
+      "year": 2026,
+      "unflagged_population": 7259,
+      "sample_count": 1
+    }
+  ],
+  "limitations": "Small stratified audit for missed examples; it does not establish exhaustive medical recall.",
+  "records": [
+    {
+      "id": "AAAI:2022:semisupervisedlearningwithmultiheadcotraining",
+      "venue": "AAAI",
+      "year": 2022,
+      "title": "Semi-supervised Learning with Multi-Head Co-Training",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/20577",
+      "track": "AAAI Technical Track on Machine Learning I",
+      "authors": [
+        "Mingcai Chen",
+        "Yuntao Du",
+        "Yi Zhang",
+        "Shuwei Qian",
+        "Chongjun Wang"
+      ],
+      "abstract": "Co-training, extended from self-training, is one of the frameworks for semi-supervised learning. Without natural split of features, single-view co-training works at the cost of training extra classifiers, where the algorithm should be delicately designed to prevent individual classifiers from collapsing into each other. To remove these obstacles which deter the adoption of single-view co-training, we present a simple and efficient algorithm Multi-Head Co-Training. By integrating base learners into a multi-head structure, the model is in a minimal amount of extra parameters. Every classification head in the unified model interacts with its peers through a “Weak and Strong Augmentation” strategy, in which the diversity is naturally brought by the strong data augmentation. Therefore, the proposed method facilitates single-view co-training by 1). promoting diversity implicitly and 2). only requiring a small extra computational overhead. The effectiveness of Multi-Head Co-Training is demonstrated in an empirical study on standard semi-supervised learning benchmarks.",
+      "abstract_source": "https://ojs.aaai.org/index.php/AAAI/oai?verb=ListRecords&resumptionToken=7dc65ba1389a81173881ea3e2e772d68",
+      "sources": [
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/512",
+        "https://ojs.aaai.org/index.php/AAAI/oai?verb=ListRecords&resumptionToken=7dc65ba1389a81173881ea3e2e772d68"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "5d073d49c6753341e964c81b15679cc94559694b6ef4c3e84b79fb87fe39ae77",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "General semi-supervised classification benchmarks; no medical application reported.",
+      "reviewed_abstract_sha256": "5d073d49c6753341e964c81b15679cc94559694b6ef4c3e84b79fb87fe39ae77"
+    },
+    {
+      "id": "AAAI:2023:mixturemanifoldnetworksacomputationallyefficientbaselineforinversemodeling",
+      "venue": "AAAI",
+      "year": 2023,
+      "title": "Mixture Manifold Networks: A Computationally Efficient Baseline for Inverse Modeling",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/26178",
+      "track": "AAAI Technical Track on Machine Learning III",
+      "authors": [
+        "Gregory P. Spell",
+        "Simiao Ren",
+        "Leslie M. Collins",
+        "Jordan M. Malof"
+      ],
+      "abstract": "We propose and show the efficacy of a new method to address generic inverse problems. Inverse modeling is the task whereby one seeks to determine the hidden parameters of a natural system that produce a given set of observed measurements. Recent work has shown impressive results using deep learning, but we note that there is a trade-off between model performance and computational time. For some applications, the computational time at inference for the best performing inverse modeling method may be overly prohibitive to its use. In seeking a faster, high-performing model, we present a new method that leverages multiple manifolds as a mixture of backward (e.g., inverse) models in a forward-backward model architecture. These multiple backwards models all share a common forward model, and their training is mitigated by generating training examples from the forward model. The proposed method thus has two innovations: 1) the multiple Manifold Mixture Network (MMN) architecture, and 2) the training procedure involving augmenting backward model training data using the forward model. We demonstrate the advantages of our method by comparing to several baselines on four benchmark inverse problems, and we furthermore provide analysis to motivate its design.",
+      "abstract_source": "https://ojs.aaai.org/index.php/AAAI/oai?verb=ListRecords&resumptionToken=06de97e87f038799956e2d0883f29f4a",
+      "sources": [
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/555",
+        "https://ojs.aaai.org/index.php/AAAI/oai?verb=ListRecords&resumptionToken=06de97e87f038799956e2d0883f29f4a"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "721562038e26a90a0c44e8f19f92e36e593734b95e3a511674ea5afcf6d10145",
+      "audit_decision": "needs_full_text",
+      "audit_reason": "Four inverse-problem benchmarks are unspecified; their domains need confirmation.",
+      "reviewed_abstract_sha256": "721562038e26a90a0c44e8f19f92e36e593734b95e3a511674ea5afcf6d10145"
+    },
+    {
+      "id": "AAAI:2024:proxyformernystrombasedlineartransformerwithtrainableproxytokens",
+      "venue": "AAAI",
+      "year": 2024,
+      "title": "Proxyformer: Nyström-Based Linear Transformer with Trainable Proxy Tokens",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/29244",
+      "track": "AAAI Technical Track on Machine Learning III",
+      "authors": [
+        "Sangho Lee",
+        "Hayun Lee",
+        "Dongkun Shin"
+      ],
+      "abstract": "Transformer-based models have demonstrated remarkable performance in various domains, including natural language processing, image processing and generative modeling. The most significant contributor to the successful performance of Transformer models is the self-attention mechanism, which allows for a comprehensive understanding of the interactions between tokens in the input sequence. However, there is a well-known scalability issue, the quadratic dependency (i.e. O(n^2)) of self-attention operations on the input sequence length n, making the handling of lengthy sequences challenging. To address this limitation, there has been a surge of research on efficient transformers, aiming to alleviate the quadratic dependency on the input sequence length. Among these, the Nyströmformer, which utilizes the Nyström method to decompose the attention matrix, achieves superior performance in both accuracy and throughput. However, its landmark selection exhibits redundancy, and the model incurs computational overhead when calculating the pseudo-inverse matrix. We propose a novel Nyström method-based transformer, called Proxyformer. Unlike the traditional approach of selecting landmarks from input tokens, the Proxyformer utilizes trainable neural memory, called proxy tokens, for landmarks. By integrating contrastive learning, input injection, and a specialized dropout for the decomposed matrix, Proxyformer achieves top-tier performance for long sequence tasks in the Long Range Arena benchmark.",
+      "abstract_source": "https://ojs.aaai.org/index.php/AAAI/oai?verb=ListRecords&resumptionToken=d32586a4ed9a5f97de1755f1f1d5722e",
+      "sources": [
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/587",
+        "https://ojs.aaai.org/index.php/AAAI/oai?verb=ListRecords&resumptionToken=d32586a4ed9a5f97de1755f1f1d5722e"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "ec87d21418e9b5d1f5781c07bd2008c3931def897fd3c9703e436a3ef18459bb",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Long Range Arena efficient-attention benchmarks; no clinical or physiological task reported.",
+      "reviewed_abstract_sha256": "ec87d21418e9b5d1f5781c07bd2008c3931def897fd3c9703e436a3ef18459bb"
+    },
+    {
+      "id": "AAAI:2025:boostingimagederainingviacentralsurroundingsynergisticconvolution",
+      "venue": "AAAI",
+      "year": 2025,
+      "title": "Boosting Image De-Raining via Central-Surrounding Synergistic Convolution",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/32693",
+      "track": "AAAI Technical Track on Computer Vision V",
+      "authors": [
+        "Long Peng",
+        "Yang Wang",
+        "Xin Di",
+        "PeizheXia ",
+        "Xueyang Fu",
+        "Yang Cao",
+        "Zheng-Jun Zha"
+      ],
+      "abstract": "Rainy images suffer from quality degradation due to the synergistic effect of rain streaks and accumulation. The rain streaks are anisotropic and show a specific directional arrangement, while the rain accumulation is isotropic and shows a consistent concentration distribution in local regions. This distribution difference makes unified representation learning for rain streaks and accumulation challenging, which may lead to structure distortion and contrast degradation in the deraining results. To address this problem, a central-surrounding mechanism inspired Synergistic Convolution (SC) is proposed to extract rain streaks and accumulation features simultaneously. Specifically, the SC consists of two parallel novel convolutions: Central-Surrounding Difference Convolution (CSD) and Central-Surrounding Addition Convolution (CSA). In CSD, the difference operation between central and surrounding pixels is injected into the feature extraction process of convolution to perceive the direction distribution of rain streaks. In CSA, the addition operation between central and surrounding pixels is injected into the feature extraction process of convolution to facilitate the modeling of rain accumulation properties. The SC can be used as a general unit to substitute Vanilla Convolution (VC) in current de-raining networks to boost performance. To reduce computational costs, CSA and CSD in SC are merged into a single VC kernel by our parameter equivalent transformation before inferencing. Evaluations of twelve de-raining methods on nine public datasets demonstrate that our proposed SC can comprehensively improve the performance of twelve de-raining networks under various rainy conditions without changing the original network structure or introducing extra computational costs. Even for the current SOTA methods, SC can further achieve SOTA++ performance. The source codes will be publicly available.",
+      "abstract_source": "https://ojs.aaai.org/index.php/AAAI/oai?verb=ListRecords&resumptionToken=5338308e9d5819b614b9665063676361",
+      "sources": [
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/629",
+        "https://ojs.aaai.org/index.php/AAAI/oai?verb=ListRecords&resumptionToken=5338308e9d5819b614b9665063676361"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "826df98ebfd507fd02a4482b3b75e5da1f826fd6f496c9a7aa8c2eaea4dce491",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Rain removal on public image datasets.",
+      "reviewed_abstract_sha256": "826df98ebfd507fd02a4482b3b75e5da1f826fd6f496c9a7aa8c2eaea4dce491"
+    },
+    {
+      "id": "AAAI:2026:causalercamultimodalframeworkwithcausalpromptingforemotionrecognitioninconversationswithlargelanguagemodels",
+      "venue": "AAAI",
+      "year": 2026,
+      "title": "Causal-ERC: A Multimodal Framework with Causal Prompting for Emotion Recognition in Conversations with Large Language Models",
+      "url": "https://ojs.aaai.org/index.php/AAAI/article/view/40402",
+      "track": "AAAI Technical Track on Natural Language Processing II",
+      "authors": [
+        "Ran Jing",
+        "Geng Tu",
+        "Yice Zhang",
+        "Ruifeng Xu"
+      ],
+      "abstract": "",
+      "abstract_source": "",
+      "sources": [
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/719"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "review_abstract": "The rapid advancement of large language models (LLMs) has revitalised research in Emotion Recognition in Conversation (ERC). However, existing LLM-based ERC approaches operate solely on textual input, whereas MLLM-based emotion recognition methods in non-conversational scenarios typically perform only basic multimodal fusion and fail to consider speaker-sensitive contextual dependencies, which limits their performance on ERC tasks. To integrate multimodal cues effectively and address their limitations in handling contextual dependencies, we propose a novel LLM-based framework, Causal-ERC, which captures context representations within each modality and incorporates them into the LLM. Moreover, experimental results show that LLMs perform poorly on long conversations. To improve LLMs' ability to model long conversations, we adjust corresponding causal prompts according to the causal type of each utterance. Experiments on two benchmark MERC datasets demonstrate that our Causal-ERC framework consistently outperforms existing state-of-the-art approaches and improves LLM's performance in long-context scenarios.",
+      "review_abstract_source": "https://ojs.aaai.org/index.php/AAAI/article/view/40402",
+      "reviewed_abstract_sha256": "d1fc2db4f110cd2d414562c6afcd87220b08b5c52acbe622e5a67f327d21bb7b",
+      "audit_reason": "Emotion recognition in general conversations; no clinical mental-health endpoint reported."
+    },
+    {
+      "id": "ACL:2022:fullyhyperbolicneuralnetworks",
+      "venue": "ACL",
+      "year": 2022,
+      "title": "Fully Hyperbolic Neural Networks",
+      "url": "https://aclanthology.org/2022.acl-long.389/",
+      "track": "long",
+      "authors": [
+        "Weize Chen",
+        "Xu Han",
+        "Yankai Lin",
+        "Hexu Zhao",
+        "Zhiyuan Liu",
+        "Peng Li",
+        "Maosong Sun",
+        "Jie Zhou"
+      ],
+      "abstract": "Hyperbolic neural networks have shown great potential for modeling complex data. However, existing hyperbolic networks are not completely hyperbolic, as they encode features in the hyperbolic space yet formalize most of their operations in the tangent space (a Euclidean subspace) at the origin of the hyperbolic model. This hybrid method greatly limits the modeling ability of networks. In this paper, we propose a fully hyperbolic framework to build hyperbolic networks based on the Lorentz model by adapting the Lorentz transformations (including boost and rotation) to formalize essential operations of neural networks. Moreover, we also prove that linear transformation in tangent spaces used by existing hyperbolic networks is a relaxation of the Lorentz rotation and does not include the boost, implicitly limiting the capabilities of existing hyperbolic networks. The experimental results on four NLP tasks show that our method has better performance for building both shallow and deep networks. Our code will be released to facilitate follow-up research.",
+      "abstract_source": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2022.acl.xml",
+      "sources": [
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2022.acl.xml"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "15e4fee817e2e34484794f8eea6d3e42be2740814e388fdca9b2691b457f6896",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Hyperbolic networks evaluated on four NLP tasks; no medical use reported.",
+      "reviewed_abstract_sha256": "15e4fee817e2e34484794f8eea6d3e42be2740814e388fdca9b2691b457f6896"
+    },
+    {
+      "id": "ACL:2023:speakingthelanguageofyourlisteneraudienceawareadaptationviaplugandplaytheoryofmind",
+      "venue": "ACL",
+      "year": 2023,
+      "title": "Speaking the Language of Your Listener: Audience-Aware Adaptation via Plug-and-Play Theory of Mind",
+      "url": "https://aclanthology.org/2023.findings-acl.258/",
+      "track": "findings",
+      "authors": [
+        "Ece Takmaz University of Amsterdam",
+        "Nicolo’ Brandizzi Sapienza University of Rome",
+        "Mario Giulianelli University of Amsterdam",
+        "Sandro Pezzelle University of Amsterdam",
+        "Raquel Fernandez ILLC, University of Amsterdam"
+      ],
+      "abstract": "Dialogue participants may have varying levels of knowledge about the topic under discussion. In such cases, it is essential for speakers to adapt their utterances by taking their audience into account. Yet, it is an open question how such adaptation can be modelled in computational agents. In this paper, we model a visually grounded referential game between a knowledgeable speaker and a listener with more limited visual and linguistic experience. Inspired by psycholinguistic theories, we endow our speaker with the ability to adapt its referring expressions via a simulation module that monitors the effectiveness of planned utterances from the listener’s perspective. We propose an adaptation mechanism building on plug-and-play approaches to controlled language generation, where utterance generation is steered on the fly by the simulator without finetuning the speaker’s underlying language model. Our results and analyses show that our approach is effective: the speaker’s utterances become closer to the listener’s domain of expertise, which leads to higher communicative success.",
+      "abstract_source": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2023.findings.xml",
+      "sources": [
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2023.findings.xml"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "fdf69e0a97ffb5727b9dcb7e1680755bfbd24fab8dfdeb3991233d985dd05071",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Visually grounded referential games and listener adaptation, without a healthcare task.",
+      "reviewed_abstract_sha256": "fdf69e0a97ffb5727b9dcb7e1680755bfbd24fab8dfdeb3991233d985dd05071"
+    },
+    {
+      "id": "ACL:2024:fundamentalcapabilitiesoflargelanguagemodelsandtheirapplicationsindomainscenariosasurvey",
+      "venue": "ACL",
+      "year": 2024,
+      "title": "Fundamental Capabilities of Large Language Models and their Applications in Domain Scenarios: A Survey",
+      "url": "https://aclanthology.org/2024.acl-long.599/",
+      "track": "long",
+      "authors": [
+        "Jiawei Li",
+        "Yizhe Yang",
+        "Yu Bai",
+        "Xiaofeng Zhou",
+        "Yinghao Li",
+        "Huashan Sun",
+        "Yuhang Liu",
+        "Xingpeng Si",
+        "Yuhao Ye",
+        "Yixiao Wu",
+        "Yiguan Lin",
+        "Bin Xu",
+        "Bowen Ren",
+        "Chong Feng",
+        "Yang Gao",
+        "Heyan Huang"
+      ],
+      "abstract": "Large Language Models (LLMs) demonstrate significant value in domain-specific applications, benefiting from their fundamental capabilities. Nevertheless, it is still unclear which fundamental capabilities contribute to success in specific domains. Moreover, the existing benchmark-based evaluation cannot effectively reflect the performance of real-world applications. In this survey, we review recent advances of LLMs in domain applications, aiming to summarize the fundamental capabilities and their collaboration. Furthermore, we establish connections between fundamental capabilities and specific domains, evaluating the varying importance of different capabilities. Based on our findings, we propose a reliable strategy for domains to choose more robust backbone LLMs for real-world applications.",
+      "abstract_source": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2024.acl.xml",
+      "sources": [
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2024.acl.xml"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "4b40dabc6827483b5f1185bd34340a4e061c40904e449114f510c1e8832f4686",
+      "audit_decision": "needs_full_text",
+      "audit_reason": "The survey's application domains are unspecified; check whether healthcare is substantively covered.",
+      "reviewed_abstract_sha256": "4b40dabc6827483b5f1185bd34340a4e061c40904e449114f510c1e8832f4686"
+    },
+    {
+      "id": "ACL:2025:modaldependencyparsingviabiaffineattentionwithselfloop",
+      "venue": "ACL",
+      "year": 2025,
+      "title": "Modal Dependency Parsing via Biaffine Attention with Self-Loop",
+      "url": "https://aclanthology.org/2025.findings-acl.1093/",
+      "track": "findings",
+      "authors": [
+        "Jayeol Chun Brandeis University",
+        "Nianwen Xue Brandeis University"
+      ],
+      "abstract": "A modal dependency structure represents a web of connections between events and sources of information in a document that allows for tracing of who-said-what with what levels of certainty, thereby establishing factuality in an event-centric approach. Obtaining such graphs defines the task of modal dependency parsing, which involves event and source identification along with the modal relations between them. In this paper, we propose a simple yet effective solution based on biaffine attention that specifically optimizes against the domain-specific challenges of modal dependency parsing by integrating self-loop. We show that our approach, when coupled with data augmentation by leveraging the Large Language Models to translate annotations from one language to another, outperforms the previous state-of-the-art on English and Chinese datasets by 2% and 4% respectively.",
+      "abstract_source": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2025.findings.xml",
+      "sources": [
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2025.findings.xml"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "fce16352ab4d1d0a18ad982cd57953bf2d05e744e4d8bd19c40c16dbf39da193",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Event factuality and modal dependency parsing, without a medical corpus reported.",
+      "reviewed_abstract_sha256": "fce16352ab4d1d0a18ad982cd57953bf2d05e744e4d8bd19c40c16dbf39da193"
+    },
+    {
+      "id": "ACL:2026:onestepnonautoregressivenaturallanguagegenerationwithshortcutflowmatchingmodels",
+      "venue": "ACL",
+      "year": 2026,
+      "title": "One-step Nonautoregressive Natural Language Generation with Shortcut Flow Matching Models",
+      "url": "https://aclanthology.org/2026.acl-short.53/",
+      "track": "short",
+      "authors": [
+        "Jędrzej Warczyński Amazon",
+        "Ondrej Dusek Charles University, Prague",
+        "Mateusz Lango Charles University"
+      ],
+      "abstract": "While having a significant potential for parallel processing in theory, diffusion-based non-autoregressive text generation remains inefficient due to the need for multiple denoising steps. Performance degrades sharply if a low number of steps is used, such as in flow matching. To enable accurate one-step generation, we propose a novel shortcut flow-matching model that learns to directly predict multi-step denoising outcomes in a single step. Experiments conducted on three datasets demonstrate consistent improvements over classic flow-matching, with BLEU scores more than doubling on two datasets. We also tested five different ways of extending shortcut models with commonly used techniques.",
+      "abstract_source": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2026.acl.xml",
+      "sources": [
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2026.acl.xml"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "ad5695d918115aaf16aa40f6c11575b27545f0303b4c6e13c3da7de9b8b56513",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "General nonautoregressive text generation; no medical task reported.",
+      "reviewed_abstract_sha256": "ad5695d918115aaf16aa40f6c11575b27545f0303b4c6e13c3da7de9b8b56513"
+    },
+    {
+      "id": "CVPR:2022:openworldinstancesegmentationexploitingpseudogroundtruthfromlearnedpairwiseaffinity",
+      "venue": "CVPR",
+      "year": 2022,
+      "title": "Open-World Instance Segmentation: Exploiting Pseudo Ground Truth From Learned Pairwise Affinity",
+      "url": "https://openaccess.thecvf.com/content/CVPR2022/html/Wang_Open-World_Instance_Segmentation_Exploiting_Pseudo_Ground_Truth_From_Learned_Pairwise_CVPR_2022_paper.html",
+      "track": "main",
+      "authors": [
+        "Weiyao Wang",
+        "Matt Feiszli",
+        "Heng Wang",
+        "Jitendra Malik",
+        "Du Tran"
+      ],
+      "abstract": "",
+      "abstract_source": "",
+      "sources": [
+        "https://openaccess.thecvf.com/CVPR2022?day=all"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "review_abstract": "Open-world instance segmentation is the task of grouping pixels into object instances without any pre-determined taxonomy. This is challenging, as state-of-the-art methods rely on explicit class semantics obtained from large labeled datasets, and out-of-domain evaluation performance drops significantly. Here we propose a novel approach for mask proposals, Generic Grouping Networks (GGNs), constructed without semantic supervision. Our approach combines a local measure of pixel affinity with instance-level mask supervision, producing a training regimen designed to make the model as generic as the data diversity allows. We introduce a method for predicting Pairwise Affinities (PA), a learned local relationship between pairs of pixels. PA generalizes very well to unseen categories. From PA we construct a large set of pseudo-ground-truth instance masks; combined with human-annotated instance masks we train GGNs and significantly outperform the SOTA on open-world instance segmentation on various benchmarks including COCO, LVIS, ADE20K, and UVO.",
+      "review_abstract_source": "https://openaccess.thecvf.com/content/CVPR2022/html/Wang_Open-World_Instance_Segmentation_Exploiting_Pseudo_Ground_Truth_From_Learned_Pairwise_CVPR_2022_paper.html",
+      "reviewed_abstract_sha256": "bbac4c9197916fc6fb07d8bc6aaa7073fb2d0754f3e507a2cd8f8966cd2e34d7",
+      "audit_reason": "Open-world object instance segmentation on COCO, LVIS, ADE20K and UVO."
+    },
+    {
+      "id": "CVPR:2023:aclspcadaptiveclosedloopsystemforselfsupervisedpointcloudcompletion",
+      "venue": "CVPR",
+      "year": 2023,
+      "title": "ACL-SPC: Adaptive Closed-Loop System for Self-Supervised Point Cloud Completion",
+      "url": "https://openaccess.thecvf.com/content/CVPR2023/html/Hong_ACL-SPC_Adaptive_Closed-Loop_System_for_Self-Supervised_Point_Cloud_Completion_CVPR_2023_paper.html",
+      "track": "main",
+      "authors": [
+        "Sangmin Hong",
+        "Mohsen Yavartanoo",
+        "Reyhaneh Neshatavar",
+        "Kyoung Mu Lee"
+      ],
+      "abstract": "Point cloud completion addresses filling in the missing parts of a partial point cloud obtained from depth sensors and generating a complete point cloud. Although there has been steep progress in the supervised methods on the synthetic point cloud completion task, it is hardly applicable in real-world scenarios due to the domain gap between the synthetic and real-world datasets or the requirement of prior information. To overcome these limitations, we propose a novel self-supervised framework ACL-SPC for point cloud completion to train and test on the same data. ACL-SPC takes a single partial input and attempts to output the complete point cloud using an adaptive closed-loop (ACL) system that enforces the output same for the variation of an input. We evaluate our ACL-SPC on various datasets to prove that it can successfully learn to complete a partial point cloud as the first self-supervised scheme. Results show that our method is comparable with unsupervised methods and achieves superior performance on the real-world dataset compared to the supervised methods trained on the synthetic dataset. Extensive experiments justify the necessity of self-supervised learning and the effectiveness of our proposed method for the real-world point cloud completion task. The code is publicly available from this link.",
+      "abstract_source": "https://cvpr.thecvf.com/static/virtual/data/cvpr-2023-orals-posters.json",
+      "sources": [
+        "https://cvpr.thecvf.com/static/virtual/data/cvpr-2023-orals-posters.json",
+        "https://openaccess.thecvf.com/CVPR2023?day=all"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "d7cebd4e7cb36e1142ecfe75213225253469364c20590bca5a0c26484d7e87c9",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Self-supervised point cloud completion from depth sensors; no medical application reported.",
+      "reviewed_abstract_sha256": "d7cebd4e7cb36e1142ecfe75213225253469364c20590bca5a0c26484d7e87c9"
+    },
+    {
+      "id": "CVPR:2024:tamingselftrainingforopenvocabularyobjectdetection",
+      "venue": "CVPR",
+      "year": 2024,
+      "title": "Taming Self-Training for Open-Vocabulary Object Detection",
+      "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Zhao_Taming_Self-Training_for_Open-Vocabulary_Object_Detection_CVPR_2024_paper.html",
+      "track": "main",
+      "authors": [
+        "Shiyu Zhao",
+        "Samuel Schulter",
+        "Long Zhao",
+        "Zhixing Zhang",
+        "Vijay Kumar B G",
+        "Yumin Suh",
+        "Manmohan Chandraker",
+        "Dimitris N. Metaxas"
+      ],
+      "abstract": "Recent studies have shown promising performance in open-vocabulary object detection (OVD) by utilizing pseudo labels (PLs) from pretrained vision and language models (VLMs). However, teacher-student self-training, a powerful and widely used paradigm to leverage PLs, is rarely explored for OVD. This work identifies two challenges of using self-training in OVD: noisy PLs from VLMs and frequent distribution changes of PLs. To address these challenges, we propose SAS-Det that tames self-training for OVD from two key perspectives. First, we present a split-and-fusion (SAF) head that splits a standard detection into an open-branch and a closed-branch. This design can reduce noisy supervision from pseudo boxes. Moreover, the two branches learn complementary knowledge from different training data, significantly enhancing performance when fused together. Second, in our view, unlike in closed-set tasks, the PL distributions in OVD are solely determined by the teacher model. We introduce a periodic update strategy to decrease the number of updates to the teacher, thereby decreasing the frequency of changes in PL distributions, which stabilizes the training process. Extensive experiments demonstrate SAS-Det is both efficient and effective. SAS-Det outperforms recent models of the same scale by a clear margin and achieves 37.4 AP50 and 29.1 APr on novel categories of the COCO and LVIS benchmarks, respectively. Code is available at https://github.com/xiaofeng94/SAS-Det.",
+      "abstract_source": "https://cvpr.thecvf.com/static/virtual/data/cvpr-2024-orals-posters.json",
+      "sources": [
+        "https://cvpr.thecvf.com/static/virtual/data/cvpr-2024-orals-posters.json",
+        "https://openaccess.thecvf.com/CVPR2024?day=all"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "eb00da9a98be5c308e393a1dd168ee01e0b27232823bf0dbe172bb5ddc169149",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Open-vocabulary detection evaluated on COCO and LVIS.",
+      "reviewed_abstract_sha256": "eb00da9a98be5c308e393a1dd168ee01e0b27232823bf0dbe172bb5ddc169149"
+    },
+    {
+      "id": "CVPR:2025:dacaposcoredistillationasstackedbridgeforfastandhighquality3dediting",
+      "venue": "CVPR",
+      "year": 2025,
+      "title": "DaCapo: Score Distillation as Stacked Bridge for Fast and High-quality 3D Editing",
+      "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Huang_DaCapo_Score_Distillation_as_Stacked_Bridge_for_Fast_and_High-quality_CVPR_2025_paper.html",
+      "track": "main",
+      "authors": [
+        "Yufei Huang",
+        "Bangyan Liao",
+        "Yuqi Hu",
+        "Haitao Lin",
+        "Lirong Wu",
+        "Siyuan Li",
+        "Cheng Tan",
+        "Zicheng Liu",
+        "Yunfan Liu",
+        "Zelin Zang",
+        "Chang Yu",
+        "Zhen Lei"
+      ],
+      "abstract": "Score Distillation Sampling (SDS) has been successfully extended to text-driven 3D scene editing with 2D pretrained diffusion models. However, SDS-based editing methods suffer from lengthy optimization processes with slow inference and low quality. We attribute the issue of lengthy optimization to the stochastic optimization scheme used in SDS-based editing, where many steps may conflict with each other (e.g., the inherent trade-off between editing and preservation). To reduce this internal conflict and speed up the editing process, we propose to separate editing and preservation in time with a diffusion time schedule and frame the 3D editing optimization process as a diffusion bridge sampling process. Motivated by the analysis above, we introduce $\\textit{DaCapo}$, a fast diffusion sampling-like 3D editing method that incorporates a novel stacked bridge framework, which estimates a direct diffusion bridge between source and target distribution with only a pretrained 2D diffusion model. Specifically, It models the editing process as a combination of inversion and generation, where both processes happen simultaneously as a stack of Diffusion Bridges. $\\textit{DaCapo}$ shows a 15× speed-up with comparable results to the state-of-the-art SDS-based method. It completes the process in just 2,500 steps on a single GPU and accommodates a variety of 3D representation methods.",
+      "abstract_source": "https://cvpr.thecvf.com/static/virtual/data/cvpr-2025-orals-posters.json",
+      "sources": [
+        "https://cvpr.thecvf.com/static/virtual/data/cvpr-2025-orals-posters.json",
+        "https://openaccess.thecvf.com/CVPR2025?day=all"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "293d9266976c3cde9f22d945ffed51f57ae25024d87eb551d25f3af333d5fdbb",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Text-driven 3D scene editing with diffusion models.",
+      "reviewed_abstract_sha256": "293d9266976c3cde9f22d945ffed51f57ae25024d87eb551d25f3af333d5fdbb"
+    },
+    {
+      "id": "CVPR:2026:reasonedittowardsreasoningenhancedimageeditingmodels",
+      "venue": "CVPR",
+      "year": 2026,
+      "title": "ReasonEdit: Towards Reasoning-Enhanced Image Editing Models",
+      "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yin_ReasonEdit_Towards_Reasoning-Enhanced_Image_Editing_Models_CVPR_2026_paper.html",
+      "track": "main",
+      "authors": [
+        "Fukun Yin",
+        "Shiyu Liu",
+        "Yucheng Han",
+        "Zhibo Wang",
+        "Peng Xing",
+        "Rui Wang",
+        "Wei Cheng",
+        "Yingming Wang",
+        "Aojie Li",
+        "Zixin Yin",
+        "Pengtao Chen",
+        "Xianfang Zeng",
+        "Gang Yu",
+        "Daxin Jiang"
+      ],
+      "abstract": "",
+      "abstract_source": "",
+      "sources": [
+        "https://openaccess.thecvf.com/CVPR2026?day=all"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "review_abstract": "Recent advances in image editing models have shown remarkable progress. A common architectural design couples a multimodal large language model (MLLM) encoder with a diffusion decoder, as seen in systems such as Step1X-Edit and Qwen-Image-Edit, where the MLLM encodes both the reference image and the instruction but remains frozen during training.In this work, we demonstrate that unlocking the reasoning capabilities of MLLM can further push the boundaries of editing models. Specifically, we explore two reasoning mechanisms, thinking and reflection, which enhance instruction understanding and editing accuracy.Based on that, our proposed framework enables image editing in a thinking-editing-reflection loop: the thinking mechanism leverages the world knowledge of MLLM to interpret abstract instructions, while the reflection reviews editing results, automatically corrects unintended manipulations, and identifies the stopping round.Extensive experiments demonstrate that our reasoning approach achieves significant performance gains, with improvements of ImgEdit(+4.4%), GEdit(+3.1%), and Kris(+11.5%) when initializing our DiT from the Step1X-Edit(ReasonEdit-S), and also outperforms previous open-source methods on both GEdit and Kris when integrated with Qwen-Image-Edit(ReasonEdit-Q).Code and checkpoints will be open-sourced.",
+      "review_abstract_source": "https://openaccess.thecvf.com/content/CVPR2026/html/Yin_ReasonEdit_Towards_Reasoning-Enhanced_Image_Editing_Models_CVPR_2026_paper.html",
+      "reviewed_abstract_sha256": "d0c349dacd4fc89127210ba1b7e9e72a1600c3f8c04c2fff9e82db797b05cc42",
+      "audit_reason": "General instruction-driven image editing evaluated on image-editing benchmarks."
+    },
+    {
+      "id": "ECCV:2022:gipsogeometricallyinformedpropagationforonlineadaptationin3dlidarsegmentation",
+      "venue": "ECCV",
+      "year": 2022,
+      "title": "GIPSO: Geometrically Informed Propagation for Online Adaptation in 3D LiDAR Segmentation",
+      "url": "https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/2016_ECCV_2022_paper.php",
+      "track": "main",
+      "authors": [
+        "Cristiano Saltori",
+        "Evgeny Krivosheev",
+        "Stéphane Lathuilière",
+        "Nicu Sebe",
+        "Fabio Galasso",
+        "Giuseppe Fiameni",
+        "Elisa Ricci",
+        "Fabio Poiesi"
+      ],
+      "abstract": "\"3D point cloud semantic segmentation is fundamental for autonomous driving. Most approaches in the literature neglect an important aspect, i.e., how to deal with domain shift when handling dynamic scenes. This can significantly hinder the navigation capabilities of self-driving vehicles. This paper advances the state of the art in this research field. Our first contribution consists in analysing a new unexplored scenario in point cloud segmentation, namely Source-Free Online Unsupervised Domain Adaptation (SF-OUDA). We experimentally show that state-of-the-art methods have a rather limited ability to adapt pre-trained deep network models to unseen domains in an online manner. Our second contribution is an approach that relies on adaptive self-training and geometric-feature propagation to adapt a pre-trained source model online without requiring either source data or target labels. Our third contribution is to study SF-OUDA in a challenging setup where source data is synthetic and target data is point clouds captured in the real world. We use the recent SynLiDAR dataset as a synthetic source and introduce two new synthetic (source) datasets, which can stimulate future synthetic-to-real autonomous driving research. Our experiments show the effectiveness of our segmentation approach on thousands of real-world point clouds.\"",
+      "abstract_source": "https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/2016_ECCV_2022_paper.php",
+      "sources": [
+        "https://www.ecva.net/papers.php",
+        "https://www.ecva.net/papers/eccv_2022/papers_ECCV/html/2016_ECCV_2022_paper.php"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "c6950eee952f7afc474573bbfe052bfb8af657a5091aa2a26e2fced5bec9aa2d",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "LiDAR segmentation for autonomous driving and synthetic-to-real navigation.",
+      "reviewed_abstract_sha256": "c6950eee952f7afc474573bbfe052bfb8af657a5091aa2a26e2fced5bec9aa2d"
+    },
+    {
+      "id": "ECCV:2024:learningtodriveviaasymmetricselfplay",
+      "venue": "ECCV",
+      "year": 2024,
+      "title": "Learning to Drive via Asymmetric Self-Play",
+      "url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/7910_ECCV_2024_paper.php",
+      "track": "main",
+      "authors": [
+        "Chris Zhang*",
+        "Sourav Biswas",
+        "Kelvin Wong",
+        "Kion Fallah",
+        "Lunjun Zhang",
+        "Dian Chen",
+        "Sergio Casas",
+        "Raquel Urtasun"
+      ],
+      "abstract": "Large-scale data is crucial for learning realistic and capable driving policies. However, it is impractical to naively scale dataset size with real-data alone. The majority of real driving data is uninteresting for learning, and collecting more to cover the long-tail of scenarios is expensive and potentially unsafe. We propose to use asymmetric self-play to scale learning beyond real world data, with additional challenging, solvable, and realistic synthetic scenarios. In particular, we design two agents—a teacher and a student—with asymmetric objectives so that the teacher learns to propose scenarios that itself can pass but the student fails, and the student learns to solve those scenarios. When applied to traffic simulation, our approach learns realistic policies with significantly lower collision rates across urban, highway, and long-tail scenarios. Our approach also zero-shot transfers to generate more effective training data for learning end-to-end autonomy policies, significantly outperforming alternatives like training on adversarial scenarios or real data alone.",
+      "abstract_source": "https://eccv.ecva.net/static/virtual/data/eccv-2024-orals-posters.json",
+      "sources": [
+        "https://eccv.ecva.net/static/virtual/data/eccv-2024-orals-posters.json",
+        "https://www.ecva.net/papers.php"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "76e39524e0f3ec2ecc7103e21dc4d5e23ae8037ffb7993136830e276405a137e",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Autonomous driving policies and traffic simulations.",
+      "reviewed_abstract_sha256": "76e39524e0f3ec2ecc7103e21dc4d5e23ae8037ffb7993136830e276405a137e"
+    },
+    {
+      "id": "ECCV:2026:fednaspfederatedvisionlanguagenavigationwithadaptivestepwisepersonalization",
+      "venue": "ECCV",
+      "year": 2026,
+      "title": "FedNASP: Federated Vision-Language Navigation with Adaptive Step-wise Personalization",
+      "url": "https://eccv.ecva.net/virtual/2026/poster/3468",
+      "track": "main",
+      "authors": [
+        "Qingqian Yang",
+        "Hao Wang",
+        "Sai Qian Zhang",
+        "Jian Li",
+        "Yang Hua",
+        "Miao Pan",
+        "Tao Song",
+        "Zhengwei Qi",
+        "Haibing Guan"
+      ],
+      "abstract": "Federated learning (FL) protects sensitive (Vision-LanguageNavigation) VLN data without centralizing trajectories or instructions,but severe non-IID environments make personalized FL (pFL) necessary.Moreover, VLN poses several coupled challenges for personalized feder-ated learning, including environment heterogeneity, multimodal language-vision fusion, and long-horizon navigation with time-varying decisioncontexts. To address these challenges, we propose FedNASP, a step-wisepersonalized federated learning framework for VLN. The key idea is todynamically calibrate personalization strength along a navigation trajec-tory. Specifically, we introduce a lightweight Step-wise Personalized Mod-ulator (SPM) that predicts personalization strength at each navigationstep. We further design a structure-aware adapter-based personalizedprefix injection mechanism that enables client-specific grounding whilekeeping the backbone shared across clients. Experiments on three rep-resentative datasets show that FedNASP consistently outperforms state-of-the-art federated VLN methods under substantial cross-client hetero-geneity. Compared with the non-centralized baselines, FedNASP improvesRemote Grounding Success on REVERIE by 13.0% and Success Rateon CVDN by 22.6%. Extensive ablation studies and visualizations fur-ther validate the effectiveness of adaptive step-wise personalization forfederated VLN. Code is available at: https://github.com/IntelliSys-Lab/FedNASP.git",
+      "abstract_source": "https://eccv.ecva.net/static/virtual/data/eccv-2026-abstracts.json",
+      "sources": [
+        "https://eccv.ecva.net/static/virtual/data/eccv-2026-abstracts.json",
+        "https://eccv.ecva.net/static/virtual/data/eccv-2026-orals-posters.json"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "4320b7a62215fade5eae916104dbf66f51d533c7fcec7699eb23df4b32db9ddc",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Federated vision-language navigation on REVERIE and CVDN.",
+      "reviewed_abstract_sha256": "4320b7a62215fade5eae916104dbf66f51d533c7fcec7699eb23df4b32db9ddc"
+    },
+    {
+      "id": "EMNLP:2022:pnegpromptbasednegativeresponsegenerationfordialogueresponseselectiontask",
+      "venue": "EMNLP",
+      "year": 2022,
+      "title": "Pneg: Prompt-based Negative Response Generation for Dialogue Response Selection Task",
+      "url": "https://aclanthology.org/2022.emnlp-main.733/",
+      "track": "main",
+      "authors": [
+        "Nyoungwoo Lee Scatterlab",
+        "ChaeHun Park KAIST",
+        "Ho-Jin Choi KAIST",
+        "Jaegul Choo KAIST"
+      ],
+      "abstract": "In retrieval-based dialogue systems, a response selection model acts as a ranker to select the most appropriate response among several candidates. However, such selection models tend to rely on context-response content similarity, which makes models vulnerable to adversarial responses that are semantically similar but not relevant to the dialogue context. Recent studies have shown that leveraging these adversarial responses as negative training samples is useful for improving the discriminating power of the selection model. Nevertheless, collecting human-written adversarial responses is expensive, and existing synthesizing methods often have limited scalability. To overcome these limitations, this paper proposes a simple but efficient method for generating adversarial negative responses leveraging a large-scale language model. Experimental results on dialogue selection tasks show that our method outperforms other methods of synthesizing adversarial negative responses. These results suggest that our method can be an effective alternative to human annotators in generating adversarial responses. Our code and dataset will be released if the paper is accepted.",
+      "abstract_source": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2022.emnlp.xml",
+      "sources": [
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2022.emnlp.xml"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "9b87dbf824652fbb1d10597e04d8f870d649b098deab267495fd1bdf00df1c3c",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Adversarial response generation for general dialogue selection.",
+      "reviewed_abstract_sha256": "9b87dbf824652fbb1d10597e04d8f870d649b098deab267495fd1bdf00df1c3c"
+    },
+    {
+      "id": "EMNLP:2023:bytepairencodingforsymbolicmusic",
+      "venue": "EMNLP",
+      "year": 2023,
+      "title": "Byte Pair Encoding for Symbolic Music",
+      "url": "https://aclanthology.org/2023.emnlp-main.123/",
+      "track": "main",
+      "authors": [
+        "Nathan Fradet",
+        "Nicolas Gutowski",
+        "Fabien Chhel",
+        "Jean-Pierre Briot"
+      ],
+      "abstract": "When used with deep learning, the symbolic music modality is often coupled with language model architectures. To do so, the music needs to be tokenized, i.e. converted into a sequence of discrete tokens. This can be achieved by different approaches, as music can be composed of simultaneous tracks, of simultaneous notes with several attributes. Until now, the proposed tokenizations rely on small vocabularies of tokens describing the note attributes and time events, resulting in fairly long token sequences, and a sub-optimal use of the embedding space of language models. Recent research has put efforts on reducing the overall sequence length by merging embeddings or combining tokens. In this paper, we show that Byte Pair Encoding, a compression technique widely used for natural language, significantly decreases the sequence length while increasing the vocabulary size. By doing so, we leverage the embedding capabilities of such models with more expressive tokens, resulting in both better results and faster inference in generation and classification tasks. The source code is shared on Github, along with a companion website. Finally, BPE is directly implemented in MidiTok, allowing the reader to easily benefit from this method.",
+      "abstract_source": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2023.emnlp.xml",
+      "sources": [
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2023.emnlp.xml"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "f06051d31b1efa581dfc06d2219f63afea1ca990f95143ef3c0760b2b1dd773f",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Tokenization of symbolic music.",
+      "reviewed_abstract_sha256": "f06051d31b1efa581dfc06d2219f63afea1ca990f95143ef3c0760b2b1dd773f"
+    },
+    {
+      "id": "EMNLP:2024:canllmsunderstandtheimplicationofemphasizedsentencesindialogue",
+      "venue": "EMNLP",
+      "year": 2024,
+      "title": "Can LLMs Understand the Implication of Emphasized Sentences in Dialogue?",
+      "url": "https://aclanthology.org/2024.findings-emnlp.782/",
+      "track": "findings",
+      "authors": [
+        "Guan-Ting Lin National Taiwan University",
+        "Hung-yi Lee National Taiwan University"
+      ],
+      "abstract": "Emphasis is a crucial component in human communication, which indicates speaker’s intention and implication beyond pure text in dialogue. While Large Language Models (LLMs) have revolutionized natural language processing, their ability to understand emphasis in dialogue remains uncertain. This paper introduces Emphasized-Talk, a benchmark dataset with annotated dialogue samples capturing the implications of emphasis. We evaluate various LLMs, both open-source and commercial, to assess their performance in understanding and generating emphasis. Additionally, we propose an automatic evaluation pipeline using GPT-4, which achieve high correlation with human scoring. Our findings reveal that although commercial LLMs generally perform better, there is still significant room for improvement in comprehending emphasized sentences.",
+      "abstract_source": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2024.findings.xml",
+      "sources": [
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2024.findings.xml"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "e863637a515e43d2dcdc04d1852d5ae918f795198191c64b70b9e13ddc1044cc",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "LLM understanding of emphasis in dialogue.",
+      "reviewed_abstract_sha256": "e863637a515e43d2dcdc04d1852d5ae918f795198191c64b70b9e13ddc1044cc"
+    },
+    {
+      "id": "EMNLP:2025:bannerbenchbenchmarkingvisionlanguagemodelsformultiadselectionwithhumanpreferences",
+      "venue": "EMNLP",
+      "year": 2025,
+      "title": "BannerBench: Benchmarking Vision Language Models for Multi-Ad Selection with Human Preferences",
+      "url": "https://aclanthology.org/2025.findings-emnlp.1311/",
+      "track": "findings",
+      "authors": [
+        "Hiroto Otake Nara Institute of Science and Technology",
+        "Peinan Zhang CyberAgent AI Lab",
+        "Yusuke Sakai Nara Institute of Science and Technology, Japan",
+        "Masato Mita Hitotsubashi University, Recruit Co.,Ltd. and The University of Tokyo",
+        "Hiroki Ouchi NAIST",
+        "Taro Watanabe Nara Institute of Science and Technology, Japan"
+      ],
+      "abstract": "Web banner advertisements, which are placed on websites to guide users to a targeted landing page (LP), are still often selected manually because human preferences are important in selecting which ads to deliver. To automate this process, we propose a new benchmark, BannerBench, to evaluate the human preference-driven banner selection process using vision-language models (VLMs). This benchmark assesses the degree of alignment with human preferences in two tasks: a ranking task and a best-choice task, both using sets of five images derived from a single LP. Our experiments show that VLMs are moderately correlated with human preferences on the ranking task. In the best-choice task, most VLMs perform close to chance level across various prompting strategies. These findings suggest that although VLMs have a basic understanding of human preferences, most of them struggle to pinpoint a single suitable option from many candidates.",
+      "abstract_source": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2025.findings.xml",
+      "sources": [
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2025.findings.xml"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "42ac47e3001331cedc7648e4d64dd383024a936540c80b82b83d3dc5e3de084f",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Web banner advertisement selection.",
+      "reviewed_abstract_sha256": "42ac47e3001331cedc7648e4d64dd383024a936540c80b82b83d3dc5e3de084f"
+    },
+    {
+      "id": "EMNLP:2026:selfandotherlabelsinducebidirectionalbiasinllmjudges",
+      "venue": "EMNLP",
+      "year": 2026,
+      "title": "Self- and Other-Labels Induce Bidirectional Bias in LLM Judges",
+      "url": "https://aclanthology.org/2026.findings-emnlp.1571/",
+      "track": "findings",
+      "authors": [
+        "Songeun Chae",
+        "Min Kim Korea Advanced Institute of Science & Technology and Georgia Institute of Technology",
+        "Donghoon Jung Korea Advanced Institute of Science & Technology",
+        "Seojin Choi Korea Advanced Institute of Science & Technology",
+        "Seohyon Jung Korea Advanced Institute of Science & Technology"
+      ],
+      "abstract": "As LLM-as-a-judge becomes increasingly widespread, self-preference—the tendency of a judge to favor its own outputs—raises growing concerns about evaluation reliability. However, this bias has been studied predominantly on generated text, where stylistic features and response quality are inevitably conflated. As a result, existing measurements cannot separate genuine self-preference from these confounds. We address this limitation by changing the object of evaluation: instead of judging generated text, ten LLMs assess sets of narrative constraints selected from a shared pool, which carry no stylistic fingerprint yet retain a recoverable model-specific signature. Two experiments on this task yield complementary findings. Under blind evaluation, self-preference disappears, with a small effect remaining in the opposite direction once selection quality and judge severity are controlled. Under matched quality, however, self- and other-labels alone—without naming any model—shift scores bidirectionally. LLM judges inflate scores for self-labeled selections and deflate those for other-labeled ones regardless of the selection’s actual source. We make two contributions: 1) authorship attribution is a distinct driver of evaluation bias, and 2) ground-truth-free tasks can serve as controlled instruments for studying LLM judge behavior.",
+      "abstract_source": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2026.findings.xml",
+      "sources": [
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2026.findings.xml"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "1a5a60c4ca2e76686993eb3536c64850673378c3c00de15a2b946933a847aad6",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "LLM judge bias on narrative-constraint selections.",
+      "reviewed_abstract_sha256": "1a5a60c4ca2e76686993eb3536c64850673378c3c00de15a2b946933a847aad6"
+    },
+    {
+      "id": "ICCV:2023:pretrainingfreeimagemanipulationlocalizationthroughnonmutuallyexclusivecontrastivelearning",
+      "venue": "ICCV",
+      "year": 2023,
+      "title": "Pre-Training-Free Image Manipulation Localization through Non-Mutually Exclusive Contrastive Learning",
+      "url": "https://openaccess.thecvf.com/content/ICCV2023/html/Zhou_Pre-Training-Free_Image_Manipulation_Localization_through_Non-Mutually_Exclusive_Contrastive_Learning_ICCV_2023_paper.html",
+      "track": "main",
+      "authors": [
+        "Jizhe Zhou",
+        "Xiaochen Ma",
+        "Xia Du",
+        "Ahmed Y. Alhammadi",
+        "Wentao Feng"
+      ],
+      "abstract": "",
+      "abstract_source": "",
+      "sources": [
+        "https://openaccess.thecvf.com/ICCV2023?day=all"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "review_abstract": "Deep Image Manipulation Localization (IML) models suffer from training data insufficiency and thus heavily rely on pre-training. We argue that contrastive learning is more suitable to tackle the data insufficiency problem for IML. Crafting mutually exclusive positives and negatives is the prerequisite for contrastive learning. However, when adopting contrastive learning in IML, we encounter three categories of image patches: tampered, authentic, and contour patches. Tampered and authentic patches are naturally mutually exclusive, but contour patches containing both tampered and authentic pixels are non-mutually exclusive to them. Simply abnegating these contour patches results in a drastic performance loss since contour patches are decisive to the learning outcomes. Hence, we propose the Non-mutually exclusive Contrastive Learning (NCL) framework to rescue conventional contrastive learning from the above dilemma. In NCL, to cope with the non-mutually exclusivity, we first establish a pivot structure with dual branches to constantly switch the role of contour patches between positives and negatives while training. Then, we devise a pivot-consistent loss to avoid spatial corruption caused by the role-switching process. In this manner, NCL both inherits the self-supervised merits to address the data insufficiency and retains a high manipulation localization accuracy. Extensive experiments verify that our NCL achieves state-of-the-art performance on all five benchmarks without any pre-training and is more robust on unseen real-life samples. https://github.com/Knightzjz/NCL-IML",
+      "review_abstract_source": "https://openaccess.thecvf.com/content/ICCV2023/html/Zhou_Pre-Training-Free_Image_Manipulation_Localization_through_Non-Mutually_Exclusive_Contrastive_Learning_ICCV_2023_paper.html",
+      "reviewed_abstract_sha256": "6666d90a4a5824e307a79033c21d82b561bd41aa5bfc794d00352476ca8fbfde",
+      "audit_reason": "Detects tampered image regions on manipulation benchmarks; no medical image task reported."
+    },
+    {
+      "id": "ICCV:2025:freemorefinstantlymultiplexingcontextperceptioncapabilitiesofvideomllmswithinsingleinference",
+      "venue": "ICCV",
+      "year": 2025,
+      "title": "Free-MoRef: Instantly Multiplexing Context Perception Capabilities of Video-MLLMs within Single Inference",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Wang_Free-MoRef_Instantly_Multiplexing_Context_Perception_Capabilities_of_Video-MLLMs_within_Single_ICCV_2025_paper.html",
+      "track": "main",
+      "authors": [
+        "Kuo Wang",
+        "Quanlong Zheng",
+        "Junlin Xie",
+        "Yanhao Zhang",
+        "Jinguo Luo",
+        "Haonan Lu",
+        "Liang Lin",
+        "Fan Zhou",
+        "Guanbin Li"
+      ],
+      "abstract": "Video Multimodal Large Language Models~(Video-MLLM) have achieved remarkable advancements in video understanding tasks. However, constrained by the context length limitation in the underlying LLMs, existing Video-MLLMs typically exhibit suboptimal performance on long video scenarios. To understand extended input frames, common solutions span token compression and streaming inference techniques, which sacrifice feature granularity or inference efficiency. Differently, to efficiently achieve comprehensive understanding of longer frame inputs, we draw ideas from MoE and propose a training-free approach Free-MoRef, which instantly multiplexes the context perception capabilities of Video-MLLMs within one inference pass. Specifically, Free-MoRef reconstructs the vision tokens into several short sequences as multi-references. Subsequently, we introduce MoRef-attention, which gathers clues from the multi-reference chunks in parallel to summarize unified query activations. After the shadow layers in LLMs, a reference fusion step is derived to compose a final mixed reasoning sequence with key tokens from parallel chunks, which compensates the cross-reference vision interactions that are neglected in MoRef-attention. By splitting and fusing the long vision token sequences, Free-MoRef achieves improved performance under much lower computing costs in reasoning multiplexed context length, demonstrating strong efficiency and effectiveness. Experiments on VideoMME, MLVU, LongVideoBench show that Free-MoRef achieves full perception of 2$\\times$ to 8$\\times$ longer input frames without compression on a single A100 GPU while keeping instant responses, thereby bringing significant performance gains, even surpassing dedicatedly trained long-video-MLLMs. Codes will be available.",
+      "abstract_source": "https://iccv.thecvf.com/static/virtual/data/iccv-2025-orals-posters.json",
+      "sources": [
+        "https://iccv.thecvf.com/static/virtual/data/iccv-2025-orals-posters.json",
+        "https://openaccess.thecvf.com/ICCV2025?day=all"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "b9e488066bab51fac103a5887e68103b4d55f249416edb3288ce88992e2d721c",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Long-video understanding on VideoMME, MLVU and LongVideoBench.",
+      "reviewed_abstract_sha256": "b9e488066bab51fac103a5887e68103b4d55f249416edb3288ce88992e2d721c"
+    },
+    {
+      "id": "ICLR:2022:anexplanationofincontextlearningasimplicitbayesianinference",
+      "venue": "ICLR",
+      "year": 2022,
+      "title": "An Explanation of In-context Learning as Implicit Bayesian Inference",
+      "url": "https://iclr.cc/static/virtual/data/iclr-2022-orals-posters.json",
+      "track": "main",
+      "authors": [
+        "Sang Michael Xie",
+        "Aditi Raghunathan",
+        "Percy Liang",
+        "Tengyu Ma"
+      ],
+      "abstract": "Large language models (LMs) such as GPT-3 have the surprising ability to do in-context learning, where the model learns to do a downstream task simply by conditioning on a prompt consisting of input-output examples. The LM learns from these examples without being explicitly pretrained to learn. Thus, it is unclear what enables in-context learning. In this paper, we study how in-context learning can emerge when pretraining documents have long-range coherence. Here, the LM must infer a latent document-level concept to generate coherent next tokens during pretraining. At test time, in-context learning occurs when the LM also infers a shared latent concept between examples in a prompt. We prove when this occurs despite a distribution mismatch between prompts and pretraining data in a setting where the pretraining distribution is a mixture of HMMs. In contrast to messy large-scale datasets used to train LMs capable of in-context learning, we generate a small-scale synthetic dataset (GINC) where Transformers and LSTMs both exhibit in-context learning. Beyond the theory, experiments on GINC mirror real-world phenomena including improved in-context performance with model scaling, sensitivity to example order, and instances where zero-shot is better than few-shot in-context learning.",
+      "abstract_source": "https://iclr.cc/static/virtual/data/iclr-2022-orals-posters.json",
+      "sources": [
+        "https://iclr.cc/static/virtual/data/iclr-2022-orals-posters.json"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "47ce0676a0b63a5f2f254dfe4aba1755f94a61172f9a1bb2351193f6819a1d32",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Theoretical in-context learning and synthetic HMM-generated language data.",
+      "reviewed_abstract_sha256": "47ce0676a0b63a5f2f254dfe4aba1755f94a61172f9a1bb2351193f6819a1d32"
+    },
+    {
+      "id": "ICLR:2023:stabledrstabilizeddoublyrobustlearningforrecommendationondatamissingnotatrandom",
+      "venue": "ICLR",
+      "year": 2023,
+      "title": "StableDR: Stabilized Doubly Robust Learning for Recommendation on Data Missing Not at Random",
+      "url": "https://openreview.net/forum?id=3VO1y5N7K1H",
+      "track": "main",
+      "authors": [
+        "Haoxuan Li",
+        "Chunyuan Zheng",
+        "Peng Wu"
+      ],
+      "abstract": "In recommender systems, users always choose the favorite items to rate, which leads to data missing not at random and poses a great challenge for unbiased evaluation and learning of prediction models. Currently, the doubly robust (DR) methods have been widely studied and demonstrate superior performance. However, in this paper, we show that DR methods are unstable and have unbounded bias, variance, and generalization bounds to extremely small propensities. Moreover, the fact that DR relies more on extrapolation will lead to suboptimal performance. To address the above limitations while retaining double robustness, we propose a stabilized doubly robust (StableDR) learning approach with a weaker reliance on extrapolation. Theoretical analysis shows that StableDR has bounded bias, variance, and generalization error bound simultaneously under inaccurate imputed errors and arbitrarily small propensities. In addition, we propose a novel learning approach for StableDR that updates the imputation, propensity, and prediction models cyclically, achieving more stable and accurate predictions. Extensive experiments show that our approaches significantly outperform the existing methods.",
+      "abstract_source": "https://iclr.cc/static/virtual/data/iclr-2023-orals-posters.json",
+      "sources": [
+        "https://iclr.cc/static/virtual/data/iclr-2023-orals-posters.json"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "7b385a171c305360cf0c43d0b2af765359b2cbd965c80372b430c91653b6c080",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Doubly robust recommendation from user item ratings.",
+      "reviewed_abstract_sha256": "7b385a171c305360cf0c43d0b2af765359b2cbd965c80372b430c91653b6c080"
+    },
+    {
+      "id": "ICLR:2024:ctptcalibratedtesttimeprompttuningforvisionlanguagemodelsviatextfeaturedispersion",
+      "venue": "ICLR",
+      "year": 2024,
+      "title": "C-TPT: Calibrated Test-Time Prompt Tuning for Vision-Language Models via Text Feature Dispersion",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/23ff02034404b65776080cbf7148addd-Abstract-Conference.html",
+      "track": "main",
+      "authors": [
+        "Hee Suk Yoon",
+        "Eunseop Yoon",
+        "Joshua Tian Jin Tee",
+        "Mark Hasegawa-Johnson",
+        "Yingzhen Li",
+        "Chang Yoo"
+      ],
+      "abstract": "In deep learning, test-time adaptation has gained attention as a method for model fine-tuning without the need for labeled data. A prime exemplification is the recently proposed test-time prompt tuning for large-scale vision-language models such as CLIP. Unfortunately, these prompts have been mainly developed to improve accuracy, overlooking the importance of calibration, which is a crucial aspect for quantifying prediction uncertainty. However, traditional calibration methods rely on substantial amounts of labeled data, making them impractical for test-time scenarios. To this end, this paper explores calibration during test-time prompt tuning by leveraging the inherent properties of CLIP. Through a series of observations, we find that the prompt choice significantly affects the calibration in CLIP, where the prompts leading to higher text feature dispersion result in better-calibrated predictions. Introducing the Average Text Feature Dispersion (ATFD), we establish its relationship with calibration error and present a novel method, Calibrated Test-time Prompt Tuning (C-TPT), for optimizing prompts during test-time with enhanced calibration. Through extensive experiments on different CLIP architectures and datasets, we show that C-TPT can effectively improve the calibration of test-time prompt tuning without needing labeled data. The code is publicly accessible at https://github.com/hee-suk-yoon/C-TPT.",
+      "abstract_source": "https://iclr.cc/static/virtual/data/iclr-2024-orals-posters.json",
+      "sources": [
+        "https://iclr.cc/static/virtual/data/iclr-2024-orals-posters.json",
+        "https://proceedings.iclr.cc/paper_files/paper/2024"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "26583eb4586b4649ce85b80b8cea30f71a1fdd2f5a6ee6aa901f122d6f7dc75f",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "General CLIP test-time prompt calibration; no medical application reported.",
+      "reviewed_abstract_sha256": "26583eb4586b4649ce85b80b8cea30f71a1fdd2f5a6ee6aa901f122d6f7dc75f"
+    },
+    {
+      "id": "ICLR:2025:chartingthedesignspaceofneuralgraphrepresentationsforsubgraphmatching",
+      "venue": "ICLR",
+      "year": 2025,
+      "title": "Charting the Design Space of Neural Graph Representations for Subgraph Matching",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/255f2cd7a78060aa689c330fed9ac8b0-Abstract-Conference.html",
+      "track": "main",
+      "authors": [
+        "Vaibhav Raj",
+        "Indradyumna Roy",
+        "Ashwin Ramachandran",
+        "Soumen Chakrabarti",
+        "Abir De"
+      ],
+      "abstract": "Subgraph matching is vital in knowledge graph (KG) question answering, molecule design, scene graph, code and circuit search, etc.Neural methods have shown promising results for subgraph matching.Our study of recent systems suggests refactoring them into a unified design space for graph matching networks.Existing methods occupy only a few isolated patches in this space, which remains largely uncharted.We undertake the first comprehensive exploration of this space, featuring such axes as attention-based vs. soft permutation-based interaction between query and corpus graphs, aligning nodes vs. edges, and the form of the final scoring network that integrates neural representations of the graphs.Our extensive experiments reveal that judicious and hitherto-unexplored combinations of choices in this space lead to large performance benefits.Beyond better performance, our study uncovers valuable insights and establishes general design principles for neural graph representation and interaction, which may be of wider interest.",
+      "abstract_source": "https://iclr.cc/static/virtual/data/iclr-2025-orals-posters.json",
+      "sources": [
+        "https://iclr.cc/static/virtual/data/iclr-2025-orals-posters.json",
+        "https://proceedings.iclr.cc/paper_files/paper/2025"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "ed51543c3e72d9ee3112c495f19546338e183ed7ab28b9186c4ef664d976ddc6",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Subgraph matching representations; molecule design is a possible use, without a clinical task.",
+      "reviewed_abstract_sha256": "ed51543c3e72d9ee3112c495f19546338e183ed7ab28b9186c4ef664d976ddc6"
+    },
+    {
+      "id": "ICLR:2026:crossdomainlossycompressionviarateandclassificationconstrainedoptimaltransport",
+      "venue": "ICLR",
+      "year": 2026,
+      "title": "Cross-Domain Lossy Compression via Rate- and Classification-Constrained Optimal Transport",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/5f0e54e34ba4c30fbc6f229986dbffb4-Abstract-Conference.html",
+      "track": "main",
+      "authors": [
+        "Nam Nguyen",
+        "Thinh Nguyen",
+        "Bella Bose"
+      ],
+      "abstract": "We study cross-domain lossy compression, where the encoder observes a degraded source while the decoder reconstructs samples from a distinct target distribution. The problem is formulated as constrained optimal transport with two constraints on compression rate and classification loss. With shared common randomness, the one-shot setting reduces to a deterministic transport plan, and we derive closed-form distortion-rate-classification (DRC) and rate-distortion-classification (RDC) tradeoffs for Bernoulli sources under Hamming distortion. In the asymptotic regime, we establish analytic DRC/RDC expressions for Gaussian models under mean-squared error. The framework is further extended to incorporate perception divergences (Kullback-Leibler and squared Wasserstein), yielding closed-form distortion-rate-perception-classification (DRPC) functions. To validate the theory, we develop deep end-to-end compression models for super-resolution (MNIST), denoising (SVHN, CIFAR-10, ImageNet, KODAK), and inpainting (SVHN) problems, demonstrating the consistency between the theoretical results and empirical performance.",
+      "abstract_source": "https://iclr.cc/static/virtual/data/iclr-2026-abstracts.json",
+      "sources": [
+        "https://iclr.cc/static/virtual/data/iclr-2026-abstracts.json",
+        "https://iclr.cc/static/virtual/data/iclr-2026-orals-posters.json",
+        "https://proceedings.iclr.cc/paper_files/paper/2026"
+      ],
+      "alternate_urls": [
+        "https://openreview.net/forum?id=2026-Oral--23052-a294a34b",
+        "https://openreview.net/forum?id=mUIGdUTtk2"
+      ],
+      "sample_abstract_sha256": "6a2bf7e87e3eeb08d91220cb97480182e6d3f91449f4bc4c385f3ce64d05ca09",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Compression evaluated on MNIST, SVHN, CIFAR-10, ImageNet and KODAK.",
+      "reviewed_abstract_sha256": "6a2bf7e87e3eeb08d91220cb97480182e6d3f91449f4bc4c385f3ce64d05ca09"
+    },
+    {
+      "id": "ICML:2022:biologicalsequencedesignwithgflownets",
+      "venue": "ICML",
+      "year": 2022,
+      "title": "Biological Sequence Design with GFlowNets",
+      "url": "https://proceedings.mlr.press/v162/jain22a.html",
+      "track": "main",
+      "authors": [
+        "Moksh Jain",
+        "Emmanuel Bengio",
+        "Alex Hernandez-Garcia",
+        "Jarrid Rector-Brooks",
+        "Bonaventure F. P. Dossou",
+        "Chanakya Ajit Ekbote",
+        "Jie Fu",
+        "Tianyu Zhang",
+        "Michael Kilgour",
+        "Dinghuai Zhang",
+        "Lena Simine",
+        "Payel Das",
+        "Yoshua Bengio"
+      ],
+      "abstract": "Design of de novo biological sequences with desired properties, like protein and DNA sequences, often involves an active loop with several rounds of molecule ideation and expensive wet-lab evaluations. These experiments can consist of multiple stages, with increasing levels of precision and cost of evaluation, where candidates are filtered. This makes the diversity of proposed candidates a key consideration in the ideation phase. In this work, we propose an active learning algorithm leveraging epistemic uncertainty estimation and the recently proposed GFlowNets as a generator of diverse candidate solutions, with the objective to obtain a diverse batch of useful (as defined by some utility function, for example, the predicted anti-microbial activity of a peptide) and informative candidates after each round. We also propose a scheme to incorporate existing labeled datasets of candidates, in addition to a reward function, to speed up learning in GFlowNets. We present empirical results on several biological sequence design tasks, and we find that our method generates more diverse and novel batches with high scoring candidates compared to existing approaches.",
+      "abstract_source": "https://proceedings.mlr.press/v162/assets/bib/citeproc.yaml",
+      "sources": [
+        "https://proceedings.mlr.press/v162/",
+        "https://proceedings.mlr.press/v162/assets/bib/citeproc.yaml"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "a8551efa470e35806400af94e94076a2b070c79f7f173c7d8d9e9be464fb74be",
+      "audit_decision": "outside_medical_scope",
+      "audit_reason": "Biological sequence design and antimicrobial peptide properties, without a patient or clinical endpoint; retained in the full catalog.",
+      "reviewed_abstract_sha256": "a8551efa470e35806400af94e94076a2b070c79f7f173c7d8d9e9be464fb74be"
+    },
+    {
+      "id": "ICML:2023:communicationefficientfederatedhypergradientcomputationviaaggregatediterativedifferentiation",
+      "venue": "ICML",
+      "year": 2023,
+      "title": "Communication-Efficient Federated Hypergradient Computation via Aggregated Iterative Differentiation",
+      "url": "https://proceedings.mlr.press/v202/xiao23b.html",
+      "track": "main",
+      "authors": [
+        "Peiyao Xiao",
+        "Kaiyi Ji"
+      ],
+      "abstract": "Federated bilevel optimization has attracted increasing attention due to emerging machine learning and communication applications. The biggest challenge lies in computing the gradient of the upper-level objective function (i.e., hypergradient) in the federated setting due to the nonlinear and distributed construction of a series of global Hessian matrices. In this paper, we propose a novel communication-efficient federated hypergradient estimator via aggregated iterative differentiation (AggITD). AggITD is simple to implement and significantly reduces the communication cost by conducting the federated hypergradient estimation and the lower-level optimization simultaneously. We show that the proposed AggITD-based algorithm achieves the same sample complexity as existing approximate implicit differentiation (AID)-based approaches with much fewer communication rounds in the presence of data heterogeneity. Our results also shed light on the great advantage of ITD over AID in the federated/distributed hypergradient estimation. This differs from the comparison in the non-distributed bilevel optimization, where ITD is less efficient than AID. Our extensive experiments demonstrate the great effectiveness and communication efficiency of the proposed method.",
+      "abstract_source": "https://icml.cc/static/virtual/data/icml-2023-orals-posters.json",
+      "sources": [
+        "https://icml.cc/static/virtual/data/icml-2023-orals-posters.json",
+        "https://proceedings.mlr.press/v202/"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "7993cfb17942046a7432712717d759a57222bc49dd626b4fbe7492ad51c59d1b",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Federated bilevel optimization and hypergradient computation; no medical application reported.",
+      "reviewed_abstract_sha256": "7993cfb17942046a7432712717d759a57222bc49dd626b4fbe7492ad51c59d1b"
+    },
+    {
+      "id": "ICML:2024:riemannianacceleratedzerothorderalgorithmimprovedrobustnessandlowerquerycomplexity",
+      "venue": "ICML",
+      "year": 2024,
+      "title": "Riemannian Accelerated Zeroth-order Algorithm: Improved Robustness and Lower Query Complexity",
+      "url": "https://proceedings.mlr.press/v235/he24h.html",
+      "track": "main",
+      "authors": [
+        "Chang He",
+        "Zhaoye Pan",
+        "Xiao Wang",
+        "Bo Jiang"
+      ],
+      "abstract": "Optimization problems with access to only zeroth-order information of the objective function on Riemannian manifolds arise in various applications, spanning from statistical learning to robot learning. While various zeroth-order algorithms have been proposed in Euclidean space, they are not inherently designed to handle the challenging constraints imposed by Riemannian manifolds. The proper adaptation of zeroth-order techniques to Riemannian manifolds remained unknown until the pioneering work of (Li et al., 2023a). However, zeroth-order algorithms are widely observed to converge slowly and be unstable in practice. To alleviate these issues, we propose a Riemannian accelerated zeroth-order algorithm with improved robustness. Regarding efficiency, our accelerated algorithm has the function query complexity of $\\mathcal{O}(\\epsilon^{-7/4}d)$ for finding an $\\epsilon$-approximate first-order stationary point. By introducing a small perturbation, it exhibits a function query complexity of $\\tilde{\\mathcal{O}}(\\epsilon^{-7/4}d)$ for seeking a second-order stationary point with a high probability, matching state-of-the-art result in Euclidean space. Moreover, we further establish the almost sure convergence in the asymptotic sense through the Stable Manifold Theorem. Regarding robustness, our algorithm requires larger smoothing parameters in the order of $\\tilde{\\mathcal{O}}(\\epsilon^{7/8}d^{-1/2})$, improving the existing result by a factor of $\\tilde{\\mathcal{O}}(\\epsilon^{3/4})$.",
+      "abstract_source": "https://icml.cc/static/virtual/data/icml-2024-orals-posters.json",
+      "sources": [
+        "https://icml.cc/static/virtual/data/icml-2024-orals-posters.json",
+        "https://proceedings.mlr.press/v235/"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "ce90ca6e7a7d359db13ca3afa6b6dd206f1712089c3f328e45a3c4087456352f",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Riemannian zeroth-order optimization theory.",
+      "reviewed_abstract_sha256": "ce90ca6e7a7d359db13ca3afa6b6dd206f1712089c3f328e45a3c4087456352f"
+    },
+    {
+      "id": "ICML:2025:eraseanythingenablingconcepterasureinrectifiedflowtransformers",
+      "venue": "ICML",
+      "year": 2025,
+      "title": "EraseAnything: Enabling Concept Erasure in Rectified Flow Transformers",
+      "url": "https://proceedings.mlr.press/v267/gao25j.html",
+      "track": "main",
+      "authors": [
+        "Daiheng Gao",
+        "Shilin Lu",
+        "Wenbo Zhou",
+        "Jiaming Chu",
+        "Jie Zhang",
+        "Mengxi Jia",
+        "Bang Zhang",
+        "Zhaoxin Fan",
+        "Weiming Zhang"
+      ],
+      "abstract": "Removing unwanted concepts from large-scale text-to-image (T2I) diffusion models while maintaining their overall generative quality remains an open challenge. This difficulty is especially pronounced in emerging paradigms, such as Stable Diffusion (SD) v3 and Flux, which incorporate flow matching and transformer-based architectures. These advancements limit the transferability of existing concept-erasure techniques that were originally designed for the previous T2I paradigm (e.g., SD v1.4). In this work, we introduce EraseAnything, the first method specifically developed to address concept erasure within the latest flow-based T2I framework. We formulate concept erasure as a bi-level optimization problem, employing LoRA-based parameter tuning and an attention map regularizer to selectively suppress undesirable activations. Furthermore, we propose a self-contrastive learning strategy to ensure that removing unwanted concepts does not inadvertently harm performance on unrelated ones. Experimental results demonstrate that EraseAnything successfully fills the research gap left by earlier methods in this new T2I paradigm, achieving state-of-the-art performance across a wide range of concept erasure tasks.",
+      "abstract_source": "https://icml.cc/static/virtual/data/icml-2025-orals-posters.json",
+      "sources": [
+        "https://icml.cc/static/virtual/data/icml-2025-orals-posters.json",
+        "https://proceedings.mlr.press/v267/"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "3a9a1aca700739fd819e389daade1b9b90721dc0862c3fea1e7f1a06e2504025",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Concept erasure from general text-to-image diffusion models.",
+      "reviewed_abstract_sha256": "3a9a1aca700739fd819e389daade1b9b90721dc0862c3fea1e7f1a06e2504025"
+    },
+    {
+      "id": "ICML:2026:simultaneousspeechtospeechtranslationwithoutaligneddata",
+      "venue": "ICML",
+      "year": 2026,
+      "title": "Simultaneous Speech-to-Speech Translation Without Aligned Data",
+      "url": "https://proceedings.mlr.press/v306/labiausse26a.html",
+      "track": "main",
+      "authors": [
+        "Tom Labiausse",
+        "Romain Fabre",
+        "Yannick Estève",
+        "Alexandre Défossez",
+        "Neil Zeghidour"
+      ],
+      "abstract": "Simultaneous speech translation requires translating source speech into a target language in real-time while handling non-monotonic word dependencies. Traditional approaches rely on supervised training with word-level aligned data, which is difficult to collect at scale and thus depends on synthetic alignments using language-specific heuristics that are suboptimal. We propose Hibiki-Zero, which eliminates the need for word-level alignments entirely. This fundamentally simplifies the training pipeline and enables seamless scaling to diverse languages with varying grammatical structures, removing the bottleneck of designing language-specific alignment heuristics. We first train on sentence-level aligned data to learn speech translation at high latency, then apply a novel reinforcement learning strategy using GRPO to optimize latency while preserving translation quality. Hibiki-Zero achieves state-of-the-art performance in translation accuracy, latency, voice transfer, and naturalness across four X-to-English tasks. Moreover, we demonstrate that our model can be adapted to support a new input language with less than 1000h of speech. We provide examples, model weights, inference code and we release a benchmark containing 45h of multilingual data for speech translation evaluation.",
+      "abstract_source": "https://proceedings.mlr.press/v306/assets/bib/citeproc.yaml",
+      "sources": [
+        "https://proceedings.mlr.press/v306/",
+        "https://proceedings.mlr.press/v306/assets/bib/citeproc.yaml"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "f90d16d093b576b033dbce963d964e4b2d51428cf1c8fcde809bc3fe29fb983e",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Multilingual simultaneous speech translation.",
+      "reviewed_abstract_sha256": "f90d16d093b576b033dbce963d964e4b2d51428cf1c8fcde809bc3fe29fb983e"
+    },
+    {
+      "id": "KDD:2022:generalizablefloorplannerthroughcornerblocklistrepresentationandhypergraphembedding",
+      "venue": "KDD",
+      "year": 2022,
+      "title": "Generalizable Floorplanner through Corner Block List Representation and Hypergraph Embedding",
+      "url": "https://doi.org/10.1145/3534678.3539220",
+      "track": "applied-data-science",
+      "authors": [
+        "Mohammad Amini",
+        "Zhanguang Zhang",
+        "Surya Penmetsa",
+        "Yingxue Zhang",
+        "Jianye Hao",
+        "Wulong Liu"
+      ],
+      "abstract": "In the recent years, the deep reinforcement learning community has achieved impressive success to tackle real-world challenges. In this work, we propose a novel deep reinforcement learning agent to perform floorplanning, one of the early stages of VLSI physical design. Traditional methods to solve floorplanning problem are intractable for large circuit netlists and impossible to learn from past experience. We adopt the domain knowledge of floorplanning representation and propose a learning-based method that directly predicts block id and location through an RL framework. The resulting solutions are platform-independent and can be converted into layout within $O(n)$ time. We encode the hypernet information in the circuit netlist in a one-to-one mapping through hypergraph neural networks. Furthermore, We deploy transformer-like action selection to allow for transferability and generalization across netlist circuits with different sizes and handle the large discrete action space. This allows the parameter space of our model to remain the same regardless of the number of blocks. Our RL agent is able to transfer previously learnt knowledge to quickly optimize a new design with different size and purpose. To our knowledge, this is the first work to select both id and block position with an entirely end-to-end learning-based framework that can generalize. Results on publicly available benchmarks of GSRC and MCNC demonstrate that our method can outperform the baselines while being able to generalize.",
+      "abstract_source": "https://www.kdd.org/kdd2022/toc.html",
+      "sources": [
+        "https://api.crossref.org/works/10.1145/3534678",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-08-14,until-pub-date:2022-08-14,type:proceedings-article&rows=1000&select=DOI,title,author,abstract,published,container-title,type",
+        "https://www.kdd.org/kdd2022/toc.html"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "52d0e18fe330a0868751c5e557390affa20cbb393a5c7cb3738866c499b4666e",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Circuit floorplanning on VLSI benchmarks.",
+      "reviewed_abstract_sha256": "52d0e18fe330a0868751c5e557390affa20cbb393a5c7cb3738866c499b4666e"
+    },
+    {
+      "id": "KDD:2023:webglmtowardsanefficientwebenhancedquestionansweringsystemwithhumanpreferences",
+      "venue": "KDD",
+      "year": 2023,
+      "title": "WebGLM: Towards An Efficient Web-Enhanced Question Answering System with Human Preferences",
+      "url": "https://doi.org/10.1145/3580305.3599931",
+      "track": "applied-data-science",
+      "authors": [
+        "Xiao Liu (Tsinghua University), Hanyu Lai (Tsinghua University), Hao Yu (Beihang University), Yifan Xu (Tsinghua University), Aohan Zeng (Tsinghua University), Zhengxiao Du (Tsinghua University), Peng Zhang (Zhipu.AI), Yuxiao Dong (Tsinghua University), Jie Tang (Tsinghua University)"
+      ],
+      "abstract": "We present WebGLM, a web-enhanced question-answering system based on the General Language Model (GLM). Its goal is to augment a pre-trained large language model (LLM) with web search and retrieval capabilities while being efficient for real-world deployments. To achieve this, we develop WebGLM with strategies for the LLM-augmented retriever, bootstrapped generator, and human preference-aware scorer. Specifically, we identify and address the limitations of WebGPT (OpenAI), through which WebGLM is enabled with accuracy, efficiency, and cost-effectiveness advantages. In addition, we propose systematic criteria for evaluating web-enhanced QA systems. We conduct multi-dimensional human evaluation and quantitative ablation studies, which suggest the outperformance of the proposed WebGLM designs over existing systems. WebGLM with the 10-billion-parameter GLM (10B) is shown to perform better than the similar-sized WebGPT (13B) and even comparably to WebGPT (175B) in human evaluation. The code, demo, and data are at https://github.com/THUDM/WebGLM.",
+      "abstract_source": "https://kdd.org/kdd2023/wp-content/uploads/2023/08/toc.html",
+      "sources": [
+        "https://kdd.org/kdd2023/ads-track-papers/index.html",
+        "https://kdd.org/kdd2023/wp-content/uploads/2023/08/toc.html"
+      ],
+      "alternate_urls": [
+        "https://kdd.org/kdd2023/ads-track-papers/index.html"
+      ],
+      "sample_abstract_sha256": "a5ff7f0bab3ffb03d0ebffb233e1d3ef5214cc7fdc3c11e5a44571b1c22535da",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Web-enhanced general question answering.",
+      "reviewed_abstract_sha256": "a5ff7f0bab3ffb03d0ebffb233e1d3ef5214cc7fdc3c11e5a44571b1c22535da"
+    },
+    {
+      "id": "KDD:2024:howtoavoidjumpingtoconclusionsmeasuringtherobustnessofoutstandingfactsinknowledgegraphs",
+      "venue": "KDD",
+      "year": 2024,
+      "title": "How to Avoid Jumping to Conclusions: Measuring the Robustness of Outstanding Facts in Knowledge Graphs",
+      "url": "https://kdd.org/kdd2024/research-track-papers/",
+      "track": "research",
+      "authors": [
+        "Hanhua Xiao (Singapore Management University)",
+        "Yuchen Li (Singapore Management University)",
+        "Yanhao Wang (East China Normal University)",
+        "Panagiotis Karras (University of Copenhagen)",
+        "Kyriakos Mouratidis (Singapore Management University)",
+        "Natalia Rozalia Avlona (University of Copenhagen)"
+      ],
+      "abstract": "",
+      "abstract_source": "",
+      "sources": [
+        "https://kdd.org/kdd2024/research-track-papers/"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "review_abstract": "An outstanding fact (OF) is a striking claim by which some entities stand out from their peers on some attribute. OFs serve data journalism, fact checking, and recommendation. However, one could jump to conclusions by selecting truthful OFs while intentionally or inadvertently ignoring lateral contexts and data that render them less striking. This jumping conclusion bias from unstable OFs may disorient the public, including voters and consumers, raising concerns about fairness and transparency in political and business competition. It is thus ethically imperative for several stakeholders to measure the robustness of OFs with respect to lateral contexts and data. Unfortunately, a capacity for such inspection of OFs mined from knowledge graphs (KGs) is missing. In this paper, we propose a methodology that inspects the robustness of OFs in KGs by perturbation analysis. We define (1) entity perturbation, which detects outlying contexts by perturbing context entities in the OF; and (2) data perturbation, which considers plausible data that render an OF less striking. We compute the expected strikingness scores of OFs over perturbation relevance distributions and assess an OF as robust if its measured strikingness does not deviate significantly from the expected. We devise a suite of exact and sampling algorithms for perturbation analysis on large KGs. Extensive experiments reveal that our methodology accurately and efficiently detects frail OFs generated by existing mining approaches on KGs. We also show the effectiveness of our approaches through case and user studies.",
+      "review_abstract_source": "https://api.openalex.org/works?filter=doi%3Ahttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671914%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671700%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3672055%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3672045%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671916%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671702%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671585%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671602%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671929%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671807%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671917%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671830%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671710%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3672044%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671603%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671627%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671622%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671812%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671925%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671643%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671821%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671961%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671946%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671610%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671861%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3672053%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671660%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3672038%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671987%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671789%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671763%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671589%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671744%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3672004%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671794%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671557%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671703%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671875%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671787%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3637528.3671751&per-page=100&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+      "reviewed_abstract_sha256": "d7a72148aff2492659ebcecfdd4ed412c8790d7da914b7878679c09dd46f03ed",
+      "audit_reason": "Knowledge graph fact robustness for data journalism and political or business claims."
+    },
+    {
+      "id": "KDD:2025:tacklingsizegeneralizationofgraphneuralnetworksonbiologicaldatafromaspectralperspective",
+      "venue": "KDD",
+      "year": 2025,
+      "title": "Tackling Size Generalization of Graph Neural Networks on Biological Data from a Spectral Perspective",
+      "url": "https://doi.org/10.1145/3711896.3737144",
+      "track": "research",
+      "authors": [
+        "Gaotang Li (University of Illinois Urbana-Champaign)",
+        "Danai Koutra (University of Michigan – Ann Arbor)",
+        "Yujun Yan (Dartmouth College)"
+      ],
+      "abstract": "We address the key challenge of size-induced distribution shifts in graph neural networks (GNNs) and their impact on the generalization of GNNs to larger graphs. Existing literature operates under diverse assumptions about distribution shifts, resulting in varying conclusions about the generalizability of GNNs. In contrast to prior work, we adopt a data-driven approach to identify and characterize the types of size-induced distribution shifts and explore their impact on GNN performance from a spectral standpoint, a perspective that has been largely underexplored. Leveraging the significant variance in graph sizes in real biological datasets, we analyze biological graphs and find that spectral differences-driven by subgraph patterns (e.g., average cycle length)-strongly correlate with GNN performance on larger, unseen graphs. Based on these insights, we propose three model-agnostic strategies to enhance GNNs' awareness of critical subgraph patterns, identifying size-intensive attention as the most effective approach. Extensive experiments with six GNN architectures and seven model-agnostic strategies across five datasets show that our size-intensive attention strategy significantly improves graph classification on test graphs 2 to 10 times larger than the training graphs, boosting F1 scores by up to 8% over strong baselines.",
+      "abstract_source": "https://api.openalex.org/works?filter=doi%3Ahttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737142%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737265%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3690624.3709421%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737407%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737143%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737144%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3690624.3709240%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737145%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737146%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737147%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3690624.3709341%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737148%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737266%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737149%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3690624.3709399%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737150%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737151%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3690624.3709397%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737418%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737152%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737153%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3690624.3709174%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737154%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737267%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737155%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737157%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737439%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737156%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737268%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737158%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737159%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737160%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737438%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737161%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3690624.3709315%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3690624.3709224%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737162%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737163%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737164%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737434&per-page=100&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+      "sources": [
+        "https://api.openalex.org/works?filter=doi%3Ahttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737142%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737265%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3690624.3709421%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737407%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737143%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737144%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3690624.3709240%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737145%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737146%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737147%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3690624.3709341%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737148%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737266%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737149%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3690624.3709399%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737150%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737151%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3690624.3709397%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737418%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737152%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737153%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3690624.3709174%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737154%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737267%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737155%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737157%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737439%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737156%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737268%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737158%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737159%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737160%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737438%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737161%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3690624.3709315%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3690624.3709224%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737162%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737163%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737164%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3711896.3737434&per-page=100&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+        "https://www.kdd.org/kdd2025/research-track-papers-2/"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "4ceca328ca1eeb161d2c75c4a7bb74978045711313bd4b33d921d49116693c89",
+      "audit_decision": "needs_full_text",
+      "audit_reason": "Biological graph datasets are unspecified; confirm whether any patient or clinical endpoint is evaluated.",
+      "reviewed_abstract_sha256": "4ceca328ca1eeb161d2c75c4a7bb74978045711313bd4b33d921d49116693c89"
+    },
+    {
+      "id": "KDD:2026:beyondpairwiseinteractionsequivarianthypergraphdiffusionforcrystalstructureprediction",
+      "venue": "KDD",
+      "year": 2026,
+      "title": "Beyond Pairwise Interactions: Equivariant Hypergraph Diffusion for Crystal Structure Prediction",
+      "url": "https://doi.org/10.1145/3770855.3818832",
+      "track": "ai-for-sciences",
+      "authors": [
+        "Yang Liu (Academy of Mathematics and Systems Science, Chinese Academy of Sciences)",
+        "Chuan Zhou (Academy of Mathematics and Systems Science, Chinese Academy of Sciences,School of Cyber Security, University of Chinese Academy of Sciences)",
+        "Shuai Zhang (Academy of Mathematics and Systems Science, Chinese Academy of Sciences)",
+        "Xiaotong Wu (College of Materials Science and Engineering, Donghua University)",
+        "Peng Zhang (Cyberspace Institute of Advanced Technology, Guangzhou University)",
+        "Xixun Lin (Institute of Information Engineering, Chinese Academy of Sciences)",
+        "Shirui Pan (Griffith University)",
+        "Zhao Li (Zhejiang Lab,R&D, Hangzhou Yugu Technology Co., Ltd.)"
+      ],
+      "abstract": "Crystal Structure Prediction (CSP) remains a fundamental challenge with significant implications for materials discovery and the advancement of various scientific disciplines. Recent advances have demonstrated that generative models, particularly diffusion models, are especially promising for CSP. However, traditional graph-based representations, where atomic bonds are modeled as pairwise graph edges, fail to capture the intricate high-order interactions essential for accurately describing crystal structures. To address this limitation, we propose leveraging hypergraphs to represent crystal structures, enabling more expressive modeling of multi-way atomic interactions. Hypergraphs naturally encode complex high-order relationships and respect key symmetries---such as permutation and periodic translation invariance---that are crucial for characterizing crystalline materials. Building on this representation, we propose the Equivariant Hypergraph Diffusion Model (EH-Diff), a generative framework designed to exploit the symmetry-preserving properties of hypergraphs. EH-Diff provides an efficient and accurate method for predicting crystal structures, with rigorous theoretical guarantees on invariance preservation. Empirically, we conduct extensive experiments on four benchmark datasets, and the results demonstrate that EH-Diff outperforms state-of-the-art CSP methods even with a single diffusion sample.",
+      "abstract_source": "https://api.openalex.org/works?filter=doi%3Ahttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817736%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770854.3780240%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817662%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818948%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818856%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770854.3780175%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817523%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817522%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817524%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817556%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818823%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817569%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770854.3785701%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817462%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818322%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817878%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3819051%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770854.3780326%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817795%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770854.3780276%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818323%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817590%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817551%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817670%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817704%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818324%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818325%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817615%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817482%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817854%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818066%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818174%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818832%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818972%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770854.3780268%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817724%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817893%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817671%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3819015%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818098&per-page=100&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+      "sources": [
+        "https://api.openalex.org/works?filter=doi%3Ahttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817736%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770854.3780240%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817662%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818948%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818856%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770854.3780175%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817523%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817522%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817524%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817556%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818823%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817569%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770854.3785701%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817462%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818322%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817878%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3819051%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770854.3780326%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817795%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770854.3780276%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818323%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817590%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817551%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817670%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817704%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818324%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818325%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817615%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817482%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817854%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818066%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818174%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818832%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818972%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770854.3780268%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817724%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817893%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3817671%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3819015%7Chttps%3A%2F%2Fdoi.org%2F10.1145%2F3770855.3818098&per-page=100&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cabstract_inverted_index",
+        "https://kdd2026.kdd.org/papers/"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "f38c866542eb42b3e16817219c8ca82df1faefdffdaeea619db1e283944731f6",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Materials crystal structure prediction.",
+      "reviewed_abstract_sha256": "f38c866542eb42b3e16817219c8ca82df1faefdffdaeea619db1e283944731f6"
+    },
+    {
+      "id": "NAACL:2022:learningtoborrowrelationrepresentationforwithoutmentionentitypairsforknowledgegraphcompletion",
+      "venue": "NAACL",
+      "year": 2022,
+      "title": "Learning to Borrow– Relation Representation for Without-Mention Entity-Pairs for Knowledge Graph Completion",
+      "url": "https://aclanthology.org/2022.naacl-main.209/",
+      "track": "main",
+      "authors": [
+        "Huda Hakami",
+        "Mona Hakami",
+        "Angrosh Mandya",
+        "Danushka Bollegala"
+      ],
+      "abstract": "Prior work on integrating text corpora with knowledge graphs (KGs) to improve Knowledge Graph Embedding (KGE) have obtained good performance for entities that co-occur in sentences in text corpora. Such sentences (textual mentions of entity-pairs) are represented as Lexicalised Dependency Paths (LDPs) between two entities. However, it is not possible to represent relations between entities that do not co-occur in a single sentence using LDPs. In this paper, we propose and evaluate several methods to address this problem, where we borrow LDPs from the entity pairs that co-occur in sentences in the corpus (i.e. with mentions entity pairs) to represent entity pairs that do not co-occur in any sentence in the corpus (i.e. without mention entity pairs). We propose a supervised borrowing method, SuperBorrow, that learns to score the suitability of an LDP to represent a without-mentions entity pair using pre-trained entity embeddings and contextualised LDP representations. Experimental results show that SuperBorrow improves the link prediction performance of multiple widely-used prior KGE methods such as TransE, DistMult, ComplEx and RotatE.",
+      "abstract_source": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2022.naacl.xml",
+      "sources": [
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2022.naacl.xml"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "e87c763ac2bbd8575583829fbfb28f174c8130383b266ced2380c753cee5f79e",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Knowledge graph embedding and link prediction; no medical corpus reported.",
+      "reviewed_abstract_sha256": "e87c763ac2bbd8575583829fbfb28f174c8130383b266ced2380c753cee5f79e"
+    },
+    {
+      "id": "NAACL:2024:psychometricpredictivepoweroflargelanguagemodels",
+      "venue": "NAACL",
+      "year": 2024,
+      "title": "Psychometric Predictive Power of Large Language Models",
+      "url": "https://aclanthology.org/2024.findings-naacl.129/",
+      "track": "findings",
+      "authors": [
+        "Tatsuki Kuribayashi Mohamed bin Zayed University of Artificial Intelligence",
+        "Yohei Oseki University of Tokyo",
+        "Timothy Baldwin Mohamed bin Zayed University of Artificial Intelligence and The University of Melbourne"
+      ],
+      "abstract": "Instruction tuning aligns the response of large language models (LLMs) with human preferences.Despite such efforts in human–LLM alignment, we find that instruction tuning does not always make LLMs human-like from a cognitive modeling perspective. More specifically, next-word probabilities estimated by instruction-tuned LLMs are often worse at simulating human reading behavior than those estimated by base LLMs.In addition, we explore prompting methodologies for simulating human reading behavior with LLMs. Our results show that prompts reflecting a particular linguistic hypothesis improve psychometric predictive power, but are still inferior to small base models.These findings highlight that recent advancements in LLMs, i.e., instruction tuning and prompting, do not offer better estimates than direct probability measurements from base LLMs in cognitive modeling. In other words, pure next-word probability remains a strong predictor for human reading behavior, even in the age of LLMs.",
+      "abstract_source": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2024.findings.xml",
+      "sources": [
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2024.findings.xml"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "83037c5877c3e16fef9ed4bb238cc4f774106199857b2e03d4ebf03e956c2f5a",
+      "audit_decision": "outside_medical_scope",
+      "audit_reason": "Models human reading behavior and linguistic surprisal, without clinical cognition, neuroimaging or physiological measurements in the abstract.",
+      "reviewed_abstract_sha256": "83037c5877c3e16fef9ed4bb238cc4f774106199857b2e03d4ebf03e956c2f5a"
+    },
+    {
+      "id": "NAACL:2025:identifyingandmitigatingsocialbiasknowledgeinlanguagemodels",
+      "venue": "NAACL",
+      "year": 2025,
+      "title": "Identifying and Mitigating Social Bias Knowledge in Language Models",
+      "url": "https://aclanthology.org/2025.findings-naacl.39/",
+      "track": "findings",
+      "authors": [
+        "Ruizhe Chen",
+        "Yichen Li",
+        "Jianfei Yang Nanyang Technological University",
+        "Yang Feng",
+        "Joey Tianyi Zhou A*STAR Centre for Frontier AI Research",
+        "Jian Wu Zhejiang University",
+        "Zuozhu Liu Zhejiang University"
+      ],
+      "abstract": "Generating fair and accurate predictions plays a pivotal role in deploying pre-trained language models (PLMs) in the real world. However, existing debiasing methods may inevitably generate incorrect or nonsensical predictions as they are designed and evaluated to achieve parity across different social groups but leave aside individual commonsense facts, resulting in modified knowledge that elicits unreasonable or undesired predictions. This paper introduces a novel debiasing framework that first identifies the encoding locations of biases within language models and then applies the Fairness-Stamp (FAST). FAST focuses on fine-grained, individual bias mitigation and integrates a lightweight network into PLMs, specifically targeting identified biases while preserving essential knowledge and maintaining factual integrity. We also present BiaScope, a new benchmark comprising datasets and metrics designed to evaluate the retention of commonsense knowledge and the generalization across paraphrased social biases. Our extensive experiments across multiple datasets demonstrate that FAST surpasses state-of-the-art baselines with superior debiasing performance while not compromising the overall model capability for knowledge retention and downstream predictions. This highlights the potential of fine-grained debiasing strategies to achieve fairness in PLMs. Code will be publicly available.",
+      "abstract_source": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2025.findings.xml",
+      "sources": [
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2025.findings.xml"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "71f22dece43b1c6562a58cf1e8e46a68c7503075ce4b7e843b7bb6a43f37fcd2",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "General social-bias mitigation and commonsense knowledge retention.",
+      "reviewed_abstract_sha256": "71f22dece43b1c6562a58cf1e8e46a68c7503075ce4b7e843b7bb6a43f37fcd2"
+    },
+    {
+      "id": "NeurIPS:2022:learningrepresentationsviaarobustbehavioralmetricfordeepreinforcementlearning",
+      "venue": "NeurIPS",
+      "year": 2022,
+      "title": "Learning Representations via a Robust Behavioral Metric for Deep Reinforcement Learning",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2022/hash/eda9523faa5e7191aee1c2eaff669716-Abstract-Conference.html",
+      "track": "main",
+      "authors": [
+        "Jianda Chen",
+        "Sinno Pan"
+      ],
+      "abstract": "Learning an informative representation with behavioral metrics is able to accelerate the deep reinforcement learning process. There are two key research issues on behavioral metric-based representation learning: 1) how to relax the computation of a specific behavioral metric, which is difficult or even intractable to compute, and 2) how to approximate the relaxed metric by learning an embedding space for states. In this paper, we analyze the potential relaxation and/or approximation gaps for existing behavioral metric-based representation learning methods. Based on the analysis, we propose a new behavioral distance, the RAP distance, and develop a practical representation learning algorithm on top of it with a theoretical analysis. We conduct extensive experiments on DeepMind Control Suite with distraction, Robosuite, and autonomous driving simulator CARLA to demonstrate new state-of-the-art results.",
+      "abstract_source": "https://neurips.cc/static/virtual/data/neurips-2022-orals-posters.json",
+      "sources": [
+        "https://neurips.cc/static/virtual/data/neurips-2022-orals-posters.json",
+        "https://proceedings.neurips.cc/paper_files/paper/2022"
+      ],
+      "alternate_urls": [
+        "https://openreview.net/forum?id=7YXXt9lRls"
+      ],
+      "sample_abstract_sha256": "475cec54d2a056c101b4496b3068000ae97bfc6789325de3540a31d32f804f2a",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Reinforcement learning on DeepMind Control, Robosuite and CARLA.",
+      "reviewed_abstract_sha256": "475cec54d2a056c101b4496b3068000ae97bfc6789325de3540a31d32f804f2a"
+    },
+    {
+      "id": "NeurIPS:2023:invariantanomalydetectionunderdistributionshiftsacausalperspective",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "title": "Invariant Anomaly Detection under Distribution Shifts: A Causal Perspective",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/b010241b9f1cdfc7d4c392db899cef86-Abstract-Conference.html",
+      "track": "main",
+      "authors": [
+        "João Carvalho",
+        "Mengtao Zhang",
+        "Robin Geyer",
+        "Carlos Cotrini",
+        "Joachim M Buhmann"
+      ],
+      "abstract": "Anomaly detection (AD) is the machine learning task of identifying highly discrepant abnormal samples by solely relying on the consistency of the normal training samples. Under the constraints of a distribution shift, the assumption that training samples and test samples are drawn from the same distribution breaks down. In this work, by leveraging tools from causal inference we attempt to increase the resilience of anomaly detection models to different kinds of distribution shifts. We begin by elucidating a simple yet necessary statistical property that ensures invariant representations, which is critical for robust AD under both domain and covariate shifts. From this property, we derive a regularization term which, when minimized, leads to partial distribution invariance across environments. Through extensive experimental evaluation on both synthetic and real-world tasks, covering a range of six different AD methods, we demonstrated significant improvements in out-of-distribution performance. Under both covariate and domain shift, models regularized with our proposed term showed marked increased robustness. Code is available at: https://github.com/JoaoCarv/invariant-anomaly-detection",
+      "abstract_source": "https://neurips.cc/static/virtual/data/neurips-2023-orals-posters.json",
+      "sources": [
+        "https://neurips.cc/static/virtual/data/neurips-2023-orals-posters.json",
+        "https://proceedings.neurips.cc/paper_files/paper/2023"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "678a535318738c79ffd54eed2f35f08ed23a02b95182d34c9158b049990a812d",
+      "audit_decision": "needs_full_text",
+      "audit_reason": "The real-world anomaly-detection datasets are unspecified; check whether any medical dataset is evaluated.",
+      "reviewed_abstract_sha256": "678a535318738c79ffd54eed2f35f08ed23a02b95182d34c9158b049990a812d"
+    },
+    {
+      "id": "NeurIPS:2024:adaptiveandoptimalsecondorderoptimisticmethodsforminimaxoptimization",
+      "venue": "NeurIPS",
+      "year": 2024,
+      "title": "Adaptive and Optimal Second-order Optimistic Methods for Minimax Optimization",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/ab41313eaa3cbedbe491c24cbfe6547d-Abstract-Conference.html",
+      "track": "main",
+      "authors": [
+        "Ruichen Jiang",
+        "Ali Kavis",
+        "Qiujiang Jin",
+        "Sujay Sanghavi",
+        "Aryan Mokhtari"
+      ],
+      "abstract": "We propose adaptive, line-search-free second-order methods with optimal rate of convergence for solving convex-concave min-max problems. By means of an adaptive step size, our algorithms feature a simple update rule that requires solving only one linear system per iteration, eliminating the need for line-search or backtracking mechanisms. Specifically, we base our algorithms on the optimistic method and appropriately combine it with second-order information. Moreover, distinct from common adaptive schemes, we define the step size recursively as a function of the gradient norm and the prediction error in the optimistic update. We first analyze a variant where the step size requires knowledge of the Lipschitz constant of the Hessian. Under the additional assumption of Lipschitz continuous gradients, we further design a parameter-free version by tracking the Hessian Lipschitz constant locally and ensuring the iterates remain bounded. We also evaluate the practical performance of our algorithm by comparing it to existing second-order algorithms for minimax optimization.",
+      "abstract_source": "https://neurips.cc/static/virtual/data/neurips-2024-orals-posters.json",
+      "sources": [
+        "https://neurips.cc/static/virtual/data/neurips-2024-orals-posters.json",
+        "https://proceedings.neurips.cc/paper_files/paper/2024"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "e09513b77130a05cfd50a56169e62a9e6e968db4c58d91f04cd7815e3583e64f",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "Convex-concave minimax optimization algorithms.",
+      "reviewed_abstract_sha256": "e09513b77130a05cfd50a56169e62a9e6e968db4c58d91f04cd7815e3583e64f"
+    },
+    {
+      "id": "NeurIPS:2025:ufmasimplepathtowardsunifieddensecorrespondencewithflow",
+      "venue": "NeurIPS",
+      "year": 2025,
+      "title": "UFM: A Simple Path towards Unified Dense Correspondence with Flow",
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/9d89448b63ce1e2e8dc7af72c984c196-Abstract-Conference.html",
+      "track": "main",
+      "authors": [
+        "Yuchen Zhang",
+        "Nikhil Keetha",
+        "Chenwei Lyu",
+        "Bhuvan Jhamb",
+        "Yutian Chen",
+        "Yuheng Qiu",
+        "Jay Karhade",
+        "Shreyas Jha",
+        "Yaoyu Hu",
+        "Deva Ramanan",
+        "Sebastian Scherer",
+        "Wenshan Wang"
+      ],
+      "abstract": "Dense image correspondence is central to many applications, such as visual odometry, 3D reconstruction, object association, and re-identification. Historically, dense correspondence has been tackled separately for wide-baseline scenarios and optical flow estimation, despite the common goal of matching content between two images. In this paper, we develop a Unified Flow \\& Matching model (UFM), which is trained on unified data for pixels that are co-visible in both source and target images. UFM uses a simple, generic transformer architecture that directly regresses the $(u,v)$ flow. It is easier to train and more accurate for large flows compared to the typical coarse-to-fine cost volumes in prior work. UFM is 28\\% more accurate than state-of-the-art flow methods (Unimatch), while also having 62\\% less error and 6.7x faster than dense wide-baseline matchers (RoMa). UFM is the first to demonstrate that unified training can outperform specialized approaches across both domains. This result enables fast, general-purpose correspondence and opens new directions for multi-modal, long-range, and real-time correspondence tasks.",
+      "abstract_source": "https://neurips.cc/static/virtual/data/neurips-2025-orals-posters.json",
+      "sources": [
+        "https://neurips.cc/static/virtual/data/neurips-2025-orals-posters.json",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/vol38-main-conference"
+      ],
+      "alternate_urls": [],
+      "sample_abstract_sha256": "d7652779a0145eb1c604489bc67d71bfa00ad945a8595747e19ba39bf8c8ad02",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "General optical flow and wide-baseline matching.",
+      "reviewed_abstract_sha256": "d7652779a0145eb1c604489bc67d71bfa00ad945a8595747e19ba39bf8c8ad02"
+    },
+    {
+      "id": "NeurIPS:2026:whenshouldagentsrememberfalsificationgatedselfevolutionforllmagents",
+      "venue": "NeurIPS",
+      "year": 2026,
+      "title": "When Should Agents Remember? Falsification-Gated Self-Evolution for LLM Agents",
+      "url": "https://openreview.net/forum?id=ChLHUJr0U1",
+      "track": "main",
+      "authors": [
+        "Runxuan Tang",
+        "Haoyu Gao",
+        "Yuyan Ding",
+        "Junyi Yao",
+        "Zihao Zheng",
+        "Zecheng Sheng",
+        "Liwei Hou"
+      ],
+      "abstract": "LLM agents increasingly operate in long-horizon, verifier-rich environments, but current self-improvement mechanisms often write episode-derived lessons directly into memory, making local success an unreliable signal for reusable and safe knowledge. This paper addresses the core question of when an experience-derived behavioral update should be admitted into persistent agent state. We propose Falsification-Gated Self-Evolution (FGSE), a verifier-grounded framework that represents each candidate lesson as a structured hypothesis with an explicit precondition, behavior change, expected effect, and verifier. FGSE applies the hypothesis only in a temporary state, tests it on target-transfer, falsification, and archived-regression probes, and then commits, refines, or rejects it according to measured gain and risk. Across web, app, tool-use, and long-term memory benchmarks, FGSE achieves strong task performance, including 39.8 WebArena success rate, 78.8 AppWorld average completion, and 0.724/0.487 Pass$^1$ on $\\tau$-Retail/$\\tau$-Airline, while reducing falsification failures to 5.0%, regression damage to 1.3%, and harmful committed updates to 3.6%. These results suggest that testing memory updates as hypotheses supports more reliable long-term adaptation.",
+      "abstract_source": "https://neurips.cc/static/virtual/data/neurips-2026-abstracts.json",
+      "sources": [
+        "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json",
+        "https://neurips.cc/virtual/2026/poster/154558"
+      ],
+      "alternate_urls": [
+        "https://neurips.cc/virtual/2026/poster/154558"
+      ],
+      "sample_abstract_sha256": "257dae62158e370228914516ab8730bf708956274b47a44ec91e50fda126be60",
+      "audit_decision": "no_medical_evidence_in_abstract",
+      "audit_reason": "LLM agent memory evaluated on web, app, retail and airline tasks.",
+      "reviewed_abstract_sha256": "257dae62158e370228914516ab8730bf708956274b47a44ec91e50fda126be60"
+    }
+  ],
+  "interpretation": "No medical evidence in an abstract is a limited screening observation, not a full-text exclusion. Missing abstracts and unspecified evaluations remain unresolved. Audit labels do not modify the curation ledger.",
+  "sampling_frame": {
+    "file": "scope-audit-sample.frame.jsonl.gz",
+    "records": 113101,
+    "sha256": "fb8433aea6c85bbc975004eee7370c69ba93eb9a67c454791f0a000a7be7ff9a",
+    "catalog_abstract_count_at_selection": 116369,
+    "restoration_note": "Reconstructed the pre-enrichment eligibility frame by reversing later abstract additions and six later KDD 2024 title corrections; every original per-edition population and selected ID was verified before saving."
+  }
+}

@@ -62,7 +62,10 @@ def main(argv=None) -> int:
             row.pop("id", None)
             papers.append(Paper(**row))
     else:
-        indexer = Indexer(client, include_findings=args.include_findings, supplement_abstracts=not args.catalogs_only)
+        proof_path = ROOT / "data/metadata_review.json"
+        metadata_reviews = json.loads(proof_path.read_text()).get("title_aliases", {}) if proof_path.exists() else {}
+        indexer = Indexer(client, include_findings=args.include_findings, supplement_abstracts=not args.catalogs_only,
+                          metadata_reviews=metadata_reviews)
         with ThreadPoolExecutor(max_workers=args.workers) as pool:
             jobs = {pool.submit(indexer.index, v, y): (v, y) for v in dict.fromkeys(args.venues) for y in sorted(set(args.years))}
             for future in as_completed(jobs):
@@ -118,6 +121,27 @@ def main(argv=None) -> int:
             original_options = original_options["original_index_options"]
         options["original_index_options"] = original_options
         failures = prior.get("abstract_fetch_failures", []) + failures
+    enriched = args.report_dir / "enrichment.json"
+    if (args.rescreen or args.append) and enriched.exists():
+        for row in json.loads(enriched.read_text()).get("http_sources", []):
+            client.used.setdefault(row["url"], row)
+    if args.rescreen or args.append:
+        for path in sorted(args.report_dir.glob("abstract-pages*.json")):
+            failures.extend(json.loads(path.read_text()).get("failures", []))
+        aliases_path = args.data_dir / "catalog_aliases.json"
+        aliases = json.loads(aliases_path.read_text())["aliases"] if aliases_path.exists() else {}
+        resolved = []
+        for failure in failures:
+            identity, seen = failure["id"], set()
+            while identity in aliases:
+                if identity in seen:
+                    raise ValueError("Abstract failure identity alias cycle")
+                seen.add(identity)
+                identity = aliases[identity]
+            resolved.append({**failure, "id": identity})
+        failures = resolved
+    missing_ids = {p.identity for p in papers if not p.abstract}
+    failures = list({(r["id"], r["url"], r["error"]): r for r in failures if r["id"] in missing_ids}.values())
     report = write_reports(papers, coverage, rules, args.readme, args.data_dir, args.report_dir, client, failures, options, curation)
     print(f"Indexed {report['paper_count']:,} unique papers; {report['abstract_count']:,} abstracts; "
           f"{report['candidate_count']:,} unlisted screening items; {report['failed_editions']} failed editions.")

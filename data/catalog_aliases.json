@@ -1,0 +1,1197 @@
+{
+  "schema_version": 1,
+  "aliases": {
+    "KDD:2022:aiforsocialimpact": "KDD:2022:aiforsocialimpactresultsfromdeploymentsforpublichealthandconversation",
+    "KDD:2022:beyondtraditionalcharacterizationsintheageofdata": "KDD:2022:beyondtraditionalcharacterizationsintheageofdatabigmodelsscalablealgorithmsandmeaningfulsolutions",
+    "KDD:2022:gbpnet": "KDD:2022:gbpnetuniversalgeometricrepresentationlearningonproteinstructures",
+    "KDD:2022:fedmsplit": "KDD:2022:fedmsplitcorrelationadaptivefederatedmultitasklearningacrossmultimodalsplitnetworks",
+    "KDD:2022:scalarisnotenough": "KDD:2022:scalarisnotenoughvectorizationbasedunbiasedlearningtorank",
+    "KDD:2022:learningtorotate": "KDD:2022:learningtorotatequaterniontransformerforcomplicatedperiodicaltimeseriesforecasting",
+    "KDD:2022:hyperaid": "KDD:2022:hyperaiddenoisinginhyperbolicspacesfortreefittingandhierarchicalclustering",
+    "KDD:2022:tarnet": "KDD:2022:tarnettaskawarereconstructionfortimeseriestransformer",
+    "KDD:2022:freekd": "KDD:2022:freekdfreedirectionknowledgedistillationforgraphneuralnetworks",
+    "KDD:2022:parsrec": "KDD:2022:parsrecexplainablepersonalizedattentionfusedrecurrentsequentialrecommendationusingsessionpartialactions",
+    "KDD:2022:robustinverseframeworkusingknowledgeguidedselfsupervisedlearning": "KDD:2022:robustinverseframeworkusingknowledgeguidedselfsupervisedlearninganapplicationtohydrology",
+    "KDD:2022:adaax": "KDD:2022:adaaxexplainingrecurrentneuralnetworksbylearningautomatawithadaptivestates",
+    "KDD:2022:featureovercorrelationindeepgraphneuralnetworks": "KDD:2022:featureovercorrelationindeepgraphneuralnetworksanewperspective",
+    "KDD:2022:hyperlogloglog": "KDD:2022:hyperlogloglogcardinalityestimationwithonelogmore",
+    "KDD:2022:sos": "KDD:2022:sosscorebasedoversamplingfortabulardata",
+    "KDD:2022:exmeshcnn": "KDD:2022:exmeshcnnanexplainableconvolutionalneuralnetworkarchitecturefor3dshapeanalysis",
+    "KDD:2022:flowgen": "KDD:2022:flowgenagenerativemodelforflowgraphs",
+    "KDD:2022:kpgt": "KDD:2022:kpgtknowledgeguidedpretrainingofgraphtransformerformolecularpropertyprediction",
+    "KDD:2022:hiercdf": "KDD:2022:hiercdfabayesiannetworkbasedhierarchicalcognitivediagnosisframework",
+    "KDD:2022:reliablerepresentationsmakeastrongerdefender": "KDD:2022:reliablerepresentationsmakeastrongerdefenderunsupervisedstructurerefinementforrobustgnn",
+    "KDD:2022:pacwrap": "KDD:2022:pacwrapsemisupervisedpacanomalydetection",
+    "KDD:2022:partialquasinewtonmethods": "KDD:2022:partialquasinewtonmethodsefficientalgorithmsforminimaxoptimizationproblemswithunbalanceddimensionality",
+    "KDD:2022:maskandreason": "KDD:2022:maskandreasonpretrainingknowledgegraphtransformersforcomplexlogicalqueries",
+    "KDD:2022:udgnn": "KDD:2022:udgnnuncertaintyawaredebiasedtrainingonsemihomophilousgraphs",
+    "KDD:2022:s2rl": "KDD:2022:s2rldowereallyneedtoperceiveallstatesindeepmultiagentreinforcementlearning",
+    "KDD:2022:ml4s": "KDD:2022:ml4slearningcausalskeletonfromvicinalgraphs",
+    "KDD:2022:crosscbr": "KDD:2022:crosscbrcrossviewcontrastivelearningforbundlerecommendation",
+    "KDD:2022:fedwalk": "KDD:2022:fedwalkcommunicationefficientfederatedunsupervisednodeembeddingwithdifferentialprivacy",
+    "KDD:2022:metav": "KDD:2022:metavametaverifierapproachtotaskagnosticmodelfingerprinting",
+    "KDD:2022:bilateraldependencyoptimization": "KDD:2022:bilateraldependencyoptimizationdefendingagainstmodelinversionattacks",
+    "KDD:2022:pmeta": "KDD:2022:pmetatowardsondevicedeepmodeladaptation",
+    "KDD:2022:smore": "KDD:2022:smoreknowledgegraphcompletionandmultihopreasoninginmassiveknowledgegraphs",
+    "KDD:2022:deeplearningforprognosisusingtaskfmri": "KDD:2022:deeplearningforprognosisusingtaskfmrianovelarchitectureandtrainingscheme",
+    "KDD:2022:rgvisnet": "KDD:2022:rgvisnetahybridretrievalgenerationneuralframeworktowardsautomaticdatavisualizationgeneration",
+    "KDD:2022:ernet": "KDD:2022:ernetunsupervisedcollectiveextractionandregistrationinneuroimagingdata",
+    "KDD:2022:clusteringwithfaircenterrepresentation": "KDD:2022:clusteringwithfaircenterrepresentationparameterizedapproximationalgorithmsandheuristics",
+    "KDD:2022:makefairnessmorefair": "KDD:2022:makefairnessmorefairfairitemutilityestimationandexposureredistribution",
+    "KDD:2022:sagdre": "KDD:2022:sagdresequenceawaregraphbaseddocumentlevelrelationextractionwithadaptivemarginloss",
+    "KDD:2022:clare": "KDD:2022:clareasemisupervisedcommunitydetectionalgorithm",
+    "KDD:2022:retrograph": "KDD:2022:retrographretrosyntheticplanningwithgraphsearch",
+    "KDD:2022:metaptp": "KDD:2022:metaptpanadaptivemetaoptimizedmodelforpersonalizedspatialtrajectoryprediction",
+    "KDD:2022:towardsanativequantumparadigmforgraphrepresentationlearning": "KDD:2022:towardsanativequantumparadigmforgraphrepresentationlearningasamplingbasedrecurrentembeddingapproach",
+    "KDD:2022:solvingthebatchstochasticbinpackingproblemincloud": "KDD:2022:solvingthebatchstochasticbinpackingproblemincloudachanceconstrainedoptimizationapproach",
+    "KDD:2022:trajgat": "KDD:2022:trajgatagraphbasedlongtermdependencymodelingapproachfortrajectorysimilaritycomputation",
+    "KDD:2022:intrinsicmotivatedsensormanagement": "KDD:2022:intrinsicmotivatedsensormanagementexploringwithphysicalsurprise",
+    "KDD:2022:mmix": "KDD:2022:mmixgeneratinghardnegativesviamultisamplemixingforcontrastivelearning",
+    "KDD:2022:costa": "KDD:2022:costacovariancepreservingfeatureaugmentationforgraphcontrastivelearning",
+    "KDD:2022:howdoesheterophilyimpacttherobustnessofgraphneuralnetworks": "KDD:2022:howdoesheterophilyimpacttherobustnessofgraphneuralnetworkstheoreticalconnectionsandpracticalimplications",
+    "KDD:2022:brainnet": "KDD:2022:brainnetepilepticwavedetectionfromseegwithhierarchicalgraphdiffusionlearning",
+    "KDD:2022:graphbasedmultilinguallanguagemodel": "KDD:2022:graphbasedmultilinguallanguagemodelleveragingproductrelationsforsearchrelevance",
+    "KDD:2022:asktoknowmore": "KDD:2022:asktoknowmoregeneratingcounterfactualexplanationsforfakeclaims",
+    "KDD:2022:thegoodthebadandtheoutliers": "KDD:2022:thegoodthebadandtheoutliersatestingframeworkfordecisionoptimizationmodellearning",
+    "KDD:2022:alexateachermodel": "KDD:2022:alexateachermodelpretraininganddistillingmultibillionparameterencodersfornaturallanguageunderstandingsystems",
+    "KDD:2022:soccercpd": "KDD:2022:soccercpdformationandrolechangepointdetectioninsoccermatchesusingspatiotemporaltrackingdata",
+    "KDD:2022:abtestingintuitionbusters": "KDD:2022:abtestingintuitionbusterscommonmisunderstandingsinonlinecontrolledexperiments",
+    "KDD:2022:taxotrans": "KDD:2022:taxotranstaxonomyguidedentitytranslation",
+    "KDD:2022:promotheus": "KDD:2022:promotheusanendtoendmachinelearningframeworkforoptimizingmarkdowninonlinefashionecommerce",
+    "KDD:2022:aspire": "KDD:2022:aspireairshippingrecommendationforecommerceproductsviacausalinferenceframework",
+    "KDD:2022:gradmask": "KDD:2022:gradmaskgradientguidedtokenmaskingfortextualadversarialexampledetection",
+    "KDD:2022:graphworld": "KDD:2022:graphworldfakegraphsbringrealinsightsforgnns",
+    "KDD:2022:pinnerformer": "KDD:2022:pinnerformersequencemodelingforuserrepresentationatpinterest",
+    "KDD:2022:recommendationinofflinestores": "KDD:2022:recommendationinofflinestoresagamificationapproachforlearningthespatiotemporalrepresentationofindoorshopping",
+    "KDD:2022:cognitionnet": "KDD:2022:cognitionnetacollaborativeneuralnetworkforplaystylediscoveryinonlineskillgamingplatform",
+    "KDD:2022:rtved": "KDD:2022:rtvedrealtimevoidetectiononedgenodeswithanadaptivemodelselectionframework",
+    "KDD:2022:commercemm": "KDD:2022:commercemmlargescalecommercemultimodalrepresentationlearningwithomniretrieval",
+    "KDD:2022:descn": "KDD:2022:descndeepentirespacecrossnetworksforindividualtreatmenteffectestimation",
+    "KDD:2022:reinforcementlearningenhancestheexperts": "KDD:2022:reinforcementlearningenhancestheexpertslargescalecovid19vaccineallocationwithmultifactorcontactnetwork",
+    "KDD:2022:molsearch": "KDD:2022:molsearchsearchbasedmultiobjectivemoleculargenerationandpropertyoptimization",
+    "KDD:2022:whydatascientistspreferglassboxmachinelearning": "KDD:2022:whydatascientistspreferglassboxmachinelearningalgorithmsdifferentialprivacyeditingandbiasmitigation",
+    "KDD:2022:algorithmicfairnessongraphs": "KDD:2022:algorithmicfairnessongraphsmethodsandtrends",
+    "KDD:2022:modelmonitoringinpractice": "KDD:2022:modelmonitoringinpracticelessonslearnedandopenchallenges",
+    "KDD:2022:onlineclustering": "KDD:2022:onlineclusteringalgorithmsevaluationmetricsapplicationsandbenchmarking",
+    "KDD:2022:temporalgraphlearningforfinancialworld": "KDD:2022:temporalgraphlearningforfinancialworldalgorithmsscalabilityexplainabilityfairness",
+    "KDD:2022:counterfactualevaluationandlearningforinteractivesystems": "KDD:2022:counterfactualevaluationandlearningforinteractivesystemsfoundationsimplementationsandrecentadvances",
+    "KDD:2022:towardsadversariallearning": "KDD:2022:towardsadversariallearningfromevasionattackstopoisoningattacks",
+    "KDD:2022:newfrontiersofscientifictextmining": "KDD:2022:newfrontiersofscientifictextminingtasksdataandtools",
+    "KDD:2022:graphneuralnetworksinlifesciences": "KDD:2022:graphneuralnetworksinlifesciencesopportunitiesandsolutions",
+    "KDD:2022:robusttimeseriesanalysisandapplications": "KDD:2022:robusttimeseriesanalysisandapplicationsanindustrialperspective",
+    "KDD:2022:trustworthygraphlearning": "KDD:2022:trustworthygraphlearningreliabilityexplainabilityandprivacyprotection",
+    "KDD:2022:holoviz": "KDD:2022:holovizvisualizationandinteractivedashboardsinpython",
+    "KDD:2022:pecos": "KDD:2022:pecospredictionforenormousandcorrelatedoutputspaces",
+    "KDD:2022:epidamik50": "KDD:2022:epidamik50the5thinternationalworkshoponepidemiologymeetsdataminingandknowledgediscovery",
+    "KDD:2022:internationalworkshoponknowledgegraphs": "KDD:2022:internationalworkshoponknowledgegraphsopenknowledgenetwork",
+    "KDD:2022:fragileearth": "KDD:2022:fragileearthaiforclimatemitigationadaptationandenvironmentaljustice",
+    "KDD:2022:datadrivenhumanitarianmappingandpolicymaking": "KDD:2022:datadrivenhumanitarianmappingandpolicymakingtowardplanetaryscaleresilienceequityandsustainability",
+    "KDD:2022:di2022": "KDD:2022:di2022thethirddocumentintelligenceworkshop",
+    "KDD:2022:8thsigkddinternationalworkshoponminingandlearningfromtimeseriesdeepforecasting": "KDD:2022:8thsigkddinternationalworkshoponminingandlearningfromtimeseriesdeepforecastingmodelsinterpretabilityandapplications",
+    "KDD:2022:decisionintelligenceandanalyticsforonlinemarketplaces": "KDD:2022:decisionintelligenceandanalyticsforonlinemarketplacesjobsridesharingretailandbeyond",
+    "KDD:2022:deeplearningongraphs": "KDD:2022:deeplearningongraphsmethodsandapplicationsdlgkdd2022",
+    "KDD:2022:workshoponapplieddatascienceforhealthcaredshealth": "KDD:2022:workshoponapplieddatascienceforhealthcaredshealthtransparentandhumancenteredai",
+    "KDD:2022:1stacmsigkddworkshoponethicalartificialintelligence": "KDD:2022:1stacmsigkddworkshoponethicalartificialintelligencemethodsandapplicationseaikdd22",
+    "KDD:2023:gracegraphselfdistillationandcompletiontomitigatedegreerelatednesses": "KDD:2023:gracegraphselfdistillationandcompletiontomitigatedegreerelatedbiases",
+    "KDD:2023:hgcntreelikenessmodelingviacontinuousanddiscretecurvaturelearning": "KDD:2023:κhgcntreelikenessmodelingviacontinuousanddiscretecurvaturelearning",
+    "KDD:2023:fusingmultimodalsignalsonhypercomplexspaceforextremeabstractivetextsummarizationofscientificcontents": "KDD:2023:fusingmultimodalsignalsonhypercomplexspaceforextremeabstractivetextsummarizationtldrofscientificcontents",
+    "KDD:2023:stationaryalgorithmicbalancingoverdynamicemailrerankingproblem": "KDD:2023:stationaryalgorithmicbalancingfordynamicemailrerankingproblem",
+    "KDD:2023:webglmtowardsanefficientwebenhancedquestionansweringsystemwithhumanpreference": "KDD:2023:webglmtowardsanefficientwebenhancedquestionansweringsystemwithhumanpreferences",
+    "KDD:2023:sequenceasgenesauserbehaviormodelingframeworkforfraudtransactiondetectioninecommerce": "KDD:2023:sequenceasgenesanuserbehaviormodelingframeworkforfraudtransactiondetectioninecommerce",
+    "KDD:2023:multidatasourceltvuserrepresentation": "KDD:2023:multidatasourceltvuserrepresentationmdlur",
+    "KDD:2023:commonsenseknowledgegraphtowardssupperappanditsapplicationsinalipay": "KDD:2023:commonsenseknowledgegraphtowardssuperappanditsapplicationsinalipay",
+    "KDD:2023:empoweringlongtailitemrecommendationthroughcrossdecouplingnetwork": "KDD:2023:empoweringlongtailitemrecommendationthroughcrossdecouplingnetworkcdn",
+    "KDD:2024:statisticalmodelsoftopkpartialorderswithvariablek": "KDD:2024:statisticalmodelsoftopkpartialorders",
+    "KDD:2024:theheterophilysnowflakehypothesistrainingandempoweringgnnsforheterophilicgraphs": "KDD:2024:theheterophilicsnowflakehypothesistrainingandempoweringgnnsforheterophilicgraphs",
+    "KDD:2024:pretrainedkpianomalydetectionmodelbasedondisentangledtransformer": "KDD:2024:pretrainedkpianomalydetectionmodelthroughdisentangledtransformer",
+    "KDD:2024:knowgrowprotectusingmlforassetprotectionbypreventingoverdraftfees": "KDD:2024:knowgrowandprotectnetworthusingmlforassetprotectionbypreventingoverdraftfees",
+    "KDD:2024:agsgnnattributeguidedsamplingforgraphneuralnetwork": "KDD:2024:agsgnnattributeguidedsamplingforgraphneuralnetworks",
+    "KDD:2024:graphwizaninstructionfollowinglanguagemodelforgraphproblems": "KDD:2024:graphwizaninstructionfollowinglanguagemodelforgraphcomputationalproblems",
+    "ACL:2024:360circreatowardsareusableexperienceaccumulationwith360circassessmentformultiagentsystem": "ACL:2024:360reatowardsareusableexperienceaccumulationwith360assessmentformultiagentsystem",
+    "ACL:2024:rmsp3enhancingstructuredpruningviapcaprojection": "ACL:2024:sp3enhancingstructuredpruningviapcaprojection",
+    "ACL:2024:textitgeohardtowardsmeasuringclasswisehardnessthroughmodellingclasssemantics": "ACL:2024:geohardtowardsmeasuringclasswisehardnessthroughmodellingclasssemantics",
+    "EMNLP:2024:textitrefinerrestructureretrievedcontentefficientlytoadvancequestionansweringcapabilities": "EMNLP:2024:refinerrestructureretrievedcontentefficientlytoadvancequestionansweringcapabilities",
+    "KDD:2026:emergentbridgeimprovingzeroshotcrossmodaltransferincorealignedmultimodalmodels": "KDD:2026:emergentbridgeimprovingzeroshotcrossmodaltransferinunifiedmultimodalembeddingmodels",
+    "KDD:2026:fusepamulticenterbenchmarkfordiversetasksinearlypregnancyfetalultrasoundscreening": "KDD:2026:fusepamulticenterbenchmarkfordiversetasksinfetalultrasoundscreeningearlypregnancy",
+    "KDD:2026:isfairnesstrulyfairtowardsreliablelipschitzfairnessinmultitasklearningviafixeddeltaalignment": "KDD:2026:isfairnesstrulyfairtowardsreliablelipschitzfairnessinmultitasklearningviafixedδalignment",
+    "KDD:2026:mixtureofresidualsmeetsllmsemanticgenemodulationspatialtranscriptomicinferencefromheimages": "KDD:2026:mixtureofresidualsmeetsllmsemanticgeneconditioninginterpretablespatialtranscriptomicpredictionfromheimages",
+    "KDD:2026:whengradientboostingmeetsadaptionexploringweaklearnerprincipleforparameterefficientfinetuningofllms": "KDD:2026:whengradientboostingmeetsadapterexploringweaklearnersforparameterefficientfinetuningofllms",
+    "KDD:2025:anoptimizationframeworkfordifferentiallyprivatesparsefinetuning": "KDD:2025:spartaanoptimizationframeworkfordifferentiallyprivatesparsefinetuning",
+    "KDD:2025:collaborativelargelanguagemodelsandsequentialrecommendationmodelsfordevicecloudrecommendation": "KDD:2025:collaborationoflargelanguagemodelsandsmallrecommendationmodelsfordevicecloudrecommendation",
+    "KDD:2025:foodpuzzletowarddevelopinglargelanguagemodelsasautonomousflavorscientists": "KDD:2025:foodpuzzletowarddevelopinglargelanguagemodelagentsasautonomousflavorscientists",
+    "ICCV:2025:robotromnavaunifiedframeworkforembodiednavigationintegratingperceptionplanningandprediction": "ICCV:2025:robotronnavaunifiedframeworkforembodiednavigationintegratingperceptionplanningandprediction"
+  },
+  "corrections": [
+    {
+      "old_id": "KDD:2022:aiforsocialimpact",
+      "id": "KDD:2022:aiforsocialimpactresultsfromdeploymentsforpublichealthandconversation",
+      "old_title": "AI for Social Impact",
+      "title": "AI for Social Impact: Results from Deployments for Public Health and Conversation",
+      "url": "https://doi.org/10.1145/3534678.3539217",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:beyondtraditionalcharacterizationsintheageofdata",
+      "id": "KDD:2022:beyondtraditionalcharacterizationsintheageofdatabigmodelsscalablealgorithmsandmeaningfulsolutions",
+      "old_title": "Beyond Traditional Characterizations in the Age of Data",
+      "title": "Beyond Traditional Characterizations in the Age of Data: Big Models, Scalable Algorithms, and Meaningful Solutions",
+      "url": "https://doi.org/10.1145/3534678.3539510",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:gbpnet",
+      "id": "KDD:2022:gbpnetuniversalgeometricrepresentationlearningonproteinstructures",
+      "old_title": "GBPNet",
+      "title": "GBPNet: Universal Geometric Representation Learning on Protein Structures",
+      "url": "https://doi.org/10.1145/3534678.3539441",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:fedmsplit",
+      "id": "KDD:2022:fedmsplitcorrelationadaptivefederatedmultitasklearningacrossmultimodalsplitnetworks",
+      "old_title": "FedMSplit",
+      "title": "FedMSplit: Correlation-Adaptive Federated Multi-Task Learning across Multimodal Split Networks",
+      "url": "https://doi.org/10.1145/3534678.3539384",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:scalarisnotenough",
+      "id": "KDD:2022:scalarisnotenoughvectorizationbasedunbiasedlearningtorank",
+      "old_title": "Scalar is Not Enough",
+      "title": "Scalar is Not Enough: Vectorization-based Unbiased Learning to Rank",
+      "url": "https://doi.org/10.1145/3534678.3539468",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:learningtorotate",
+      "id": "KDD:2022:learningtorotatequaterniontransformerforcomplicatedperiodicaltimeseriesforecasting",
+      "old_title": "Learning to Rotate",
+      "title": "Learning to Rotate: Quaternion Transformer for Complicated Periodical Time Series Forecasting",
+      "url": "https://doi.org/10.1145/3534678.3539234",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:hyperaid",
+      "id": "KDD:2022:hyperaiddenoisinginhyperbolicspacesfortreefittingandhierarchicalclustering",
+      "old_title": "HyperAid",
+      "title": "HyperAid: Denoising in Hyperbolic Spaces for Tree-fitting and Hierarchical Clustering",
+      "url": "https://doi.org/10.1145/3534678.3539378",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:tarnet",
+      "id": "KDD:2022:tarnettaskawarereconstructionfortimeseriestransformer",
+      "old_title": "TARNet",
+      "title": "TARNet: Task-Aware Reconstruction for Time-Series Transformer",
+      "url": "https://doi.org/10.1145/3534678.3539329",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:freekd",
+      "id": "KDD:2022:freekdfreedirectionknowledgedistillationforgraphneuralnetworks",
+      "old_title": "FreeKD",
+      "title": "FreeKD: Free-direction Knowledge Distillation for Graph Neural Networks",
+      "url": "https://doi.org/10.1145/3534678.3539320",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:parsrec",
+      "id": "KDD:2022:parsrecexplainablepersonalizedattentionfusedrecurrentsequentialrecommendationusingsessionpartialactions",
+      "old_title": "PARSRec",
+      "title": "PARSRec: Explainable Personalized Attention-fused Recurrent Sequential Recommendation Using Session Partial Actions",
+      "url": "https://doi.org/10.1145/3534678.3539432",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:robustinverseframeworkusingknowledgeguidedselfsupervisedlearning",
+      "id": "KDD:2022:robustinverseframeworkusingknowledgeguidedselfsupervisedlearninganapplicationtohydrology",
+      "old_title": "Robust Inverse Framework using Knowledge-guided Self-Supervised Learning",
+      "title": "Robust Inverse Framework using Knowledge-guided Self-Supervised Learning: An application to Hydrology",
+      "url": "https://doi.org/10.1145/3534678.3539448",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:adaax",
+      "id": "KDD:2022:adaaxexplainingrecurrentneuralnetworksbylearningautomatawithadaptivestates",
+      "old_title": "AdaAX",
+      "title": "AdaAX: Explaining Recurrent Neural Networks by Learning Automata with Adaptive States",
+      "url": "https://doi.org/10.1145/3534678.3539356",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:featureovercorrelationindeepgraphneuralnetworks",
+      "id": "KDD:2022:featureovercorrelationindeepgraphneuralnetworksanewperspective",
+      "old_title": "Feature Overcorrelation in Deep Graph Neural Networks",
+      "title": "Feature Overcorrelation in Deep Graph Neural Networks: A New Perspective",
+      "url": "https://doi.org/10.1145/3534678.3539445",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:hyperlogloglog",
+      "id": "KDD:2022:hyperlogloglogcardinalityestimationwithonelogmore",
+      "old_title": "HyperLogLogLog",
+      "title": "HyperLogLogLog: Cardinality Estimation With One Log More",
+      "url": "https://doi.org/10.1145/3534678.3539246",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:sos",
+      "id": "KDD:2022:sosscorebasedoversamplingfortabulardata",
+      "old_title": "SOS",
+      "title": "SOS: Score-based Oversampling for Tabular Data",
+      "url": "https://doi.org/10.1145/3534678.3539454",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:exmeshcnn",
+      "id": "KDD:2022:exmeshcnnanexplainableconvolutionalneuralnetworkarchitecturefor3dshapeanalysis",
+      "old_title": "ExMeshCNN",
+      "title": "ExMeshCNN: An Explainable Convolutional Neural Network Architecture for 3D Shape Analysis",
+      "url": "https://doi.org/10.1145/3534678.3539463",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:flowgen",
+      "id": "KDD:2022:flowgenagenerativemodelforflowgraphs",
+      "old_title": "FlowGEN",
+      "title": "FlowGEN: A Generative Model for Flow Graphs",
+      "url": "https://doi.org/10.1145/3534678.3539406",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:kpgt",
+      "id": "KDD:2022:kpgtknowledgeguidedpretrainingofgraphtransformerformolecularpropertyprediction",
+      "old_title": "KPGT",
+      "title": "KPGT: Knowledge-Guided Pre-training of Graph Transformer for Molecular Property Prediction",
+      "url": "https://doi.org/10.1145/3534678.3539426",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:hiercdf",
+      "id": "KDD:2022:hiercdfabayesiannetworkbasedhierarchicalcognitivediagnosisframework",
+      "old_title": "HierCDF",
+      "title": "HierCDF: A Bayesian Network-based Hierarchical Cognitive Diagnosis Framework",
+      "url": "https://doi.org/10.1145/3534678.3539486",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:reliablerepresentationsmakeastrongerdefender",
+      "id": "KDD:2022:reliablerepresentationsmakeastrongerdefenderunsupervisedstructurerefinementforrobustgnn",
+      "old_title": "Reliable Representations Make A Stronger Defender",
+      "title": "Reliable Representations Make A Stronger Defender: Unsupervised Structure Refinement for Robust GNN",
+      "url": "https://doi.org/10.1145/3534678.3539484",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:pacwrap",
+      "id": "KDD:2022:pacwrapsemisupervisedpacanomalydetection",
+      "old_title": "PAC-Wrap",
+      "title": "PAC-Wrap: Semi-Supervised PAC Anomaly Detection",
+      "url": "https://doi.org/10.1145/3534678.3539408",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:partialquasinewtonmethods",
+      "id": "KDD:2022:partialquasinewtonmethodsefficientalgorithmsforminimaxoptimizationproblemswithunbalanceddimensionality",
+      "old_title": "Partial-Quasi-Newton Methods",
+      "title": "Partial-Quasi-Newton Methods: Efficient Algorithms for Minimax Optimization Problems with Unbalanced Dimensionality",
+      "url": "https://doi.org/10.1145/3534678.3539379",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:maskandreason",
+      "id": "KDD:2022:maskandreasonpretrainingknowledgegraphtransformersforcomplexlogicalqueries",
+      "old_title": "Mask and Reason",
+      "title": "Mask and Reason: Pre-Training Knowledge Graph Transformers for Complex Logical Queries",
+      "url": "https://doi.org/10.1145/3534678.3539472",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:udgnn",
+      "id": "KDD:2022:udgnnuncertaintyawaredebiasedtrainingonsemihomophilousgraphs",
+      "old_title": "UD-GNN",
+      "title": "UD-GNN: Uncertainty-aware Debiased Training on Semi-Homophilous Graphs",
+      "url": "https://doi.org/10.1145/3534678.3539483",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:s2rl",
+      "id": "KDD:2022:s2rldowereallyneedtoperceiveallstatesindeepmultiagentreinforcementlearning",
+      "old_title": "S2RL",
+      "title": "S2RL: Do We Really Need to Perceive All States in Deep Multi-Agent Reinforcement Learning?",
+      "url": "https://doi.org/10.1145/3534678.3539481",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:ml4s",
+      "id": "KDD:2022:ml4slearningcausalskeletonfromvicinalgraphs",
+      "old_title": "ML4S",
+      "title": "ML4S: Learning Causal Skeleton from Vicinal Graphs",
+      "url": "https://doi.org/10.1145/3534678.3539447",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:crosscbr",
+      "id": "KDD:2022:crosscbrcrossviewcontrastivelearningforbundlerecommendation",
+      "old_title": "CrossCBR",
+      "title": "CrossCBR: Cross-view Contrastive Learning for Bundle Recommendation",
+      "url": "https://doi.org/10.1145/3534678.3539229",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:fedwalk",
+      "id": "KDD:2022:fedwalkcommunicationefficientfederatedunsupervisednodeembeddingwithdifferentialprivacy",
+      "old_title": "FedWalk",
+      "title": "FedWalk: Communication Efficient Federated Unsupervised Node Embedding with Differential Privacy",
+      "url": "https://doi.org/10.1145/3534678.3539308",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:metav",
+      "id": "KDD:2022:metavametaverifierapproachtotaskagnosticmodelfingerprinting",
+      "old_title": "MetaV",
+      "title": "MetaV: A Meta-Verifier Approach to Task-Agnostic Model Fingerprinting",
+      "url": "https://doi.org/10.1145/3534678.3539257",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:bilateraldependencyoptimization",
+      "id": "KDD:2022:bilateraldependencyoptimizationdefendingagainstmodelinversionattacks",
+      "old_title": "Bilateral Dependency Optimization",
+      "title": "Bilateral Dependency Optimization: Defending Against Model-inversion Attacks",
+      "url": "https://doi.org/10.1145/3534678.3539376",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:pmeta",
+      "id": "KDD:2022:pmetatowardsondevicedeepmodeladaptation",
+      "old_title": "p-Meta",
+      "title": "p-Meta: Towards On-device Deep Model Adaptation",
+      "url": "https://doi.org/10.1145/3534678.3539293",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:smore",
+      "id": "KDD:2022:smoreknowledgegraphcompletionandmultihopreasoninginmassiveknowledgegraphs",
+      "old_title": "SMORE",
+      "title": "SMORE: Knowledge Graph Completion and Multi-hop Reasoning in Massive Knowledge Graphs",
+      "url": "https://doi.org/10.1145/3534678.3539405",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:deeplearningforprognosisusingtaskfmri",
+      "id": "KDD:2022:deeplearningforprognosisusingtaskfmrianovelarchitectureandtrainingscheme",
+      "old_title": "Deep Learning for Prognosis Using Task-fMRI",
+      "title": "Deep Learning for Prognosis Using Task-fMRI: A Novel Architecture and Training Scheme",
+      "url": "https://doi.org/10.1145/3534678.3539362",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:rgvisnet",
+      "id": "KDD:2022:rgvisnetahybridretrievalgenerationneuralframeworktowardsautomaticdatavisualizationgeneration",
+      "old_title": "RGVisNet",
+      "title": "RGVisNet: A Hybrid Retrieval-Generation Neural Framework Towards Automatic Data Visualization Generation",
+      "url": "https://doi.org/10.1145/3534678.3539330",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:ernet",
+      "id": "KDD:2022:ernetunsupervisedcollectiveextractionandregistrationinneuroimagingdata",
+      "old_title": "ERNet",
+      "title": "ERNet: Unsupervised Collective Extraction and Registration in Neuroimaging Data",
+      "url": "https://doi.org/10.1145/3534678.3539227",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:clusteringwithfaircenterrepresentation",
+      "id": "KDD:2022:clusteringwithfaircenterrepresentationparameterizedapproximationalgorithmsandheuristics",
+      "old_title": "Clustering with Fair-Center Representation",
+      "title": "Clustering with Fair-Center Representation: Parameterized Approximation Algorithms and Heuristics",
+      "url": "https://doi.org/10.1145/3534678.3539487",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:makefairnessmorefair",
+      "id": "KDD:2022:makefairnessmorefairfairitemutilityestimationandexposureredistribution",
+      "old_title": "Make Fairness More Fair",
+      "title": "Make Fairness More Fair: Fair Item Utility Estimation and Exposure Re-Distribution",
+      "url": "https://doi.org/10.1145/3534678.3539354",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:sagdre",
+      "id": "KDD:2022:sagdresequenceawaregraphbaseddocumentlevelrelationextractionwithadaptivemarginloss",
+      "old_title": "SagDRE",
+      "title": "SagDRE: Sequence-Aware Graph-Based Document-Level Relation Extraction with Adaptive Margin Loss",
+      "url": "https://doi.org/10.1145/3534678.3539304",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:clare",
+      "id": "KDD:2022:clareasemisupervisedcommunitydetectionalgorithm",
+      "old_title": "CLARE",
+      "title": "CLARE: A Semi-supervised Community Detection Algorithm",
+      "url": "https://doi.org/10.1145/3534678.3539370",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:retrograph",
+      "id": "KDD:2022:retrographretrosyntheticplanningwithgraphsearch",
+      "old_title": "RetroGraph",
+      "title": "RetroGraph: Retrosynthetic Planning with Graph Search",
+      "url": "https://doi.org/10.1145/3534678.3539446",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:metaptp",
+      "id": "KDD:2022:metaptpanadaptivemetaoptimizedmodelforpersonalizedspatialtrajectoryprediction",
+      "old_title": "MetaPTP",
+      "title": "MetaPTP: An Adaptive Meta-optimized Model for Personalized Spatial Trajectory Prediction",
+      "url": "https://doi.org/10.1145/3534678.3539360",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:towardsanativequantumparadigmforgraphrepresentationlearning",
+      "id": "KDD:2022:towardsanativequantumparadigmforgraphrepresentationlearningasamplingbasedrecurrentembeddingapproach",
+      "old_title": "Towards a Native Quantum Paradigm for Graph Representation Learning",
+      "title": "Towards a Native Quantum Paradigm for Graph Representation Learning: A Sampling-based Recurrent Embedding Approach",
+      "url": "https://doi.org/10.1145/3534678.3539327",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:solvingthebatchstochasticbinpackingproblemincloud",
+      "id": "KDD:2022:solvingthebatchstochasticbinpackingproblemincloudachanceconstrainedoptimizationapproach",
+      "old_title": "Solving the Batch Stochastic Bin Packing Problem in Cloud",
+      "title": "Solving the Batch Stochastic Bin Packing Problem in Cloud: A Chance-constrained Optimization Approach",
+      "url": "https://doi.org/10.1145/3534678.3539334",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:trajgat",
+      "id": "KDD:2022:trajgatagraphbasedlongtermdependencymodelingapproachfortrajectorysimilaritycomputation",
+      "old_title": "TrajGAT",
+      "title": "TrajGAT: A Graph-based Long-term Dependency Modeling Approach for Trajectory Similarity Computation",
+      "url": "https://doi.org/10.1145/3534678.3539358",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:intrinsicmotivatedsensormanagement",
+      "id": "KDD:2022:intrinsicmotivatedsensormanagementexploringwithphysicalsurprise",
+      "old_title": "Intrinsic-Motivated Sensor Management",
+      "title": "Intrinsic-Motivated Sensor Management: Exploring with Physical Surprise",
+      "url": "https://doi.org/10.1145/3534678.3539230",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:mmix",
+      "id": "KDD:2022:mmixgeneratinghardnegativesviamultisamplemixingforcontrastivelearning",
+      "old_title": "M-Mix",
+      "title": "M-Mix: Generating Hard Negatives via Multi-sample Mixing for Contrastive Learning",
+      "url": "https://doi.org/10.1145/3534678.3539248",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:costa",
+      "id": "KDD:2022:costacovariancepreservingfeatureaugmentationforgraphcontrastivelearning",
+      "old_title": "COSTA",
+      "title": "COSTA: Covariance-Preserving Feature Augmentation for Graph Contrastive Learning",
+      "url": "https://doi.org/10.1145/3534678.3539425",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:howdoesheterophilyimpacttherobustnessofgraphneuralnetworks",
+      "id": "KDD:2022:howdoesheterophilyimpacttherobustnessofgraphneuralnetworkstheoreticalconnectionsandpracticalimplications",
+      "old_title": "How does Heterophily Impact the Robustness of Graph Neural Networks?",
+      "title": "How does Heterophily Impact the Robustness of Graph Neural Networks?: Theoretical Connections and Practical Implications",
+      "url": "https://doi.org/10.1145/3534678.3539418",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:brainnet",
+      "id": "KDD:2022:brainnetepilepticwavedetectionfromseegwithhierarchicalgraphdiffusionlearning",
+      "old_title": "BrainNet",
+      "title": "BrainNet: Epileptic Wave Detection from SEEG with Hierarchical Graph Diffusion Learning",
+      "url": "https://doi.org/10.1145/3534678.3539178",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:graphbasedmultilinguallanguagemodel",
+      "id": "KDD:2022:graphbasedmultilinguallanguagemodelleveragingproductrelationsforsearchrelevance",
+      "old_title": "Graph-based Multilingual Language Model",
+      "title": "Graph-based Multilingual Language Model: Leveraging Product Relations for Search Relevance",
+      "url": "https://doi.org/10.1145/3534678.3539158",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:asktoknowmore",
+      "id": "KDD:2022:asktoknowmoregeneratingcounterfactualexplanationsforfakeclaims",
+      "old_title": "Ask to Know More",
+      "title": "Ask to Know More: Generating Counterfactual Explanations for Fake Claims",
+      "url": "https://doi.org/10.1145/3534678.3539205",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:thegoodthebadandtheoutliers",
+      "id": "KDD:2022:thegoodthebadandtheoutliersatestingframeworkfordecisionoptimizationmodellearning",
+      "old_title": "The Good, the Bad, and the Outliers",
+      "title": "The Good, the Bad, and the Outliers: A Testing Framework for Decision Optimization Model Learning",
+      "url": "https://doi.org/10.1145/3534678.3539094",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:alexateachermodel",
+      "id": "KDD:2022:alexateachermodelpretraininganddistillingmultibillionparameterencodersfornaturallanguageunderstandingsystems",
+      "old_title": "Alexa Teacher Model",
+      "title": "Alexa Teacher Model: Pretraining and Distilling Multi-Billion-Parameter Encoders for Natural Language Understanding Systems",
+      "url": "https://doi.org/10.1145/3534678.3539173",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:soccercpd",
+      "id": "KDD:2022:soccercpdformationandrolechangepointdetectioninsoccermatchesusingspatiotemporaltrackingdata",
+      "old_title": "SoccerCPD",
+      "title": "SoccerCPD: Formation and Role Change-Point Detection in Soccer Matches Using Spatiotemporal Tracking Data",
+      "url": "https://doi.org/10.1145/3534678.3539150",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:abtestingintuitionbusters",
+      "id": "KDD:2022:abtestingintuitionbusterscommonmisunderstandingsinonlinecontrolledexperiments",
+      "old_title": "A/B Testing Intuition Busters",
+      "title": "A/B Testing Intuition Busters: Common Misunderstandings in Online Controlled Experiments",
+      "url": "https://doi.org/10.1145/3534678.3539160",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:taxotrans",
+      "id": "KDD:2022:taxotranstaxonomyguidedentitytranslation",
+      "old_title": "TaxoTrans",
+      "title": "TaxoTrans: Taxonomy-Guided Entity Translation",
+      "url": "https://doi.org/10.1145/3534678.3539188",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:promotheus",
+      "id": "KDD:2022:promotheusanendtoendmachinelearningframeworkforoptimizingmarkdowninonlinefashionecommerce",
+      "old_title": "Promotheus",
+      "title": "Promotheus: An End-to-End Machine Learning Framework for Optimizing Markdown in Online Fashion E-commerce",
+      "url": "https://doi.org/10.1145/3534678.3539148",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:aspire",
+      "id": "KDD:2022:aspireairshippingrecommendationforecommerceproductsviacausalinferenceframework",
+      "old_title": "ASPIRE",
+      "title": "ASPIRE: Air Shipping Recommendation for E-commerce Products via Causal Inference Framework",
+      "url": "https://doi.org/10.1145/3534678.3539197",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:gradmask",
+      "id": "KDD:2022:gradmaskgradientguidedtokenmaskingfortextualadversarialexampledetection",
+      "old_title": "GradMask",
+      "title": "GradMask: Gradient-Guided Token Masking for Textual Adversarial Example Detection",
+      "url": "https://doi.org/10.1145/3534678.3539206",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:graphworld",
+      "id": "KDD:2022:graphworldfakegraphsbringrealinsightsforgnns",
+      "old_title": "GraphWorld",
+      "title": "GraphWorld: Fake Graphs Bring Real Insights for GNNs",
+      "url": "https://doi.org/10.1145/3534678.3539203",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:pinnerformer",
+      "id": "KDD:2022:pinnerformersequencemodelingforuserrepresentationatpinterest",
+      "old_title": "PinnerFormer",
+      "title": "PinnerFormer: Sequence Modeling for User Representation at Pinterest",
+      "url": "https://doi.org/10.1145/3534678.3539156",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:recommendationinofflinestores",
+      "id": "KDD:2022:recommendationinofflinestoresagamificationapproachforlearningthespatiotemporalrepresentationofindoorshopping",
+      "old_title": "Recommendation in Offline Stores",
+      "title": "Recommendation in Offline Stores: A Gamification Approach for Learning the Spatiotemporal Representation of Indoor Shopping",
+      "url": "https://doi.org/10.1145/3534678.3539199",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:cognitionnet",
+      "id": "KDD:2022:cognitionnetacollaborativeneuralnetworkforplaystylediscoveryinonlineskillgamingplatform",
+      "old_title": "CognitionNet",
+      "title": "CognitionNet: A Collaborative Neural Network for Play Style Discovery in Online Skill Gaming Platform",
+      "url": "https://doi.org/10.1145/3534678.3539179",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:rtved",
+      "id": "KDD:2022:rtvedrealtimevoidetectiononedgenodeswithanadaptivemodelselectionframework",
+      "old_title": "RT-VeD",
+      "title": "RT-VeD: Real-Time VoI Detection on Edge Nodes with an Adaptive Model Selection Framework",
+      "url": "https://doi.org/10.1145/3534678.3539183",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:commercemm",
+      "id": "KDD:2022:commercemmlargescalecommercemultimodalrepresentationlearningwithomniretrieval",
+      "old_title": "CommerceMM",
+      "title": "CommerceMM: Large-Scale Commerce MultiModal Representation Learning with Omni Retrieval",
+      "url": "https://doi.org/10.1145/3534678.3539151",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:descn",
+      "id": "KDD:2022:descndeepentirespacecrossnetworksforindividualtreatmenteffectestimation",
+      "old_title": "DESCN",
+      "title": "DESCN: Deep Entire Space Cross Networks for Individual Treatment Effect Estimation",
+      "url": "https://doi.org/10.1145/3534678.3539198",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:reinforcementlearningenhancestheexperts",
+      "id": "KDD:2022:reinforcementlearningenhancestheexpertslargescalecovid19vaccineallocationwithmultifactorcontactnetwork",
+      "old_title": "Reinforcement Learning Enhances the Experts",
+      "title": "Reinforcement Learning Enhances the Experts: Large-scale COVID-19 Vaccine Allocation with Multi-factor Contact Network",
+      "url": "https://doi.org/10.1145/3534678.3542679",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:molsearch",
+      "id": "KDD:2022:molsearchsearchbasedmultiobjectivemoleculargenerationandpropertyoptimization",
+      "old_title": "MolSearch",
+      "title": "MolSearch: Search-based Multi-objective Molecular Generation and Property Optimization",
+      "url": "https://doi.org/10.1145/3534678.3542676",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:whydatascientistspreferglassboxmachinelearning",
+      "id": "KDD:2022:whydatascientistspreferglassboxmachinelearningalgorithmsdifferentialprivacyeditingandbiasmitigation",
+      "old_title": "Why Data Scientists Prefer Glassbox Machine Learning",
+      "title": "Why Data Scientists Prefer Glassbox Machine Learning: Algorithms, Differential Privacy, Editing and Bias Mitigation",
+      "url": "https://doi.org/10.1145/3534678.3542627",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:algorithmicfairnessongraphs",
+      "id": "KDD:2022:algorithmicfairnessongraphsmethodsandtrends",
+      "old_title": "Algorithmic Fairness on Graphs",
+      "title": "Algorithmic Fairness on Graphs: Methods and Trends",
+      "url": "https://doi.org/10.1145/3534678.3542599",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:modelmonitoringinpractice",
+      "id": "KDD:2022:modelmonitoringinpracticelessonslearnedandopenchallenges",
+      "old_title": "Model Monitoring in Practice",
+      "title": "Model Monitoring in Practice: Lessons Learned and Open Challenges",
+      "url": "https://doi.org/10.1145/3534678.3542617",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:onlineclustering",
+      "id": "KDD:2022:onlineclusteringalgorithmsevaluationmetricsapplicationsandbenchmarking",
+      "old_title": "Online Clustering",
+      "title": "Online Clustering: Algorithms, Evaluation, Metrics, Applications and Benchmarking",
+      "url": "https://doi.org/10.1145/3534678.3542600",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:temporalgraphlearningforfinancialworld",
+      "id": "KDD:2022:temporalgraphlearningforfinancialworldalgorithmsscalabilityexplainabilityfairness",
+      "old_title": "Temporal Graph Learning for Financial World",
+      "title": "Temporal Graph Learning for Financial World: Algorithms, Scalability, Explainability & Fairness",
+      "url": "https://doi.org/10.1145/3534678.3542619",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:counterfactualevaluationandlearningforinteractivesystems",
+      "id": "KDD:2022:counterfactualevaluationandlearningforinteractivesystemsfoundationsimplementationsandrecentadvances",
+      "old_title": "Counterfactual Evaluation and Learning for Interactive Systems",
+      "title": "Counterfactual Evaluation and Learning for Interactive Systems: Foundations, Implementations, and Recent Advances",
+      "url": "https://doi.org/10.1145/3534678.3542601",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:towardsadversariallearning",
+      "id": "KDD:2022:towardsadversariallearningfromevasionattackstopoisoningattacks",
+      "old_title": "Towards Adversarial Learning",
+      "title": "Towards Adversarial Learning: From Evasion Attacks to Poisoning Attacks",
+      "url": "https://doi.org/10.1145/3534678.3542608",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:newfrontiersofscientifictextmining",
+      "id": "KDD:2022:newfrontiersofscientifictextminingtasksdataandtools",
+      "old_title": "New Frontiers of Scientific Text Mining",
+      "title": "New Frontiers of Scientific Text Mining: Tasks, Data, and Tools",
+      "url": "https://doi.org/10.1145/3534678.3542606",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:graphneuralnetworksinlifesciences",
+      "id": "KDD:2022:graphneuralnetworksinlifesciencesopportunitiesandsolutions",
+      "old_title": "Graph Neural Networks in Life Sciences",
+      "title": "Graph Neural Networks in Life Sciences: Opportunities and Solutions",
+      "url": "https://doi.org/10.1145/3534678.3542628",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:robusttimeseriesanalysisandapplications",
+      "id": "KDD:2022:robusttimeseriesanalysisandapplicationsanindustrialperspective",
+      "old_title": "Robust Time Series Analysis and Applications",
+      "title": "Robust Time Series Analysis and Applications: An Industrial Perspective",
+      "url": "https://doi.org/10.1145/3534678.3542612",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:trustworthygraphlearning",
+      "id": "KDD:2022:trustworthygraphlearningreliabilityexplainabilityandprivacyprotection",
+      "old_title": "Trustworthy Graph Learning",
+      "title": "Trustworthy Graph Learning: Reliability, Explainability, and Privacy Protection",
+      "url": "https://doi.org/10.1145/3534678.3542597",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:holoviz",
+      "id": "KDD:2022:holovizvisualizationandinteractivedashboardsinpython",
+      "old_title": "HoloViz",
+      "title": "HoloViz: Visualization and Interactive Dashboards in Python",
+      "url": "https://doi.org/10.1145/3534678.3542621",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:pecos",
+      "id": "KDD:2022:pecospredictionforenormousandcorrelatedoutputspaces",
+      "old_title": "PECOS",
+      "title": "PECOS: Prediction for Enormous and Correlated Output Spaces",
+      "url": "https://doi.org/10.1145/3534678.3542629",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:epidamik50",
+      "id": "KDD:2022:epidamik50the5thinternationalworkshoponepidemiologymeetsdataminingandknowledgediscovery",
+      "old_title": "epiDAMIK 5.0",
+      "title": "epiDAMIK 5.0: The 5th International Workshop on Epidemiology meets Data Mining and Knowledge Discovery",
+      "url": "https://doi.org/10.1145/3534678.3542917",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:internationalworkshoponknowledgegraphs",
+      "id": "KDD:2022:internationalworkshoponknowledgegraphsopenknowledgenetwork",
+      "old_title": "International Workshop on Knowledge Graphs",
+      "title": "International Workshop on Knowledge Graphs: Open Knowledge Network",
+      "url": "https://doi.org/10.1145/3534678.3542899",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:fragileearth",
+      "id": "KDD:2022:fragileearthaiforclimatemitigationadaptationandenvironmentaljustice",
+      "old_title": "Fragile Earth",
+      "title": "Fragile Earth: AI for Climate Mitigation, Adaptation, and Environmental Justice",
+      "url": "https://doi.org/10.1145/3534678.3542906",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:datadrivenhumanitarianmappingandpolicymaking",
+      "id": "KDD:2022:datadrivenhumanitarianmappingandpolicymakingtowardplanetaryscaleresilienceequityandsustainability",
+      "old_title": "Data-driven Humanitarian Mapping and Policymaking",
+      "title": "Data-driven Humanitarian Mapping and Policymaking: Toward Planetary-Scale Resilience, Equity, and Sustainability",
+      "url": "https://doi.org/10.1145/3534678.3542918",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:di2022",
+      "id": "KDD:2022:di2022thethirddocumentintelligenceworkshop",
+      "old_title": "DI-2022",
+      "title": "DI-2022: The Third Document Intelligence Workshop",
+      "url": "https://doi.org/10.1145/3534678.3542919",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:8thsigkddinternationalworkshoponminingandlearningfromtimeseriesdeepforecasting",
+      "id": "KDD:2022:8thsigkddinternationalworkshoponminingandlearningfromtimeseriesdeepforecastingmodelsinterpretabilityandapplications",
+      "old_title": "8th SIGKDD International Workshop on Mining and Learning from Time Series -- Deep Forecasting",
+      "title": "8th SIGKDD International Workshop on Mining and Learning from Time Series -- Deep Forecasting: Models, Interpretability, and Applications",
+      "url": "https://doi.org/10.1145/3534678.3542889",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:decisionintelligenceandanalyticsforonlinemarketplaces",
+      "id": "KDD:2022:decisionintelligenceandanalyticsforonlinemarketplacesjobsridesharingretailandbeyond",
+      "old_title": "Decision Intelligence and Analytics for Online Marketplaces",
+      "title": "Decision Intelligence and Analytics for Online Marketplaces: Jobs, Ridesharing, Retail and Beyond",
+      "url": "https://doi.org/10.1145/3534678.3542895",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:deeplearningongraphs",
+      "id": "KDD:2022:deeplearningongraphsmethodsandapplicationsdlgkdd2022",
+      "old_title": "Deep Learning on Graphs",
+      "title": "Deep Learning on Graphs: Methods and Applications (DLG-KDD2022)",
+      "url": "https://doi.org/10.1145/3534678.3542907",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:workshoponapplieddatascienceforhealthcaredshealth",
+      "id": "KDD:2022:workshoponapplieddatascienceforhealthcaredshealthtransparentandhumancenteredai",
+      "old_title": "Workshop on Applied Data Science for Healthcare (DSHealth)",
+      "title": "Workshop on Applied Data Science for Healthcare (DSHealth): Transparent and Human-centered AI",
+      "url": "https://doi.org/10.1145/3534678.3542901",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2022:1stacmsigkddworkshoponethicalartificialintelligence",
+      "id": "KDD:2022:1stacmsigkddworkshoponethicalartificialintelligencemethodsandapplicationseaikdd22",
+      "old_title": "1st ACM SIGKDD Workshop on Ethical Artificial Intelligence",
+      "title": "1st ACM SIGKDD Workshop on Ethical Artificial Intelligence: Methods and Applications (EAI-KDD22)",
+      "url": "https://doi.org/10.1145/3534678.3542912",
+      "source": "https://www.kdd.org/kdd2022/toc.html",
+      "reason": "Official proceedings contents restores the subtitle omitted from the registry title field"
+    },
+    {
+      "old_id": "KDD:2023:gracegraphselfdistillationandcompletiontomitigatedegreerelatednesses",
+      "id": "KDD:2023:gracegraphselfdistillationandcompletiontomitigatedegreerelatedbiases",
+      "old_title": "Grace: Graph Self-Distillation and Completion to Mitigate Degree-Relatednesses",
+      "title": "Grace: Graph Self-Distillation and Completion to Mitigate Degree-Related Biases",
+      "url": "https://doi.org/10.1145/3580305.3599368",
+      "source": "https://kdd.org/kdd2023/wp-content/uploads/2023/08/toc.html",
+      "reason": "Correct the Degree-Relatednesses transcription to Degree-Related Biases. The accepted-list and proceedings entries were compared by title and author list."
+    },
+    {
+      "old_id": "KDD:2023:hgcntreelikenessmodelingviacontinuousanddiscretecurvaturelearning",
+      "id": "KDD:2023:κhgcntreelikenessmodelingviacontinuousanddiscretecurvaturelearning",
+      "old_title": "HGCN: Tree-Likeness Modeling via Continuous and Discrete Curvature Learning",
+      "title": "κHGCN: Tree-likeness Modeling via Continuous and Discrete Curvature Learning",
+      "url": "https://doi.org/10.1145/3580305.3599532",
+      "source": "https://kdd.org/kdd2023/wp-content/uploads/2023/08/toc.html",
+      "reason": "Restore the Greek kappa model-name prefix. The accepted-list and proceedings entries were compared by title and author list."
+    },
+    {
+      "old_id": "KDD:2023:fusingmultimodalsignalsonhypercomplexspaceforextremeabstractivetextsummarizationofscientificcontents",
+      "id": "KDD:2023:fusingmultimodalsignalsonhypercomplexspaceforextremeabstractivetextsummarizationtldrofscientificcontents",
+      "old_title": "Fusing Multimodal Signals on Hyper-Complex Space for Extreme Abstractive Text Summarization of Scientific Contents",
+      "title": "Fusing Multimodal Signals on Hyper-complex Space for Extreme Abstractive Text Summarization (TL;DR) of Scientific Contents",
+      "url": "https://doi.org/10.1145/3580305.3599830",
+      "source": "https://kdd.org/kdd2023/wp-content/uploads/2023/08/toc.html",
+      "reason": "Restore the TL;DR parenthesis. The accepted-list and proceedings entries were compared by title and author list."
+    },
+    {
+      "old_id": "KDD:2023:stationaryalgorithmicbalancingoverdynamicemailrerankingproblem",
+      "id": "KDD:2023:stationaryalgorithmicbalancingfordynamicemailrerankingproblem",
+      "old_title": "Stationary Algorithmic Balancing Over Dynamic Email Re-Ranking Problem",
+      "title": "Stationary Algorithmic Balancing For Dynamic Email Re-Ranking Problem",
+      "url": "https://doi.org/10.1145/3580305.3599909",
+      "source": "https://kdd.org/kdd2023/wp-content/uploads/2023/08/toc.html",
+      "reason": "Adopt For in the final proceedings title. The accepted-list and proceedings entries were compared by title and author list."
+    },
+    {
+      "old_id": "KDD:2023:webglmtowardsanefficientwebenhancedquestionansweringsystemwithhumanpreference",
+      "id": "KDD:2023:webglmtowardsanefficientwebenhancedquestionansweringsystemwithhumanpreferences",
+      "old_title": "WebGLM: Towards an Efficient Web-Enhanced Question Answering System with Human Preference",
+      "title": "WebGLM: Towards An Efficient Web-Enhanced Question Answering System with Human Preferences",
+      "url": "https://doi.org/10.1145/3580305.3599931",
+      "source": "https://kdd.org/kdd2023/wp-content/uploads/2023/08/toc.html",
+      "reason": "Adopt the final plural Preferences. The accepted-list and proceedings entries were compared by title and author list."
+    },
+    {
+      "old_id": "KDD:2023:sequenceasgenesauserbehaviormodelingframeworkforfraudtransactiondetectioninecommerce",
+      "id": "KDD:2023:sequenceasgenesanuserbehaviormodelingframeworkforfraudtransactiondetectioninecommerce",
+      "old_title": "Sequence As Genes: A User Behavior Modeling Framework for Fraud Transaction Detection in E-Commerce",
+      "title": "Sequence As Genes: An User Behavior Modeling Framework for Fraud Transaction Detection in E-commerce",
+      "url": "https://doi.org/10.1145/3580305.3599905",
+      "source": "https://kdd.org/kdd2023/wp-content/uploads/2023/08/toc.html",
+      "reason": "Adopt the proceedings article wording. The accepted-list and proceedings entries were compared by title and author list."
+    },
+    {
+      "old_id": "KDD:2023:multidatasourceltvuserrepresentation",
+      "id": "KDD:2023:multidatasourceltvuserrepresentationmdlur",
+      "old_title": "Multi Datasource LTV User Representation",
+      "title": "Multi Datasource LTV User Representation (MDLUR)",
+      "url": "https://doi.org/10.1145/3580305.3599871",
+      "source": "https://kdd.org/kdd2023/wp-content/uploads/2023/08/toc.html",
+      "reason": "Restore the MDLUR acronym suffix. The accepted-list and proceedings entries were compared by title and author list."
+    },
+    {
+      "old_id": "KDD:2023:commonsenseknowledgegraphtowardssupperappanditsapplicationsinalipay",
+      "id": "KDD:2023:commonsenseknowledgegraphtowardssuperappanditsapplicationsinalipay",
+      "old_title": "Commonsense Knowledge Graph towards Supper APP and Its Applications in Alipay",
+      "title": "Commonsense Knowledge Graph towards Super APP and Its Applications in Alipay",
+      "url": "https://doi.org/10.1145/3580305.3599791",
+      "source": "https://kdd.org/kdd2023/wp-content/uploads/2023/08/toc.html",
+      "reason": "Correct Supper to Super. The accepted-list and proceedings entries were compared by title and author list."
+    },
+    {
+      "old_id": "KDD:2023:empoweringlongtailitemrecommendationthroughcrossdecouplingnetwork",
+      "id": "KDD:2023:empoweringlongtailitemrecommendationthroughcrossdecouplingnetworkcdn",
+      "old_title": "Empowering Long-Tail Item Recommendation through Cross Decoupling Network",
+      "title": "Empowering Long-tail Item Recommendation through Cross Decoupling Network (CDN)",
+      "url": "https://doi.org/10.1145/3580305.3599814",
+      "source": "https://kdd.org/kdd2023/wp-content/uploads/2023/08/toc.html",
+      "reason": "Restore the CDN acronym suffix. The accepted-list and proceedings entries were compared by title and author list."
+    },
+    {
+      "old_id": "KDD:2024:statisticalmodelsoftopkpartialorderswithvariablek",
+      "id": "KDD:2024:statisticalmodelsoftopkpartialorders",
+      "old_title": "Statistical Models of Top-k Partial Orders with Variable k",
+      "title": "Statistical Models of Top- k Partial Orders",
+      "url": "https://doi.org/10.1145/3637528.3672014",
+      "source": "https://api.crossref.org/works/10.1145/3637528",
+      "reason": "Reviewed the accepted-list and publisher title variants, with at least two matching authors and the KDD 2024 proceedings DOI prefix verified."
+    },
+    {
+      "old_id": "KDD:2024:theheterophilysnowflakehypothesistrainingandempoweringgnnsforheterophilicgraphs",
+      "id": "KDD:2024:theheterophilicsnowflakehypothesistrainingandempoweringgnnsforheterophilicgraphs",
+      "old_title": "The Heterophily Snowflake Hypothesis: Training and Empowering GNNs for Heterophilic Graphs",
+      "title": "The Heterophilic Snowflake Hypothesis: Training and Empowering GNNs for Heterophilic Graphs",
+      "url": "https://doi.org/10.1145/3637528.3671791",
+      "source": "https://api.crossref.org/works/10.1145/3637528",
+      "reason": "Reviewed the accepted-list and publisher title variants, with at least two matching authors and the KDD 2024 proceedings DOI prefix verified."
+    },
+    {
+      "old_id": "KDD:2024:pretrainedkpianomalydetectionmodelbasedondisentangledtransformer",
+      "id": "KDD:2024:pretrainedkpianomalydetectionmodelthroughdisentangledtransformer",
+      "old_title": "Pre-trained KPI Anomaly Detection Model Based on Disentangled Transformer",
+      "title": "Pre-trained KPI Anomaly Detection Model Through Disentangled Transformer",
+      "url": "https://doi.org/10.1145/3637528.3671522",
+      "source": "https://api.crossref.org/works/10.1145/3637528",
+      "reason": "Reviewed the accepted-list and publisher title variants, with at least two matching authors and the KDD 2024 proceedings DOI prefix verified."
+    },
+    {
+      "old_id": "KDD:2024:knowgrowprotectusingmlforassetprotectionbypreventingoverdraftfees",
+      "id": "KDD:2024:knowgrowandprotectnetworthusingmlforassetprotectionbypreventingoverdraftfees",
+      "old_title": "Know, Grow, Protect: Using ML for Asset Protection by preventing Overdraft Fees",
+      "title": "Know, Grow, and Protect Net Worth: Using ML for Asset Protection by Preventing Overdraft Fees",
+      "url": "https://doi.org/10.1145/3637528.3671628",
+      "source": "https://api.crossref.org/works/10.1145/3637528",
+      "reason": "Reviewed the accepted-list and publisher title variants, with at least two matching authors and the KDD 2024 proceedings DOI prefix verified."
+    },
+    {
+      "old_id": "KDD:2024:agsgnnattributeguidedsamplingforgraphneuralnetwork",
+      "id": "KDD:2024:agsgnnattributeguidedsamplingforgraphneuralnetworks",
+      "old_title": "AGS-GNN: Attribute-guided Sampling for Graph Neural Network",
+      "title": "AGS-GNN: Attribute-guided Sampling for Graph Neural Networks",
+      "url": "https://doi.org/10.1145/3637528.3671940",
+      "source": "https://api.crossref.org/works/10.1145/3637528",
+      "reason": "Reviewed the accepted-list and publisher title variants, with at least two matching authors and the KDD 2024 proceedings DOI prefix verified."
+    },
+    {
+      "old_id": "KDD:2024:graphwizaninstructionfollowinglanguagemodelforgraphproblems",
+      "id": "KDD:2024:graphwizaninstructionfollowinglanguagemodelforgraphcomputationalproblems",
+      "old_title": "GraphWiz: An Instruction-Following Language Model for Graph Problems",
+      "title": "GraphWiz: An Instruction-Following Language Model for Graph Computational Problems",
+      "url": "https://doi.org/10.1145/3637528.3672010",
+      "source": "https://api.crossref.org/works/10.1145/3637528",
+      "reason": "Reviewed the accepted-list and publisher title variants, with at least two matching authors and the KDD 2024 proceedings DOI prefix verified."
+    },
+    {
+      "old_id": "ACL:2024:360circreatowardsareusableexperienceaccumulationwith360circassessmentformultiagentsystem",
+      "id": "ACL:2024:360reatowardsareusableexperienceaccumulationwith360assessmentformultiagentsystem",
+      "old_title": "360^\\circREA: Towards A Reusable Experience Accumulation with 360^\\circ Assessment for Multi-Agent System",
+      "title": "360∘REA: Towards A Reusable Experience Accumulation with 360∘ Assessment for Multi-Agent System",
+      "url": "https://aclanthology.org/2024.findings-acl.778/",
+      "source": "https://aclanthology.org/2024.findings-acl.778/",
+      "reason": "Reviewed the rendered official article title against XML title markup: degree symbols, math font commands, and italic commands are presentation markup rather than title words."
+    },
+    {
+      "old_id": "ACL:2024:rmsp3enhancingstructuredpruningviapcaprojection",
+      "id": "ACL:2024:sp3enhancingstructuredpruningviapcaprojection",
+      "old_title": "\\rm SP^3: Enhancing Structured Pruning via PCA Projection",
+      "title": "SP3: Enhancing Structured Pruning via PCA Projection",
+      "url": "https://aclanthology.org/2024.findings-acl.187/",
+      "source": "https://aclanthology.org/2024.findings-acl.187/",
+      "reason": "Reviewed the rendered official article title against XML title markup: degree symbols, math font commands, and italic commands are presentation markup rather than title words."
+    },
+    {
+      "old_id": "ACL:2024:textitgeohardtowardsmeasuringclasswisehardnessthroughmodellingclasssemantics",
+      "id": "ACL:2024:geohardtowardsmeasuringclasswisehardnessthroughmodellingclasssemantics",
+      "old_title": "\\textit{GeoHard}: Towards Measuring Class-wise Hardness through Modelling Class Semantics",
+      "title": "GeoHard: Towards Measuring Class-wise Hardness through Modelling Class Semantics",
+      "url": "https://aclanthology.org/2024.findings-acl.332/",
+      "source": "https://aclanthology.org/2024.findings-acl.332/",
+      "reason": "Reviewed the rendered official article title against XML title markup: degree symbols, math font commands, and italic commands are presentation markup rather than title words."
+    },
+    {
+      "old_id": "EMNLP:2024:textitrefinerrestructureretrievedcontentefficientlytoadvancequestionansweringcapabilities",
+      "id": "EMNLP:2024:refinerrestructureretrievedcontentefficientlytoadvancequestionansweringcapabilities",
+      "old_title": "\\textit{Refiner}: Restructure Retrieved Content Efficiently to Advance Question-Answering Capabilities",
+      "title": "Refiner: Restructure Retrieved Content Efficiently to Advance Question-Answering Capabilities",
+      "url": "https://aclanthology.org/2024.findings-emnlp.500/",
+      "source": "https://aclanthology.org/2024.findings-emnlp.500/",
+      "reason": "Reviewed the rendered official article title against XML title markup: degree symbols, math font commands, and italic commands are presentation markup rather than title words."
+    },
+    {
+      "old_id": "KDD:2026:emergentbridgeimprovingzeroshotcrossmodaltransferincorealignedmultimodalmodels",
+      "id": "KDD:2026:emergentbridgeimprovingzeroshotcrossmodaltransferinunifiedmultimodalembeddingmodels",
+      "old_title": "EmergentBridge: Improving Zero-Shot Cross-Modal Transfer in Core-Aligned Multimodal Models",
+      "title": "EmergentBridge: Improving Zero-Shot Cross-Modal Transfer in Unified Multimodal Embedding Models",
+      "url": "https://doi.org/10.1145/3770855.3818172",
+      "source": "https://api.crossref.org/works/10.1145/3770855.3818172",
+      "reason": "Reviewed the accepted-list and publisher final-title variants for the same DOI, with at least two matching authors. Conference membership and year remain those of the official accepted list."
+    },
+    {
+      "old_id": "KDD:2026:fusepamulticenterbenchmarkfordiversetasksinearlypregnancyfetalultrasoundscreening",
+      "id": "KDD:2026:fusepamulticenterbenchmarkfordiversetasksinfetalultrasoundscreeningearlypregnancy",
+      "old_title": "FUSEP: A Multi-Center Benchmark for Diverse Tasks in Early Pregnancy Fetal Ultrasound Screening",
+      "title": "FUSEP: A Multi-Center Benchmark for Diverse Tasks in Fetal Ultrasound Screening Early Pregnancy",
+      "url": "https://doi.org/10.1145/3770855.3817453",
+      "source": "https://api.crossref.org/works/10.1145/3770855.3817453",
+      "reason": "Reviewed the accepted-list and publisher final-title variants for the same DOI, with at least two matching authors. Conference membership and year remain those of the official accepted list."
+    },
+    {
+      "old_id": "KDD:2026:isfairnesstrulyfairtowardsreliablelipschitzfairnessinmultitasklearningviafixeddeltaalignment",
+      "id": "KDD:2026:isfairnesstrulyfairtowardsreliablelipschitzfairnessinmultitasklearningviafixedδalignment",
+      "old_title": "Is Fairness Truly Fair? Towards Reliable Lipschitz Fairness in Multi-Task Learning via Fixed-$\\delta$ Alignment",
+      "title": "Is Fairness Truly Fair? Towards Reliable Lipschitz Fairness in Multi-Task Learning via Fixed-δ Alignment",
+      "url": "https://doi.org/10.1145/3770855.3817938",
+      "source": "https://api.crossref.org/works/10.1145/3770855.3817938",
+      "reason": "Reviewed the accepted-list and publisher final-title variants for the same DOI, with at least two matching authors. Conference membership and year remain those of the official accepted list."
+    },
+    {
+      "old_id": "KDD:2026:mixtureofresidualsmeetsllmsemanticgenemodulationspatialtranscriptomicinferencefromheimages",
+      "id": "KDD:2026:mixtureofresidualsmeetsllmsemanticgeneconditioninginterpretablespatialtranscriptomicpredictionfromheimages",
+      "old_title": "Mixture-of-Residuals Meets LLM-Semantic Gene Modulation: Spatial Transcriptomic Inference from H&E Images",
+      "title": "Mixture-of-Residuals Meets LLM-Semantic Gene Conditioning: Interpretable Spatial Transcriptomic Prediction from H&E Images",
+      "url": "https://doi.org/10.1145/3770855.3819011",
+      "source": "https://api.crossref.org/works/10.1145/3770855.3819011",
+      "reason": "Reviewed the accepted-list and publisher final-title variants for the same DOI, with at least two matching authors. Conference membership and year remain those of the official accepted list."
+    },
+    {
+      "old_id": "KDD:2026:whengradientboostingmeetsadaptionexploringweaklearnerprincipleforparameterefficientfinetuningofllms",
+      "id": "KDD:2026:whengradientboostingmeetsadapterexploringweaklearnersforparameterefficientfinetuningofllms",
+      "old_title": "When Gradient Boosting Meets Adaption: Exploring Weak Learner Principle for Parameter Efficient Fine-tuning of LLMs",
+      "title": "When Gradient Boosting Meets Adapter: Exploring Weak Learners for Parameter-Efficient Fine-tuning of LLMs",
+      "url": "https://doi.org/10.1145/3770855.3817971",
+      "source": "https://api.crossref.org/works/10.1145/3770855.3817971",
+      "reason": "Reviewed the accepted-list and publisher final-title variants for the same DOI, with at least two matching authors. Conference membership and year remain those of the official accepted list."
+    },
+    {
+      "old_id": "KDD:2025:anoptimizationframeworkfordifferentiallyprivatesparsefinetuning",
+      "id": "KDD:2025:spartaanoptimizationframeworkfordifferentiallyprivatesparsefinetuning",
+      "old_title": "An Optimization Framework for Differentially Private Sparse Fine-Tuning",
+      "title": "SPARTA: An Optimization Framework for Differentially Private Sparse Fine-Tuning",
+      "url": "https://doi.org/10.1145/3711896.3736842",
+      "source": "https://api.crossref.org/works/10.1145/3711896.3736842",
+      "reason": "Reviewed the accepted-list and publisher final-title variants for the same DOI, with at least two matching authors. Conference membership and year remain those of the official accepted list."
+    },
+    {
+      "old_id": "KDD:2025:collaborativelargelanguagemodelsandsequentialrecommendationmodelsfordevicecloudrecommendation",
+      "id": "KDD:2025:collaborationoflargelanguagemodelsandsmallrecommendationmodelsfordevicecloudrecommendation",
+      "old_title": "Collaborative Large Language Models and Sequential Recommendation Models for Device-Cloud Recommendation",
+      "title": "Collaboration of Large Language Models and Small Recommendation Models for Device-Cloud Recommendation",
+      "url": "https://doi.org/10.1145/3690624.3709335",
+      "source": "https://api.crossref.org/works/10.1145/3690624.3709335",
+      "reason": "Reviewed the accepted-list and publisher final-title variants for the same DOI, with at least two matching authors. Conference membership and year remain those of the official accepted list."
+    },
+    {
+      "old_id": "KDD:2025:foodpuzzletowarddevelopinglargelanguagemodelsasautonomousflavorscientists",
+      "id": "KDD:2025:foodpuzzletowarddevelopinglargelanguagemodelagentsasautonomousflavorscientists",
+      "old_title": "FoodPuzzle: Toward Developing Large Language Models as Autonomous Flavor Scientists",
+      "title": "FoodPuzzle: Toward Developing Large Language Model Agents as Autonomous Flavor Scientists",
+      "url": "https://doi.org/10.1145/3711896.3737384",
+      "source": "https://api.crossref.org/works/10.1145/3711896.3737384",
+      "reason": "Reviewed the accepted-list and publisher final-title variants for the same DOI, with at least two matching authors. Conference membership and year remain those of the official accepted list."
+    },
+    {
+      "old_id": "ICCV:2025:robotromnavaunifiedframeworkforembodiednavigationintegratingperceptionplanningandprediction",
+      "id": "ICCV:2025:robotronnavaunifiedframeworkforembodiednavigationintegratingperceptionplanningandprediction",
+      "old_title": "RoboTrom-Nav: A Unified Framework for Embodied Navigation Integrating Perception, Planning, and Prediction",
+      "title": "RoboTron-Nav: A Unified Framework for Embodied Navigation Integrating Perception, Planning, and Prediction",
+      "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhong_RoboTrom-Nav_A_Unified_Framework_for_Embodied_Navigation_Integrating_Perception_Planning_ICCV_2025_paper.html",
+      "source": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhong_RoboTrom-Nav_A_Unified_Framework_for_Embodied_Navigation_Integrating_Perception_Planning_ICCV_2025_paper.html",
+      "reason": "Reviewed the official paper citation title and author list. The catalog and URL spell RoboTrom-Nav, while the paper title spells RoboTron-Nav."
+    }
+  ]
+}
