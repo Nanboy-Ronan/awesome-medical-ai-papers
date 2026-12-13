@@ -11,7 +11,7 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from paper_index.sources import (Client, FetchError, Indexer, Paper, deduplicate, edition_exists,
                                 parse_acl, parse_aaai_archive, parse_aaai_issue, parse_cvf,
-                                parse_kdd, parse_neural, parse_neurips_2026, parse_pmlr, parse_virtual, supplement)
+                                parse_kdd, parse_kdd_2026, parse_neural, parse_neurips_2026, parse_pmlr, parse_virtual, supplement)
 from paper_index.pipeline import Rules, canonical_url, parse_abstract, reconcile, write_reports
 from index_papers import main as index_main
 
@@ -43,6 +43,24 @@ class Parsers(unittest.TestCase):
                 self.assertEqual(index_main(args), 1)
                 writer.assert_not_called()
             self.assertEqual((index.read_bytes(), report.read_bytes()), before)
+
+    def test_catalogs_only_preserves_enrichment_within_requested_edition(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory)
+            older = Paper("NeurIPS", 2025, "Clinical Model", "https://example/html/old", abstract="Wrong year abstract")
+            prior = Paper("NeurIPS", 2026, "Clinical Model", "https://example/html/current", abstract="Correct abstract", abstract_source="verified")
+            (path / "papers.jsonl").write_text("".join(json.dumps(p.to_dict()) + "\n" for p in (older, prior)))
+            current = Paper("NeurIPS", 2026, "Clinical Model", "https://example/html/current")
+            status = {"venue": "NeurIPS", "year": 2026, "status": "indexed"}
+            with patch("index_papers.Indexer.index", return_value=([current], status)), patch("index_papers.write_reports") as writer:
+                writer.return_value = {"paper_count": 1, "abstract_count": 1, "candidate_count": 0, "failed_editions": 0}
+                result = index_main(["--venues", "NeurIPS", "--years", "2026", "--catalogs-only", "--offline",
+                                     "--data-dir", directory, "--report-dir", directory, "--cache-dir", str(path / "cache")])
+                self.assertEqual(result, 0)
+                papers = writer.call_args.args[0]
+                self.assertEqual(len(papers), 1)
+                self.assertEqual(papers[0].abstract, "Correct abstract")
+                self.assertEqual(papers[0].abstract_source, "verified")
 
     def test_neurips_2026_tracks_abstract_join_and_duplicate_presentations(self):
         url = "https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json"
@@ -132,10 +150,63 @@ class Parsers(unittest.TestCase):
         self.assertEqual(len(rows), 1)
         self.assertEqual(rows[0].abstract, "a")
 
+    def test_kdd_2026_both_acceptance_cycles(self):
+        rows = [{"track": "rtp", "title": f"Paper {i}", "url": f"https://doi.org/10.1/{i}", "authors": "A; B"} for i in range(10)]
+        second = [{**r, "title": r["title"] + " July", "track": "dtb"} for r in rows]
+        document = "const cycle1Papers = " + json.dumps(rows) + "; const cycle2Papers = " + json.dumps(second) + ";"
+        papers, count = parse_kdd_2026(document, "official")
+        self.assertEqual((len(papers), count), (20, 20))
+        self.assertEqual({p.track for p in papers}, {"research", "datasets-and-benchmarks"})
+        with self.assertRaises(FetchError):
+            parse_kdd_2026("const cycle1Papers = " + json.dumps(rows), "official")
+
+    def test_findings_shared_collection_filters_conference_and_keeps_authors(self):
+        document = '<collection id="2025.findings"><volume id="acl"><paper id="1"><title>Clinical Paper</title><author><first>A</first><last>B</last></author><abstract>Medical abstract.</abstract></paper></volume><volume id="emnlp"><paper id="1"><title>Other Conference</title></paper></volume></collection>'
+        class FakeClient:
+            def get(self, url):
+                return document
+        papers = Indexer(FakeClient()).index_findings("official", "ACL", 2025)
+        self.assertEqual(len(papers), 1)
+        self.assertEqual(papers[0].url, "https://aclanthology.org/2025.findings-acl.1/")
+        self.assertEqual(papers[0].authors, ["A B"])
+        self.assertEqual(papers[0].track, "findings")
+
+    def test_virtual_catalog_follows_source_pagination_and_deduplicates(self):
+        first = {"id": 1, "name": "Clinical Model", "eventtype": "Poster", "paper_url": "https://example/html/one"}
+        second = {"id": 2, "name": "Other Model", "eventtype": "Poster", "paper_url": "https://example/html/two"}
+        class FakeClient:
+            def get(self, url):
+                if "static/virtual" in url:
+                    return json.dumps({"count": 2, "next": "http://icml.cc/api/events?offset=1&limit=1", "results": [first]})
+                self.last_url = url
+                return json.dumps({"count": 2, "next": None, "results": [first, second]})
+        client = FakeClient()
+        papers, count = Indexer(client, supplement_abstracts=False).virtual_catalog("ICML", 2026)
+        self.assertEqual((len(papers), count), (2, 2))
+        self.assertTrue(client.last_url.startswith("https://"))
+        self.assertIn("limit=2", client.last_url)
+        self.assertIn("offset=0", client.last_url)
+
+    def test_kdd_publisher_inventory_checks_full_membership(self):
+        class FakeClient:
+            def get(self, url):
+                if url.endswith("/10.1145/3534678"):
+                    return json.dumps({"message": {"type": "proceedings", "ISBN": ["9781450393850"]}})
+                if "select=DOI&rows" in url:
+                    return json.dumps({"message": {"total-results": 101, "items": [{"DOI": f"10.1145/3534678.{i}"} for i in range(100)] + [{"DOI": "10.1145/other.1"}]}})
+                return json.dumps({"message": {"items": [{"DOI": f"10.1145/3534678.{i}", "title": [f"Paper {i}"], "published": {"date-parts": [[2022, 8, 14]]}, "author": []} for i in range(100)]}})
+        papers, coverage = Indexer(FakeClient()).kdd_2022_metadata()
+        self.assertEqual(len(papers), 100)
+        self.assertEqual(coverage["expected_count"], 100)
+        self.assertEqual(coverage["metadata_inventory_count"], 101)
+        self.assertTrue(all(p.track == "proceedings-unclassified" for p in papers))
+
     def test_missing_editions(self):
         self.assertFalse(edition_exists("ICCV", 2024))
         self.assertFalse(edition_exists("ECCV", 2025))
         self.assertFalse(edition_exists("NAACL", 2023))
+        self.assertFalse(edition_exists("NAACL", 2026))
+        self.assertTrue(edition_exists("NAACL", 2022))
         self.assertTrue(edition_exists("CVPR", 2023))
 
     def test_declared_total_mismatch_fails_edition(self):

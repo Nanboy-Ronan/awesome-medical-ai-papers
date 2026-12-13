@@ -1,11 +1,6 @@
 {
-  "generated_at": "2026-12-03T17:55:50.946068+00:00",
+  "generated_at": "2026-12-13T09:30:34.927348+00:00",
   "options": {
-    "years": [
-      2023,
-      2024,
-      2025
-    ],
     "venues": [
       "CVPR",
       "NeurIPS",
@@ -19,66 +14,40 @@
       "AAAI",
       "KDD"
     ],
+    "years": [
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "include_findings": true,
+    "catalogs_only": true,
+    "rescreen": false,
+    "abstracts": "none",
+    "data_dir": "data",
+    "report_dir": "reports",
     "readme": "README.md",
     "rules": "config/medical_topics.json",
     "curation": "data/curation.json",
     "cache_dir": ".cache/proceedings",
-    "data_dir": "data",
-    "report_dir": "reports",
-    "workers": 4,
-    "delay": 0.5,
     "offline": true,
     "refresh": false,
-    "include_findings": false,
-    "abstracts": "none",
-    "rescreen": true,
-    "append": false,
-    "curation_sha256": "c99714371efcdb731700527b52c8d06361e8707031509d52c5234b36dd2769aa",
-    "original_index_options": {
-      "years": [
-        2023,
-        2024,
-        2025
-      ],
-      "venues": [
-        "CVPR",
-        "NeurIPS",
-        "ICML",
-        "ICLR",
-        "ICCV",
-        "ECCV",
-        "ACL",
-        "EMNLP",
-        "NAACL",
-        "AAAI",
-        "KDD"
-      ],
-      "readme": "README.md",
-      "rules": "config/medical_topics.json",
-      "cache_dir": ".cache/proceedings",
-      "data_dir": "data",
-      "report_dir": "reports",
-      "workers": 4,
-      "delay": 0.5,
-      "offline": true,
-      "refresh": false,
-      "include_findings": false,
-      "abstracts": "candidates",
-      "rescreen": false
-    }
+    "provenance_note": "Complete 2022–2026 catalogs with separately labeled Findings; previous abstract enrichment joined by normalized full title within venue/year.",
+    "curation_sha256": "c99714371efcdb731700527b52c8d06361e8707031509d52c5234b36dd2769aa"
   },
   "rules_sha256": "d44354d3c864e331702262f5844445db8730491ad93ff4c693bfc52df184f862",
-  "readme_sha256": "fd6e0d8e430fd3129a072e12aeabe59153d7b470ec24f9e15c075ed7be05b389",
-  "paper_count": 72253,
-  "abstract_count": 60655,
+  "readme_sha256": "b12be64aefe6b7f9a627a39390a59573fa2c204d4d4203eca97dce2514914fa2",
+  "paper_count": 127810,
+  "abstract_count": 81863,
   "readme_paper_count": 1738,
   "readme_matched_count": 1738,
-  "candidate_count": 5062,
+  "candidate_count": 9335,
   "decisions": {
-    "not_flagged": 64944,
-    "out_of_scope": 280,
-    "candidate": 1806,
-    "review": 5223
+    "not_flagged": 116076,
+    "candidate": 3632,
+    "review": 7670,
+    "out_of_scope": 432
   },
   "curation_counts": {
     "include": 1553,
@@ -90,20 +59,31 @@
   "coverage": [
     {
       "venue": "CVPR",
+      "year": 2022,
+      "status": "indexed",
+      "sources": [
+        "https://openaccess.thecvf.com/CVPR2022?day=all"
+      ],
+      "notes": [],
+      "expected_count": null,
+      "catalog_kind": "official_proceedings",
+      "paper_count": 2074,
+      "abstract_count": 0,
+      "count_check": "no_independent_total",
+      "candidate_count": 39,
+      "review_count": 12,
+      "already_listed_count": 0
+    },
+    {
+      "venue": "CVPR",
       "year": 2023,
       "status": "indexed",
       "sources": [
         "https://openaccess.thecvf.com/CVPR2023?day=all"
       ],
-      "notes": [
-        "Bulk abstracts matched 2347/2353 proceedings titles; unmatched titles remain indexed."
-      ],
+      "notes": [],
       "expected_count": null,
       "catalog_kind": "official_proceedings",
-      "supplement_url": "https://cvpr.thecvf.com/static/virtual/data/cvpr-2023-orals-posters.json",
-      "supplement_unique_count": 2359,
-      "supplement_raw_count": 2359,
-      "supplement_matched_count": 2347,
       "paper_count": 2353,
       "abstract_count": 2347,
       "count_check": "no_independent_total",
@@ -118,15 +98,9 @@
       "sources": [
         "https://openaccess.thecvf.com/CVPR2024?day=all"
       ],
-      "notes": [
-        "Bulk abstracts matched 2713/2716 proceedings titles; unmatched titles remain indexed."
-      ],
+      "notes": [],
       "expected_count": null,
       "catalog_kind": "official_proceedings",
-      "supplement_url": "https://cvpr.thecvf.com/static/virtual/data/cvpr-2024-orals-posters.json",
-      "supplement_unique_count": 2716,
-      "supplement_raw_count": 2806,
-      "supplement_matched_count": 2713,
       "paper_count": 2716,
       "abstract_count": 2713,
       "count_check": "no_independent_total",
@@ -141,15 +115,9 @@
       "sources": [
         "https://openaccess.thecvf.com/CVPR2025?day=all"
       ],
-      "notes": [
-        "Bulk abstracts matched 2866/2871 proceedings titles; unmatched titles remain indexed."
-      ],
+      "notes": [],
       "expected_count": null,
       "catalog_kind": "official_proceedings",
-      "supplement_url": "https://cvpr.thecvf.com/static/virtual/data/cvpr-2025-orals-posters.json",
-      "supplement_unique_count": 2871,
-      "supplement_raw_count": 2966,
-      "supplement_matched_count": 2866,
       "paper_count": 2871,
       "abstract_count": 2866,
       "count_check": "no_independent_total",
@@ -158,21 +126,49 @@
       "already_listed_count": 89
     },
     {
+      "venue": "CVPR",
+      "year": 2026,
+      "status": "indexed",
+      "sources": [
+        "https://openaccess.thecvf.com/CVPR2026?day=all"
+      ],
+      "notes": [],
+      "expected_count": null,
+      "catalog_kind": "official_proceedings",
+      "paper_count": 4042,
+      "abstract_count": 0,
+      "count_check": "no_independent_total",
+      "candidate_count": 163,
+      "review_count": 39,
+      "already_listed_count": 0
+    },
+    {
+      "venue": "NeurIPS",
+      "year": 2022,
+      "status": "indexed",
+      "sources": [
+        "https://proceedings.neurips.cc/paper_files/paper/2022"
+      ],
+      "notes": [],
+      "expected_count": 2834,
+      "catalog_kind": "official_proceedings",
+      "paper_count": 2834,
+      "abstract_count": 0,
+      "count_check": "matches_declared_total",
+      "candidate_count": 44,
+      "review_count": 30,
+      "already_listed_count": 0
+    },
+    {
       "venue": "NeurIPS",
       "year": 2023,
       "status": "indexed",
       "sources": [
         "https://proceedings.neurips.cc/paper_files/paper/2023"
       ],
-      "notes": [
-        "Bulk abstracts matched 3539/3540 proceedings titles; unmatched titles remain indexed."
-      ],
+      "notes": [],
       "expected_count": 3540,
       "catalog_kind": "official_proceedings",
-      "supplement_url": "https://neurips.cc/static/virtual/data/neurips-2023-orals-posters.json",
-      "supplement_unique_count": 3584,
-      "supplement_raw_count": 3661,
-      "supplement_matched_count": 3539,
       "paper_count": 3540,
       "abstract_count": 3539,
       "count_check": "matches_declared_total",
@@ -187,15 +183,9 @@
       "sources": [
         "https://proceedings.neurips.cc/paper_files/paper/2024"
       ],
-      "notes": [
-        "Bulk abstracts matched 4492/4493 proceedings titles; unmatched titles remain indexed."
-      ],
+      "notes": [],
       "expected_count": 4493,
       "catalog_kind": "official_proceedings",
-      "supplement_url": "https://neurips.cc/static/virtual/data/neurips-2024-orals-posters.json",
-      "supplement_unique_count": 4537,
-      "supplement_raw_count": 4610,
-      "supplement_matched_count": 4492,
       "paper_count": 4493,
       "abstract_count": 4493,
       "count_check": "matches_declared_total",
@@ -210,15 +200,9 @@
       "sources": [
         "https://proceedings.neurips.cc/paper_files/paper/2025/vol38-main-conference"
       ],
-      "notes": [
-        "Bulk abstracts matched 5776/5823 proceedings titles; unmatched titles remain indexed."
-      ],
+      "notes": [],
       "expected_count": 5823,
       "catalog_kind": "official_proceedings",
-      "supplement_url": "https://neurips.cc/static/virtual/data/neurips-2025-orals-posters.json",
-      "supplement_unique_count": 5858,
-      "supplement_raw_count": 6002,
-      "supplement_matched_count": 5776,
       "paper_count": 5823,
       "abstract_count": 5777,
       "count_check": "matches_declared_total",
@@ -249,20 +233,31 @@
     },
     {
       "venue": "ICML",
+      "year": 2022,
+      "status": "indexed",
+      "sources": [
+        "https://proceedings.mlr.press/v162/"
+      ],
+      "notes": [],
+      "expected_count": null,
+      "catalog_kind": "official_proceedings",
+      "paper_count": 1233,
+      "abstract_count": 0,
+      "count_check": "no_independent_total",
+      "candidate_count": 8,
+      "review_count": 10,
+      "already_listed_count": 0
+    },
+    {
+      "venue": "ICML",
       "year": 2023,
       "status": "indexed",
       "sources": [
         "https://proceedings.mlr.press/v202/"
       ],
-      "notes": [
-        "Bulk abstracts matched 1825/1828 proceedings titles; unmatched titles remain indexed."
-      ],
+      "notes": [],
       "expected_count": null,
       "catalog_kind": "official_proceedings",
-      "supplement_url": "https://icml.cc/static/virtual/data/icml-2023-orals-posters.json",
-      "supplement_unique_count": 1865,
-      "supplement_raw_count": 2020,
-      "supplement_matched_count": 1825,
       "paper_count": 1828,
       "abstract_count": 1825,
       "count_check": "no_independent_total",
@@ -277,15 +272,9 @@
       "sources": [
         "https://proceedings.mlr.press/v235/"
       ],
-      "notes": [
-        "Bulk abstracts matched 2600/2610 proceedings titles; unmatched titles remain indexed."
-      ],
+      "notes": [],
       "expected_count": null,
       "catalog_kind": "official_proceedings",
-      "supplement_url": "https://icml.cc/static/virtual/data/icml-2024-orals-posters.json",
-      "supplement_unique_count": 2634,
-      "supplement_raw_count": 2778,
-      "supplement_matched_count": 2600,
       "paper_count": 2610,
       "abstract_count": 2600,
       "count_check": "no_independent_total",
@@ -300,21 +289,52 @@
       "sources": [
         "https://proceedings.mlr.press/v267/"
       ],
-      "notes": [
-        "Bulk abstracts matched 3310/3330 proceedings titles; unmatched titles remain indexed."
-      ],
+      "notes": [],
       "expected_count": null,
       "catalog_kind": "official_proceedings",
-      "supplement_url": "https://icml.cc/static/virtual/data/icml-2025-orals-posters.json",
-      "supplement_unique_count": 3339,
-      "supplement_raw_count": 3459,
-      "supplement_matched_count": 3310,
       "paper_count": 3330,
       "abstract_count": 3310,
       "count_check": "no_independent_total",
       "candidate_count": 57,
       "review_count": 253,
       "already_listed_count": 52
+    },
+    {
+      "venue": "ICML",
+      "year": 2026,
+      "status": "indexed",
+      "sources": [
+        "https://proceedings.mlr.press/v306/"
+      ],
+      "notes": [],
+      "expected_count": null,
+      "catalog_kind": "official_proceedings",
+      "paper_count": 6552,
+      "abstract_count": 0,
+      "count_check": "no_independent_total",
+      "candidate_count": 160,
+      "review_count": 80,
+      "already_listed_count": 0
+    },
+    {
+      "venue": "ICLR",
+      "year": 2022,
+      "status": "indexed",
+      "sources": [
+        "https://iclr.cc/static/virtual/data/iclr-2022-orals-posters.json"
+      ],
+      "notes": [
+        "ICLR 2022–2023 have no proceedings.iclr.cc year catalogs; uses official accepted presentations, deduplicating oral/poster entries."
+      ],
+      "expected_count": null,
+      "catalog_kind": "official_accepted_presentations",
+      "raw_presentation_count": 1150,
+      "paper_count": 1095,
+      "abstract_count": 1095,
+      "count_check": "no_independent_total",
+      "candidate_count": 8,
+      "review_count": 81,
+      "already_listed_count": 0
     },
     {
       "venue": "ICLR",
@@ -324,7 +344,7 @@
         "https://iclr.cc/static/virtual/data/iclr-2023-orals-posters.json"
       ],
       "notes": [
-        "ICLR 2023 has no proceedings.iclr.cc year catalog; uses official accepted presentations, deduplicating oral/poster entries."
+        "ICLR 2022–2023 have no proceedings.iclr.cc year catalogs; uses official accepted presentations, deduplicating oral/poster entries."
       ],
       "expected_count": null,
       "catalog_kind": "official_accepted_presentations",
@@ -346,10 +366,6 @@
       "notes": [],
       "expected_count": 2260,
       "catalog_kind": "official_proceedings",
-      "supplement_url": "https://iclr.cc/static/virtual/data/iclr-2024-orals-posters.json",
-      "supplement_unique_count": 2296,
-      "supplement_raw_count": 2382,
-      "supplement_matched_count": 2260,
       "paper_count": 2260,
       "abstract_count": 2260,
       "count_check": "matches_declared_total",
@@ -367,10 +383,6 @@
       "notes": [],
       "expected_count": 3703,
       "catalog_kind": "official_proceedings",
-      "supplement_url": "https://iclr.cc/static/virtual/data/iclr-2025-orals-posters.json",
-      "supplement_unique_count": 3830,
-      "supplement_raw_count": 4040,
-      "supplement_matched_count": 3703,
       "paper_count": 3703,
       "abstract_count": 3703,
       "count_check": "matches_declared_total",
@@ -379,18 +391,46 @@
       "already_listed_count": 52
     },
     {
+      "venue": "ICLR",
+      "year": 2026,
+      "status": "indexed",
+      "sources": [
+        "https://proceedings.iclr.cc/paper_files/paper/2026"
+      ],
+      "notes": [],
+      "expected_count": 5351,
+      "catalog_kind": "official_proceedings",
+      "paper_count": 5351,
+      "abstract_count": 0,
+      "count_check": "matches_declared_total",
+      "candidate_count": 142,
+      "review_count": 55,
+      "already_listed_count": 0
+    },
+    {
+      "venue": "ICCV",
+      "year": 2022,
+      "status": "not_held",
+      "sources": [],
+      "notes": [],
+      "expected_count": null,
+      "catalog_kind": "official_proceedings",
+      "paper_count": 0,
+      "abstract_count": 0,
+      "candidate_count": 0,
+      "review_count": 0,
+      "already_listed_count": 0
+    },
+    {
       "venue": "ICCV",
       "year": 2023,
       "status": "indexed",
       "sources": [
         "https://openaccess.thecvf.com/ICCV2023?day=all"
       ],
-      "notes": [
-        "Abstract supplement unavailable: Not cached in offline mode: https://iccv.thecvf.com/static/virtual/data/iccv-2023-orals-posters.json"
-      ],
+      "notes": [],
       "expected_count": null,
       "catalog_kind": "official_proceedings",
-      "supplement_url": "https://iccv.thecvf.com/static/virtual/data/iccv-2023-orals-posters.json",
       "paper_count": 2156,
       "abstract_count": 57,
       "count_check": "no_independent_total",
@@ -419,21 +459,46 @@
       "sources": [
         "https://openaccess.thecvf.com/ICCV2025?day=all"
       ],
-      "notes": [
-        "Bulk abstracts matched 2683/2701 proceedings titles; unmatched titles remain indexed."
-      ],
+      "notes": [],
       "expected_count": null,
       "catalog_kind": "official_proceedings",
-      "supplement_url": "https://iccv.thecvf.com/static/virtual/data/iccv-2025-orals-posters.json",
-      "supplement_unique_count": 2701,
-      "supplement_raw_count": 2765,
-      "supplement_matched_count": 2683,
       "paper_count": 2701,
       "abstract_count": 2684,
       "count_check": "no_independent_total",
       "candidate_count": 85,
       "review_count": 146,
       "already_listed_count": 86
+    },
+    {
+      "venue": "ICCV",
+      "year": 2026,
+      "status": "not_held",
+      "sources": [],
+      "notes": [],
+      "expected_count": null,
+      "catalog_kind": "official_proceedings",
+      "paper_count": 0,
+      "abstract_count": 0,
+      "candidate_count": 0,
+      "review_count": 0,
+      "already_listed_count": 0
+    },
+    {
+      "venue": "ECCV",
+      "year": 2022,
+      "status": "indexed",
+      "sources": [
+        "https://www.ecva.net/papers.php"
+      ],
+      "notes": [],
+      "expected_count": null,
+      "catalog_kind": "official_proceedings",
+      "paper_count": 1645,
+      "abstract_count": 0,
+      "count_check": "no_independent_total",
+      "candidate_count": 23,
+      "review_count": 9,
+      "already_listed_count": 0
     },
     {
       "venue": "ECCV",
@@ -456,15 +521,9 @@
       "sources": [
         "https://www.ecva.net/papers.php"
       ],
-      "notes": [
-        "Bulk abstracts matched 2386/2387 proceedings titles; unmatched titles remain indexed."
-      ],
+      "notes": [],
       "expected_count": null,
       "catalog_kind": "official_proceedings",
-      "supplement_url": "https://eccv.ecva.net/static/virtual/data/eccv-2024-orals-posters.json",
-      "supplement_unique_count": 2387,
-      "supplement_raw_count": 2587,
-      "supplement_matched_count": 2386,
       "paper_count": 2387,
       "abstract_count": 2386,
       "count_check": "no_independent_total",
@@ -487,20 +546,60 @@
       "already_listed_count": 0
     },
     {
-      "venue": "ACL",
-      "year": 2023,
+      "venue": "ECCV",
+      "year": 2026,
       "status": "indexed",
       "sources": [
-        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2023.acl.xml"
+        "https://www.ecva.net/papers.php",
+        "https://eccv.ecva.net/static/virtual/data/eccv-2026-orals-posters.json"
+      ],
+      "notes": [
+        "ECVA archive has no 2026 papers at retrieval; official ECCV 2026 accepted-presentation export supplies membership."
+      ],
+      "expected_count": null,
+      "catalog_kind": "official_accepted_presentations",
+      "raw_presentation_count": 2997,
+      "paper_count": 2834,
+      "abstract_count": 0,
+      "count_check": "no_independent_total",
+      "candidate_count": 103,
+      "review_count": 30,
+      "already_listed_count": 0
+    },
+    {
+      "venue": "ACL",
+      "year": 2022,
+      "status": "indexed",
+      "sources": [
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2022.acl.xml",
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2022.findings.xml"
       ],
       "notes": [],
       "expected_count": null,
       "catalog_kind": "official_proceedings",
-      "paper_count": 1075,
-      "abstract_count": 1075,
+      "paper_count": 1031,
+      "abstract_count": 1031,
       "count_check": "no_independent_total",
-      "candidate_count": 18,
-      "review_count": 52,
+      "candidate_count": 17,
+      "review_count": 60,
+      "already_listed_count": 0
+    },
+    {
+      "venue": "ACL",
+      "year": 2023,
+      "status": "indexed",
+      "sources": [
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2023.acl.xml",
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2023.findings.xml"
+      ],
+      "notes": [],
+      "expected_count": null,
+      "catalog_kind": "official_proceedings",
+      "paper_count": 1976,
+      "abstract_count": 1976,
+      "count_check": "no_independent_total",
+      "candidate_count": 28,
+      "review_count": 112,
       "already_listed_count": 21
     },
     {
@@ -508,16 +607,17 @@
       "year": 2024,
       "status": "indexed",
       "sources": [
-        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2024.acl.xml"
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2024.acl.xml",
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2024.findings.xml"
       ],
       "notes": [],
       "expected_count": null,
       "catalog_kind": "official_proceedings",
-      "paper_count": 940,
-      "abstract_count": 939,
+      "paper_count": 1915,
+      "abstract_count": 1892,
       "count_check": "no_independent_total",
-      "candidate_count": 13,
-      "review_count": 54,
+      "candidate_count": 43,
+      "review_count": 102,
       "already_listed_count": 11
     },
     {
@@ -525,33 +625,71 @@
       "year": 2025,
       "status": "indexed",
       "sources": [
-        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2025.acl.xml"
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2025.acl.xml",
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2025.findings.xml"
       ],
       "notes": [],
       "expected_count": null,
       "catalog_kind": "official_proceedings",
-      "paper_count": 1699,
-      "abstract_count": 1699,
+      "paper_count": 3086,
+      "abstract_count": 3086,
       "count_check": "no_independent_total",
-      "candidate_count": 41,
-      "review_count": 128,
+      "candidate_count": 92,
+      "review_count": 217,
       "already_listed_count": 45
+    },
+    {
+      "venue": "ACL",
+      "year": 2026,
+      "status": "indexed",
+      "sources": [
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2026.acl.xml",
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2026.findings.xml"
+      ],
+      "notes": [],
+      "expected_count": null,
+      "catalog_kind": "official_proceedings",
+      "paper_count": 4459,
+      "abstract_count": 4453,
+      "count_check": "no_independent_total",
+      "candidate_count": 186,
+      "review_count": 540,
+      "already_listed_count": 0
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2022,
+      "status": "indexed",
+      "sources": [
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2022.emnlp.xml",
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2022.findings.xml"
+      ],
+      "notes": [],
+      "expected_count": null,
+      "catalog_kind": "official_proceedings",
+      "paper_count": 1376,
+      "abstract_count": 1374,
+      "count_check": "no_independent_total",
+      "candidate_count": 28,
+      "review_count": 77,
+      "already_listed_count": 0
     },
     {
       "venue": "EMNLP",
       "year": 2023,
       "status": "indexed",
       "sources": [
-        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2023.emnlp.xml"
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2023.emnlp.xml",
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2023.findings.xml"
       ],
       "notes": [],
       "expected_count": null,
       "catalog_kind": "official_proceedings",
-      "paper_count": 1047,
-      "abstract_count": 1047,
+      "paper_count": 2106,
+      "abstract_count": 2106,
       "count_check": "no_independent_total",
-      "candidate_count": 27,
-      "review_count": 68,
+      "candidate_count": 47,
+      "review_count": 120,
       "already_listed_count": 30
     },
     {
@@ -559,16 +697,17 @@
       "year": 2024,
       "status": "indexed",
       "sources": [
-        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2024.emnlp.xml"
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2024.emnlp.xml",
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2024.findings.xml"
       ],
       "notes": [],
       "expected_count": null,
       "catalog_kind": "official_proceedings",
-      "paper_count": 1268,
-      "abstract_count": 1237,
+      "paper_count": 2271,
+      "abstract_count": 2213,
       "count_check": "no_independent_total",
-      "candidate_count": 42,
-      "review_count": 71,
+      "candidate_count": 74,
+      "review_count": 133,
       "already_listed_count": 40
     },
     {
@@ -576,17 +715,54 @@
       "year": 2025,
       "status": "indexed",
       "sources": [
-        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2025.emnlp.xml"
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2025.emnlp.xml",
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2025.findings.xml"
       ],
       "notes": [],
       "expected_count": null,
       "catalog_kind": "official_proceedings",
-      "paper_count": 1809,
-      "abstract_count": 1809,
+      "paper_count": 3214,
+      "abstract_count": 3211,
       "count_check": "no_independent_total",
-      "candidate_count": 53,
-      "review_count": 123,
+      "candidate_count": 98,
+      "review_count": 227,
       "already_listed_count": 50
+    },
+    {
+      "venue": "EMNLP",
+      "year": 2026,
+      "status": "indexed",
+      "sources": [
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2026.emnlp.xml",
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2026.findings.xml"
+      ],
+      "notes": [],
+      "expected_count": null,
+      "catalog_kind": "official_proceedings",
+      "paper_count": 5182,
+      "abstract_count": 5182,
+      "count_check": "no_independent_total",
+      "candidate_count": 328,
+      "review_count": 842,
+      "already_listed_count": 0
+    },
+    {
+      "venue": "NAACL",
+      "year": 2022,
+      "status": "indexed",
+      "sources": [
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2022.naacl.xml",
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2022.findings.xml"
+      ],
+      "notes": [],
+      "expected_count": null,
+      "catalog_kind": "official_proceedings",
+      "paper_count": 651,
+      "abstract_count": 651,
+      "count_check": "no_independent_total",
+      "candidate_count": 13,
+      "review_count": 45,
+      "already_listed_count": 0
     },
     {
       "venue": "NAACL",
@@ -607,16 +783,17 @@
       "year": 2024,
       "status": "indexed",
       "sources": [
-        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2024.naacl.xml"
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2024.naacl.xml",
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2024.findings.xml"
       ],
       "notes": [],
       "expected_count": null,
       "catalog_kind": "official_proceedings",
-      "paper_count": 562,
-      "abstract_count": 562,
+      "paper_count": 858,
+      "abstract_count": 848,
       "count_check": "no_independent_total",
-      "candidate_count": 14,
-      "review_count": 38,
+      "candidate_count": 20,
+      "review_count": 47,
       "already_listed_count": 17
     },
     {
@@ -624,17 +801,68 @@
       "year": 2025,
       "status": "indexed",
       "sources": [
-        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2025.naacl.xml"
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2025.naacl.xml",
+        "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2025.findings.xml"
       ],
       "notes": [],
       "expected_count": null,
       "catalog_kind": "official_proceedings",
-      "paper_count": 718,
-      "abstract_count": 695,
+      "paper_count": 1193,
+      "abstract_count": 1153,
       "count_check": "no_independent_total",
-      "candidate_count": 19,
-      "review_count": 42,
+      "candidate_count": 35,
+      "review_count": 64,
       "already_listed_count": 19
+    },
+    {
+      "venue": "NAACL",
+      "year": 2026,
+      "status": "not_held",
+      "sources": [],
+      "notes": [],
+      "expected_count": null,
+      "catalog_kind": "official_proceedings",
+      "paper_count": 0,
+      "abstract_count": 0,
+      "candidate_count": 0,
+      "review_count": 0,
+      "already_listed_count": 0
+    },
+    {
+      "venue": "AAAI",
+      "year": 2022,
+      "status": "indexed",
+      "sources": [
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/507",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/508",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/509",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/510",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/511",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/512",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/513",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/514",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/519",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/520"
+      ],
+      "notes": [
+        "Includes technical and special-track volumes, retaining section labels; excludes co-located IAAI/EAAI and student-only volumes."
+      ],
+      "expected_count": null,
+      "catalog_kind": "official_proceedings",
+      "archive_pages": [
+        "https://ojs.aaai.org/index.php/AAAI/issue/archive",
+        "https://ojs.aaai.org/index.php/AAAI/issue/archive/2",
+        "https://ojs.aaai.org/index.php/AAAI/issue/archive/3",
+        "https://ojs.aaai.org/index.php/AAAI/issue/archive/4",
+        "https://ojs.aaai.org/index.php/AAAI/issue/archive/5"
+      ],
+      "issue_count": 10,
+      "paper_count": 1319,
+      "abstract_count": 0,
+      "count_check": "no_independent_total",
+      "candidate_count": 25,
+      "review_count": 5,
+      "already_listed_count": 0
     },
     {
       "venue": "AAAI",
@@ -775,6 +1003,128 @@
       "already_listed_count": 124
     },
     {
+      "venue": "AAAI",
+      "year": 2026,
+      "status": "indexed",
+      "sources": [
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/683",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/684",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/685",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/686",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/687",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/733",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/688",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/689",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/690",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/691",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/692",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/693",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/694",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/695",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/696",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/697",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/698",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/699",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/700",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/701",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/702",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/703",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/704",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/705",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/707",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/708",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/709",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/710",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/711",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/712",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/713",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/714",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/715",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/716",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/717",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/718",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/719",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/720",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/721",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/722",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/723",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/724",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/725",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/726",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/727",
+        "https://ojs.aaai.org/index.php/AAAI/issue/view/728"
+      ],
+      "notes": [
+        "Includes technical and special-track volumes, retaining section labels; excludes co-located IAAI/EAAI and student-only volumes."
+      ],
+      "expected_count": null,
+      "catalog_kind": "official_proceedings",
+      "archive_pages": [
+        "https://ojs.aaai.org/index.php/AAAI/issue/archive",
+        "https://ojs.aaai.org/index.php/AAAI/issue/archive/2",
+        "https://ojs.aaai.org/index.php/AAAI/issue/archive/3",
+        "https://ojs.aaai.org/index.php/AAAI/issue/archive/4",
+        "https://ojs.aaai.org/index.php/AAAI/issue/archive/5"
+      ],
+      "issue_count": 46,
+      "paper_count": 4436,
+      "abstract_count": 0,
+      "count_check": "no_independent_total",
+      "candidate_count": 227,
+      "review_count": 46,
+      "already_listed_count": 0
+    },
+    {
+      "venue": "KDD",
+      "year": 2022,
+      "status": "indexed",
+      "sources": [
+        "https://api.crossref.org/works/10.1145/3534678",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=%2A",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY0NTU3ODA0ODAwMCwxMC4xMTQ1JTJGMzQ3ODQzMi4zNDk5MjIy",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1MDI3NjQ4NzAwMCwxMC4xMTQ1JTJGMzUxMjg1MC4zNTEyODY4",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1MTE2MzY5ODAwMCwxMC4xMTQ1JTJGMzQ5MTEwMi4zNTE3NDQ4",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1MTcxNzAxOTAwMCwxMC4xMTQ1JTJGMzUyODQxNi4zNTMwODY2",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1NDAzNTk4NDAwMCwxMC4xMTQ1JTJGMzUyMzI4Ni4zNTI0NTIx",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1NDk4NjgyOTAwMCwxMC4xMTQ1JTJGMzUxNDIyMS4zNTE3ODg3",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1NTg0MzI3NTAwMCwxMC4xMTQ1JTJGMzUyOTgzNi4zNTI5ODU1",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1NzAyNjk2MTAwMCwxMC4xMTQ1JTJGMzQ3NjQ0Ni4zNTM1NDkz",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1NzI5ODE4MzAwMCwxMC4xMTQ1JTJGMzQ5MTQxOC4zNTM1MTQ0",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1ODE3OTY3NzAwMCwxMC4xMTQ1JTJGMzUzNTc4Mi4zNTM1ODQ4",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1ODc3MzkxMDAwMCwxMC4xMTQ1JTJGMzUzNTc1Ni4zNTM1NzY2",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2MDMzMTE3MjAwMCwxMC4xMTQ1JTJGMzUzNDY3OC4zNTM5MTU3",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2MDkyNTMxNzAwMCwxMC4xMTQ1JTJGMzU0NjAwMC4zNTQ2MDEz",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2MjgyNjAyODAwMCwxMC4xMTQ1JTJGMzU0NTgzOS4zNTQ1ODU3",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2NDIwNzQxMjAwMCwxMC4xMTQ1JTJGMzU0NjE1NS4zNTQ2NzAy",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2NTQxNjU4MTAwMCwxMC4xMTQ1JTJGMzUwMzE2MS4zNTQ3Nzc2",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2NTg4MzM0MjAwMCwxMC4xMTQ1JTJGMzUxMTgwOC4zNTU3NDUx",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2NjE5NjE4ODAwMCwxMC4xMTQ1JTJGMzUxMDQ1NC4zNTI4NjQ0",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2Njk2MDkwNTAwMCwxMC4xMTQ1JTJGMzUyNjExNC4zNTU4NzI1",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2Nzg2MzA5NzAwMCwxMC4xMTQ1JTJGMzUwMDg2OC4zNTU5NDQ4",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2OTAzOTQ2NzAwMCwxMC4xMTQ1JTJGMzU2MzczNy4zNTYzNzQ2",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY3MDAyOTI4OTAwMCwxMC4xMTQ1JTJGMzU2NDYyNS4zNTY3OTkw",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY3MTc5MzY2MTAwMCwxMC4xMTQ1JTJGMzUyNDUwMS4zNTI3NjA2",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY3NDYwMzQzMDAwMCwxMC4xMTQ1JTJGMzU2MDkwNS4zNTY3NzYy",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY3ODE2Mzg3OTAwMCwxMC4xMTQ1JTJGMzU0NTk0Ny4zNTY5NjIz",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY4MDIxNDQwNDAwMCwxMC4xMTQ1JTJGMzU3NzUzMC4zNTc3NTc2",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY4MzY2MjA4MjAwMCwxMC4xMTQ1JTJGMzU4NDIwMi4zNTg0MjA1",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY5OTAyNzc3MTAwMCwxMC4xMTQ1JTJGMzU4ODM0MC4zNTg4MzU2",
+        "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-08-14,until-pub-date:2022-08-14,type:proceedings-article&rows=1000&select=DOI,title,author,abstract,published,container-title,type"
+      ],
+      "notes": [
+        "Official KDD schedule JSON endpoints return 404. Membership uses ACM-deposited Crossref proceedings metadata, enumerating the full ACM 2022 DOI inventory and selecting the verified proceedings DOI prefix/year. Tracks remain unclassified and may include additional proceedings formats; metadata count does not establish an independent accepted-research total."
+      ],
+      "expected_count": 534,
+      "catalog_kind": "publisher_deposited_proceedings_metadata",
+      "metadata_inventory_count": 28140,
+      "paper_count": 534,
+      "abstract_count": 0,
+      "count_check": "matches_declared_total",
+      "candidate_count": 21,
+      "review_count": 11,
+      "already_listed_count": 0
+    },
+    {
       "venue": "KDD",
       "year": 2023,
       "status": "indexed",
@@ -834,6 +1184,26 @@
       "candidate_count": 31,
       "review_count": 11,
       "already_listed_count": 27
+    },
+    {
+      "venue": "KDD",
+      "year": 2026,
+      "status": "indexed",
+      "sources": [
+        "https://kdd2026.kdd.org/papers/"
+      ],
+      "notes": [
+        "Both February and July acceptance cycles; research, ADS, datasets and benchmarks, AI for sciences, and blue-sky ideas tracks retained separately."
+      ],
+      "expected_count": null,
+      "catalog_kind": "official_accepted_paper_lists",
+      "raw_presentation_count": 1415,
+      "paper_count": 1408,
+      "abstract_count": 0,
+      "count_check": "no_independent_total",
+      "candidate_count": 81,
+      "review_count": 29,
+      "already_listed_count": 0
     }
   ],
   "unmatched_readme": [],
@@ -1076,6 +1446,14 @@
       "fetched_at": "2026-10-29T16:28:02.887562+00:00",
       "sha256": "414cf26872f7cee9cfcbdc04260594efe3f94583ff21b03502cb84dfb083fb0a",
       "bytes": 35980,
+      "cached": true
+    },
+    {
+      "url": "https://api.crossref.org/works/10.1145/3534678",
+      "resolved_url": "https://api.crossref.org/works/10.1145/3534678",
+      "fetched_at": "2026-12-13T09:16:22.132608+00:00",
+      "sha256": "87bc5dcbb5e18f28cadf5650c4dcb0cda1798c7d1d7f9f7c436f4b3b2e802f4a",
+      "bytes": 1631,
       "cached": true
     },
     {
@@ -1415,6 +1793,246 @@
       "cached": true
     },
     {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=%2A",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=%2A",
+      "fetched_at": "2026-12-13T09:25:15.069086+00:00",
+      "sha256": "098130dc951cb4f84cc63ce9b87a015b67dbaefd046b7fa16fd3534c195b7484",
+      "bytes": 35261,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY0NTU3ODA0ODAwMCwxMC4xMTQ1JTJGMzQ3ODQzMi4zNDk5MjIy",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY0NTU3ODA0ODAwMCwxMC4xMTQ1JTJGMzQ3ODQzMi4zNDk5MjIy",
+      "fetched_at": "2026-12-13T09:25:22.163324+00:00",
+      "sha256": "e033e66ac4b5b2a2376194f4b1e71a190c9e3302f56a0f9e53e0488c076ba149",
+      "bytes": 35021,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1MDI3NjQ4NzAwMCwxMC4xMTQ1JTJGMzUxMjg1MC4zNTEyODY4",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1MDI3NjQ4NzAwMCwxMC4xMTQ1JTJGMzUxMjg1MC4zNTEyODY4",
+      "fetched_at": "2026-12-13T09:25:23.932187+00:00",
+      "sha256": "da5509fa187437ec6a4f2534b25a46c9bd6db52d55e2843d334a4bc90c9599a0",
+      "bytes": 35229,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1MTE2MzY5ODAwMCwxMC4xMTQ1JTJGMzQ5MTEwMi4zNTE3NDQ4",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1MTE2MzY5ODAwMCwxMC4xMTQ1JTJGMzQ5MTEwMi4zNTE3NDQ4",
+      "fetched_at": "2026-12-13T09:25:26.589019+00:00",
+      "sha256": "e52220b02e1ef22bbba8e3d9349e7e80653775f1a96f39f139c52ab20795f820",
+      "bytes": 35261,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1MTcxNzAxOTAwMCwxMC4xMTQ1JTJGMzUyODQxNi4zNTMwODY2",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1MTcxNzAxOTAwMCwxMC4xMTQ1JTJGMzUyODQxNi4zNTMwODY2",
+      "fetched_at": "2026-12-13T09:25:31.233831+00:00",
+      "sha256": "a51f5212329d3aba6328e62f051f84b3b54d817201fbffea7d507c86846e14f7",
+      "bytes": 34933,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1NDAzNTk4NDAwMCwxMC4xMTQ1JTJGMzUyMzI4Ni4zNTI0NTIx",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1NDAzNTk4NDAwMCwxMC4xMTQ1JTJGMzUyMzI4Ni4zNTI0NTIx",
+      "fetched_at": "2026-12-13T09:25:37.100617+00:00",
+      "sha256": "26d38ee2cacc2b99b66dba7cd53d9885f68750bb61686a777757dbf59f3ba142",
+      "bytes": 35149,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1NDk4NjgyOTAwMCwxMC4xMTQ1JTJGMzUxNDIyMS4zNTE3ODg3",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1NDk4NjgyOTAwMCwxMC4xMTQ1JTJGMzUxNDIyMS4zNTE3ODg3",
+      "fetched_at": "2026-12-13T09:25:38.669156+00:00",
+      "sha256": "12338477c67f90d377dd388bee2ad61b7741fe6c8e03ce12cb34f03b370fc0e7",
+      "bytes": 35157,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1NTg0MzI3NTAwMCwxMC4xMTQ1JTJGMzUyOTgzNi4zNTI5ODU1",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1NTg0MzI3NTAwMCwxMC4xMTQ1JTJGMzUyOTgzNi4zNTI5ODU1",
+      "fetched_at": "2026-12-13T09:25:45.788332+00:00",
+      "sha256": "68c62c4e0e6e08490603da6029a69763b5f85d2d0090ec3a05bebd6028098dc9",
+      "bytes": 35117,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1NzAyNjk2MTAwMCwxMC4xMTQ1JTJGMzQ3NjQ0Ni4zNTM1NDkz",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1NzAyNjk2MTAwMCwxMC4xMTQ1JTJGMzQ3NjQ0Ni4zNTM1NDkz",
+      "fetched_at": "2026-12-13T09:25:49.627944+00:00",
+      "sha256": "2eb03b25069782ca53b9f16e138340d3a3152c94fa8396200ec26367d54c48d4",
+      "bytes": 35261,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1NzI5ODE4MzAwMCwxMC4xMTQ1JTJGMzQ5MTQxOC4zNTM1MTQ0",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1NzI5ODE4MzAwMCwxMC4xMTQ1JTJGMzQ5MTQxOC4zNTM1MTQ0",
+      "fetched_at": "2026-12-13T09:25:52.154336+00:00",
+      "sha256": "87892e2ec8438cf6a75f7f9d5619e0900b4aced958eeab046fe0aa4c4f85d978",
+      "bytes": 35261,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1ODE3OTY3NzAwMCwxMC4xMTQ1JTJGMzUzNTc4Mi4zNTM1ODQ4",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1ODE3OTY3NzAwMCwxMC4xMTQ1JTJGMzUzNTc4Mi4zNTM1ODQ4",
+      "fetched_at": "2026-12-13T09:25:55.756003+00:00",
+      "sha256": "63be481692ab8f6532758e21af4f416e52d90479ace8c0087d43dc7993d502e7",
+      "bytes": 35261,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1ODc3MzkxMDAwMCwxMC4xMTQ1JTJGMzUzNTc1Ni4zNTM1NzY2",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY1ODc3MzkxMDAwMCwxMC4xMTQ1JTJGMzUzNTc1Ni4zNTM1NzY2",
+      "fetched_at": "2026-12-13T09:25:58.457650+00:00",
+      "sha256": "f78c292f92edaf85734c587eba4dccd32682cac105094c1734eb518b71f7052b",
+      "bytes": 35165,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2MDMzMTE3MjAwMCwxMC4xMTQ1JTJGMzUzNDY3OC4zNTM5MTU3",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2MDMzMTE3MjAwMCwxMC4xMTQ1JTJGMzUzNDY3OC4zNTM5MTU3",
+      "fetched_at": "2026-12-13T09:26:01.534858+00:00",
+      "sha256": "8ac6b8cc719852f4a1a6bd0ee30ba1df61ec1fbc95cab45c0d16c41f8d081fbd",
+      "bytes": 35261,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2MDkyNTMxNzAwMCwxMC4xMTQ1JTJGMzU0NjAwMC4zNTQ2MDEz",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2MDkyNTMxNzAwMCwxMC4xMTQ1JTJGMzU0NjAwMC4zNTQ2MDEz",
+      "fetched_at": "2026-12-13T09:26:04.448835+00:00",
+      "sha256": "21924cf528652c553993e10ecc3bad861e57902575ac8ed4cd2944c201db4218",
+      "bytes": 35261,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2MjgyNjAyODAwMCwxMC4xMTQ1JTJGMzU0NTgzOS4zNTQ1ODU3",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2MjgyNjAyODAwMCwxMC4xMTQ1JTJGMzU0NTgzOS4zNTQ1ODU3",
+      "fetched_at": "2026-12-13T09:26:11.145643+00:00",
+      "sha256": "2b5eff79ea8a8dfabb0f7258fce83b48c28d1601d49304a870ee68dae1bbe3c5",
+      "bytes": 35157,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2NDIwNzQxMjAwMCwxMC4xMTQ1JTJGMzU0NjE1NS4zNTQ2NzAy",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2NDIwNzQxMjAwMCwxMC4xMTQ1JTJGMzU0NjE1NS4zNTQ2NzAy",
+      "fetched_at": "2026-12-13T09:26:13.273313+00:00",
+      "sha256": "45cf19782f5be2a395f3c52c56d95be1bebe408021f6edeb3ed7b942800d83c2",
+      "bytes": 35253,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2NTQxNjU4MTAwMCwxMC4xMTQ1JTJGMzUwMzE2MS4zNTQ3Nzc2",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2NTQxNjU4MTAwMCwxMC4xMTQ1JTJGMzUwMzE2MS4zNTQ3Nzc2",
+      "fetched_at": "2026-12-13T09:26:15.251365+00:00",
+      "sha256": "f5d2f73a2a38d0dce0797a5a8a6326aabe4adca6a8811a863e2f17bc7d25f3dc",
+      "bytes": 35261,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2NTg4MzM0MjAwMCwxMC4xMTQ1JTJGMzUxMTgwOC4zNTU3NDUx",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2NTg4MzM0MjAwMCwxMC4xMTQ1JTJGMzUxMTgwOC4zNTU3NDUx",
+      "fetched_at": "2026-12-13T09:26:20.632328+00:00",
+      "sha256": "1d60d0cddebc52d01247572e3361595a378aaa952e9cdbbf03defe1dc065c1eb",
+      "bytes": 35261,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2NjE5NjE4ODAwMCwxMC4xMTQ1JTJGMzUxMDQ1NC4zNTI4NjQ0",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2NjE5NjE4ODAwMCwxMC4xMTQ1JTJGMzUxMDQ1NC4zNTI4NjQ0",
+      "fetched_at": "2026-12-13T09:26:24.246228+00:00",
+      "sha256": "9eae18376bb086bdaa1c25016b0acf83abf056c44a4ac1f3870565de86e5221f",
+      "bytes": 35261,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2Njk2MDkwNTAwMCwxMC4xMTQ1JTJGMzUyNjExNC4zNTU4NzI1",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2Njk2MDkwNTAwMCwxMC4xMTQ1JTJGMzUyNjExNC4zNTU4NzI1",
+      "fetched_at": "2026-12-13T09:26:32.877966+00:00",
+      "sha256": "49bcee2631c807b8d707c0cea08823ee5254f0f218fd91b97b1a43ad2a8ac99c",
+      "bytes": 35261,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2Nzg2MzA5NzAwMCwxMC4xMTQ1JTJGMzUwMDg2OC4zNTU5NDQ4",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2Nzg2MzA5NzAwMCwxMC4xMTQ1JTJGMzUwMDg2OC4zNTU5NDQ4",
+      "fetched_at": "2026-12-13T09:26:36.467347+00:00",
+      "sha256": "5dcd457e7fb0da3d0db435eec9657bfc4cdbbba5f8032065390e7a885d441e8d",
+      "bytes": 35261,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2OTAzOTQ2NzAwMCwxMC4xMTQ1JTJGMzU2MzczNy4zNTYzNzQ2",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY2OTAzOTQ2NzAwMCwxMC4xMTQ1JTJGMzU2MzczNy4zNTYzNzQ2",
+      "fetched_at": "2026-12-13T09:27:47.306236+00:00",
+      "sha256": "3fe3c3eb7a32f5bf5191b6dc33e9b501e7336a76536087ffc6480fff14310f25",
+      "bytes": 35261,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY3MDAyOTI4OTAwMCwxMC4xMTQ1JTJGMzU2NDYyNS4zNTY3OTkw",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY3MDAyOTI4OTAwMCwxMC4xMTQ1JTJGMzU2NDYyNS4zNTY3OTkw",
+      "fetched_at": "2026-12-13T09:27:50.193493+00:00",
+      "sha256": "3a9f202fd1afcdd8735e921a961b8abd239db85606506675622735083e0a9cba",
+      "bytes": 34821,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY3MTc5MzY2MTAwMCwxMC4xMTQ1JTJGMzUyNDUwMS4zNTI3NjA2",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY3MTc5MzY2MTAwMCwxMC4xMTQ1JTJGMzUyNDUwMS4zNTI3NjA2",
+      "fetched_at": "2026-12-13T09:27:52.328289+00:00",
+      "sha256": "4068643f692a89c245f5c59529a3f9241eb00e7ebac4f1b57f646e707fb1baef",
+      "bytes": 35261,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY3NDYwMzQzMDAwMCwxMC4xMTQ1JTJGMzU2MDkwNS4zNTY3NzYy",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY3NDYwMzQzMDAwMCwxMC4xMTQ1JTJGMzU2MDkwNS4zNTY3NzYy",
+      "fetched_at": "2026-12-13T09:28:04.643163+00:00",
+      "sha256": "a8a236f4c30c675a137778defdbcb7d267da52fc4c0be65a38fbbf27985efec6",
+      "bytes": 35229,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY3ODE2Mzg3OTAwMCwxMC4xMTQ1JTJGMzU0NTk0Ny4zNTY5NjIz",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY3ODE2Mzg3OTAwMCwxMC4xMTQ1JTJGMzU0NTk0Ny4zNTY5NjIz",
+      "fetched_at": "2026-12-13T09:28:06.212253+00:00",
+      "sha256": "969a095f9947ee3fc3f9e7fd42e5594c00218bacd3cffb57817431bc58799626",
+      "bytes": 35261,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY4MDIxNDQwNDAwMCwxMC4xMTQ1JTJGMzU3NzUzMC4zNTc3NTc2",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY4MDIxNDQwNDAwMCwxMC4xMTQ1JTJGMzU3NzUzMC4zNTc3NTc2",
+      "fetched_at": "2026-12-13T09:28:08.365890+00:00",
+      "sha256": "91c90e14f9d38537ee4d17df54e35c8d3c7b109a0643be8735482109697e23eb",
+      "bytes": 35261,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY4MzY2MjA4MjAwMCwxMC4xMTQ1JTJGMzU4NDIwMi4zNTg0MjA1",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY4MzY2MjA4MjAwMCwxMC4xMTQ1JTJGMzU4NDIwMi4zNTg0MjA1",
+      "fetched_at": "2026-12-13T09:28:12.654408+00:00",
+      "sha256": "9ba28a6cc494708db8222cba177554ba13fa947417aba0f9f81fd14caf375c78",
+      "bytes": 35261,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY5OTAyNzc3MTAwMCwxMC4xMTQ1JTJGMzU4ODM0MC4zNTg4MzU2",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-01-01,until-pub-date:2022-12-31,type:proceedings-article&select=DOI&rows=1000&cursor=MTY5OTAyNzc3MTAwMCwxMC4xMTQ1JTJGMzU4ODM0MC4zNTg4MzU2",
+      "fetched_at": "2026-12-13T09:28:14.813131+00:00",
+      "sha256": "875f368fa2875e9dd4645b3f952fa99a34872a2335ae6fcfc962fb439fa4b4f0",
+      "bytes": 5161,
+      "cached": false
+    },
+    {
+      "url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-08-14,until-pub-date:2022-08-14,type:proceedings-article&rows=1000&select=DOI,title,author,abstract,published,container-title,type",
+      "resolved_url": "https://api.crossref.org/works?filter=member:320,from-pub-date:2022-08-14,until-pub-date:2022-08-14,type:proceedings-article&rows=1000&select=DOI,title,author,abstract,published,container-title,type",
+      "fetched_at": "2026-12-13T09:23:24.541726+00:00",
+      "sha256": "435442ad83caf53a6055887e803416b31ece24207f7ac503458582bdd04b2fbb",
+      "bytes": 701323,
+      "cached": true
+    },
+    {
       "url": "https://cvpr.thecvf.com/static/virtual/data/cvpr-2023-orals-posters.json",
       "resolved_url": "https://cvpr.thecvf.com/static/virtual/data/cvpr-2023-orals-posters.json",
       "fetched_at": "2026-10-29T16:14:32.509730+00:00",
@@ -1447,11 +2065,27 @@
       "cached": true
     },
     {
+      "url": "https://eccv.ecva.net/static/virtual/data/eccv-2026-orals-posters.json",
+      "resolved_url": "https://eccv.ecva.net/static/virtual/data/eccv-2026-orals-posters.json",
+      "fetched_at": "2026-12-13T09:27:53.470680+00:00",
+      "sha256": "db164300952937a382e4a7647ed6b5df2428405b7211d9ddaea14b79459b14fc",
+      "bytes": 8001352,
+      "cached": false
+    },
+    {
       "url": "https://iccv.thecvf.com/static/virtual/data/iccv-2025-orals-posters.json",
       "resolved_url": "https://iccv.thecvf.com/static/virtual/data/iccv-2025-orals-posters.json",
       "fetched_at": "2026-10-29T16:15:52.835921+00:00",
       "sha256": "fd053190d29459bd3b47b3278a89c087bf62bbb39f692006001047ac63f6b886",
       "bytes": 11172704,
+      "cached": true
+    },
+    {
+      "url": "https://iclr.cc/static/virtual/data/iclr-2022-orals-posters.json",
+      "resolved_url": "https://iclr.cc/static/virtual/data/iclr-2022-orals-posters.json",
+      "fetched_at": "2026-12-13T09:12:18.316113+00:00",
+      "sha256": "73222fe34d4c1f629033bd9f0fde4dc6211c37c18d61729704a8035956014e7f",
+      "bytes": 5810241,
       "cached": true
     },
     {
@@ -1532,6 +2166,14 @@
       "fetched_at": "2026-10-29T16:28:39.987982+00:00",
       "sha256": "8a77f1138d86f270e2188ad593923294f6feb77e3280c3ec64ce34876f8898bf",
       "bytes": 252835,
+      "cached": true
+    },
+    {
+      "url": "https://kdd2026.kdd.org/papers/",
+      "resolved_url": "https://kdd2026.kdd.org/papers/",
+      "fetched_at": "2026-12-13T09:04:02.172776+00:00",
+      "sha256": "5121f92bb91d809afc0b831030f005a2adde99b4d762022362c1a21b48653383",
+      "bytes": 905048,
       "cached": true
     },
     {
@@ -4335,6 +4977,86 @@
       "cached": true
     },
     {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/507",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/507",
+      "fetched_at": "2026-12-13T09:14:29.760960+00:00",
+      "sha256": "7e324219b458ce8d14620e6d14d5d0ac784dc9d688580ad193344064df1a08db",
+      "bytes": 111055,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/508",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/508",
+      "fetched_at": "2026-12-13T09:14:32.181012+00:00",
+      "sha256": "d2bdfd12b77a923fb7b36b7e94963a8ab067f90dc6df2f43aa1cbedcf3aff75a",
+      "bytes": 112139,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/509",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/509",
+      "fetched_at": "2026-12-13T09:14:37.036436+00:00",
+      "sha256": "6a9c507d5105430d282356e2be0dc904e2cb27b443adba7ec758e8cc444b4f05",
+      "bytes": 111801,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/510",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/510",
+      "fetched_at": "2026-12-13T09:14:55.880749+00:00",
+      "sha256": "6b260d13854f2aa26fdc85e5c4103ce77f14b92e6d13a559c7922cc421379405",
+      "bytes": 100266,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/511",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/511",
+      "fetched_at": "2026-12-13T09:14:58.547718+00:00",
+      "sha256": "580ec78595cb6c13033cf775772c157cd24b3712cfa27057f475b573f3a33605",
+      "bytes": 113804,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/512",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/512",
+      "fetched_at": "2026-12-13T09:14:59.474380+00:00",
+      "sha256": "bb39d078d19afb5dfc062ec6138d054da75690d9662bc29b101c485069645745",
+      "bytes": 102424,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/513",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/513",
+      "fetched_at": "2026-12-13T09:15:00.205137+00:00",
+      "sha256": "9eb8904612028d7d9cc82ab301e7cfe3a5cdcdafdb7830e8959cd37b58c06b53",
+      "bytes": 102410,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/514",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/514",
+      "fetched_at": "2026-12-13T09:15:01.778832+00:00",
+      "sha256": "779a38654aaa3bb35f88c4c0beca1b2a672b2d0b552041c36249a16a9fa521e8",
+      "bytes": 102659,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/519",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/519",
+      "fetched_at": "2026-12-13T09:15:04.444573+00:00",
+      "sha256": "4102a1f7698e00bc3cc5af7e13fab8874fca7a5187b57f158adbc64081b44791",
+      "bytes": 103182,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/520",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/520",
+      "fetched_at": "2026-12-13T09:15:05.361721+00:00",
+      "sha256": "b33775bfce8d644a4bc95a950bd23d35b4612762441fb5ef82c0f4fef8ff27b3",
+      "bytes": 123707,
+      "cached": false
+    },
+    {
       "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/548",
       "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/548",
       "fetched_at": "2026-10-29T16:15:34.347853+00:00",
@@ -4815,6 +5537,382 @@
       "cached": true
     },
     {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/683",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/683",
+      "fetched_at": "2026-12-13T09:14:31.137433+00:00",
+      "sha256": "0d2ea2c2d8777ea144d290533f3fccfcfb00d736a46519d588d7326f4d9d6296",
+      "bytes": 100545,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/684",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/684",
+      "fetched_at": "2026-12-13T09:14:33.079359+00:00",
+      "sha256": "5d3eb0b93327aa6a3ec139dc70cb35ef6d5f29a8739190bef33b3e353304bab9",
+      "bytes": 102048,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/685",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/685",
+      "fetched_at": "2026-12-13T09:14:38.174428+00:00",
+      "sha256": "9cc32e2d8f6de049d09113278f9652dcb2e9d1c3eea24df074988564a64a3fc2",
+      "bytes": 76638,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/686",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/686",
+      "fetched_at": "2026-12-13T09:14:39.086915+00:00",
+      "sha256": "32495e1066f6f4c73f13e4f8e4292a8f42fb8273a8c75441198cdcfc6729b9d6",
+      "bytes": 106169,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/687",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/687",
+      "fetched_at": "2026-12-13T09:14:41.779592+00:00",
+      "sha256": "f90aea088e7e9d8c6ab00ce6baaeb432a52e1a8b33a89275179b4440be083af8",
+      "bytes": 106208,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/688",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/688",
+      "fetched_at": "2026-12-13T09:14:43.621422+00:00",
+      "sha256": "da88ee2f6cc592b60bc18b19af166b61f943011a38fad68c42ad8ccf8bee6c55",
+      "bytes": 106495,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/689",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/689",
+      "fetched_at": "2026-12-13T09:14:45.766236+00:00",
+      "sha256": "926706633482d4b8659dbffc80f02f1621c9990de0b6d99963870d5df6284913",
+      "bytes": 106735,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/690",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/690",
+      "fetched_at": "2026-12-13T09:14:47.916911+00:00",
+      "sha256": "0f15ab5c0d102f6aa1605279e2bc0bd82b04bb092439e608bf02b623b49e3313",
+      "bytes": 107712,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/691",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/691",
+      "fetched_at": "2026-12-13T09:14:48.841988+00:00",
+      "sha256": "b875401fc4a3cdbabae3b8a25b25c917755151bc900840cc9d64638b525f2b3b",
+      "bytes": 105696,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/692",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/692",
+      "fetched_at": "2026-12-13T09:14:50.048665+00:00",
+      "sha256": "cca934c6a5a18ecd14f59f59a563964357a6742ad08c0b214430791e20748be4",
+      "bytes": 105796,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/693",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/693",
+      "fetched_at": "2026-12-13T09:14:51.908740+00:00",
+      "sha256": "7c8abc04e0a7f7c8925a96beb5f90d4db20b7e837e066b105ffe59374df9a481",
+      "bytes": 106964,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/694",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/694",
+      "fetched_at": "2026-12-13T09:14:53.214806+00:00",
+      "sha256": "40539669f7fba1968bd3871d726aa3a2a071851c5ccde96b2f7326877c0e28a6",
+      "bytes": 107685,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/695",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/695",
+      "fetched_at": "2026-12-13T09:14:54.125271+00:00",
+      "sha256": "f1bb1c5f9366b663dec2c4dc94df1f2c19275397f6f175c41a79b83acd43cb5d",
+      "bytes": 106508,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/696",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/696",
+      "fetched_at": "2026-12-13T09:15:00.126788+00:00",
+      "sha256": "bd4e53dd82c3e6b8a9e74ca667446f5fc458801c53370b567edf774f3fe96578",
+      "bytes": 106466,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/697",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/697",
+      "fetched_at": "2026-12-13T09:15:05.018663+00:00",
+      "sha256": "9e2c0fcfbc386394f888ec311fc951bcec48da083f625fa54ee60b6330f741af",
+      "bytes": 114852,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/698",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/698",
+      "fetched_at": "2026-12-13T09:15:06.141726+00:00",
+      "sha256": "bdb3ea2d0a1953e45d7cfe3437949b6f3b13e298840f2d6d4a15d31f179799c5",
+      "bytes": 106746,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/699",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/699",
+      "fetched_at": "2026-12-13T09:16:35.481193+00:00",
+      "sha256": "7e4bfe58341afca325871e142ad1cac77b06edf3432bddf5a2dc64521df45d19",
+      "bytes": 96460,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/700",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/700",
+      "fetched_at": "2026-12-13T09:16:36.284814+00:00",
+      "sha256": "4f35f4c882aca3f8b6bd651c0ab0bd699c9a3cea74c1323ceac6864a01e05bf9",
+      "bytes": 93533,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/701",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/701",
+      "fetched_at": "2026-12-13T09:17:45.539692+00:00",
+      "sha256": "f463288e2f7fc936ffe635823f772bac1e2642311e1ae3ee685fe498d0d50129",
+      "bytes": 87425,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/702",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/702",
+      "fetched_at": "2026-12-13T09:17:55.030499+00:00",
+      "sha256": "5369a235cd30f0f23bf745f2ea13d74e030263aa73672b48268661af8703e04a",
+      "bytes": 95632,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/703",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/703",
+      "fetched_at": "2026-12-13T09:17:57.649949+00:00",
+      "sha256": "af0573aba9f30f990022fe7ca8e5412af3fcb079cf98e0bce8ea5d840ad5e107",
+      "bytes": 94723,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/704",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/704",
+      "fetched_at": "2026-12-13T09:17:58.409495+00:00",
+      "sha256": "564679c3844f6434ad98ebc623b4813286de54956156b5988d258fdf0e0e929d",
+      "bytes": 76059,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/705",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/705",
+      "fetched_at": "2026-12-13T09:17:59.122237+00:00",
+      "sha256": "1526b7a982e725a6dc6d3ea46947a9ca6212feee79660af519a8e7e86460ee0c",
+      "bytes": 107947,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/707",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/707",
+      "fetched_at": "2026-12-13T09:17:59.889192+00:00",
+      "sha256": "c54ba2cfe7cd4c025dae74c3c179956f1ef1fec7a1ef6095a6b1668cc412cfb0",
+      "bytes": 108176,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/708",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/708",
+      "fetched_at": "2026-12-13T09:18:03.646138+00:00",
+      "sha256": "85052cb498415746fb28795ca4fc0d4d62019f2605fc5fc64ebe4733c5219214",
+      "bytes": 109742,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/709",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/709",
+      "fetched_at": "2026-12-13T09:18:05.937636+00:00",
+      "sha256": "08d0a72e968041512158f3778200d4cc51850f5005a17a7b4a9ad9bcc00695f2",
+      "bytes": 107733,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/710",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/710",
+      "fetched_at": "2026-12-13T09:18:06.707286+00:00",
+      "sha256": "45778a18fe424e6f3b1574e3617f24b7a573da472169358eb79a76fcd85468c5",
+      "bytes": 107005,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/711",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/711",
+      "fetched_at": "2026-12-13T09:18:09.166615+00:00",
+      "sha256": "8c75d9b123a367015db6a0efc73132babac6c03713a214936b459cdf8862893d",
+      "bytes": 106997,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/712",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/712",
+      "fetched_at": "2026-12-13T09:18:10.866485+00:00",
+      "sha256": "75ecb8ac778528b78c58a49a1d08c8dabfe01e88a504e048c9afb52cda9a59f1",
+      "bytes": 109431,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/713",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/713",
+      "fetched_at": "2026-12-13T09:18:11.574741+00:00",
+      "sha256": "54a5dbb282cddd87d8f0d63e68a4bde04909f2403e45d4f0908d16fbe2847a82",
+      "bytes": 108124,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/714",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/714",
+      "fetched_at": "2026-12-13T09:18:15.241933+00:00",
+      "sha256": "8df3b374a821e5a0758cd99bbe5a8b5190da3afa80b6f2aff75a77923ed08936",
+      "bytes": 95659,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/715",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/715",
+      "fetched_at": "2026-12-13T09:18:24.357687+00:00",
+      "sha256": "94cdc42c795d57d8c4a4ade33a5bb21a1b3890dabe398c208ced1fdae3c830e1",
+      "bytes": 101739,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/716",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/716",
+      "fetched_at": "2026-12-13T09:18:26.653778+00:00",
+      "sha256": "3922c9201666721e69f488ce6d986e2c5617460cbea0337c4517d6538d8538bf",
+      "bytes": 99705,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/717",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/717",
+      "fetched_at": "2026-12-13T09:18:28.874523+00:00",
+      "sha256": "c01ac9f42b527470de50ec292021e59b6efb56c0397b9c317a152c1597aa2d51",
+      "bytes": 81559,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/718",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/718",
+      "fetched_at": "2026-12-13T09:18:29.610102+00:00",
+      "sha256": "ef4238f7eeac94acb184b5357c884a742c553f86c3490ef9eb8efddad6f87c0d",
+      "bytes": 107558,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/719",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/719",
+      "fetched_at": "2026-12-13T09:18:48.664715+00:00",
+      "sha256": "c50389af4b66fa01150fdb9c183b3d61220527634e2c4b355e24ff379cc5bd27",
+      "bytes": 109136,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/720",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/720",
+      "fetched_at": "2026-12-13T09:18:49.810568+00:00",
+      "sha256": "1bd85b06a403ded6787325f9df09b4a580e9f67bbd1f1b2b1522856c6542fd56",
+      "bytes": 107167,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/721",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/721",
+      "fetched_at": "2026-12-13T09:18:51.455053+00:00",
+      "sha256": "aa90e2df320383d046f606759007e7bd28a316821063d721464bad1a17e219e8",
+      "bytes": 116451,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/722",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/722",
+      "fetched_at": "2026-12-13T09:18:54.427861+00:00",
+      "sha256": "0e873e42d7f50a0e52efd4e934892fb8502e326c50bbd0cf0677fd1f46014f8b",
+      "bytes": 101032,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/723",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/723",
+      "fetched_at": "2026-12-13T09:18:56.081303+00:00",
+      "sha256": "1feb84639e75e2725206c42a6c184cfcc285d5980fbc546306578d4c323d4a0a",
+      "bytes": 98616,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/724",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/724",
+      "fetched_at": "2026-12-13T09:18:57.257948+00:00",
+      "sha256": "2360b29d3d2e93a88a9cb7efc65e1cd268a8175377a0b4adddc091024ec87cc3",
+      "bytes": 96349,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/725",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/725",
+      "fetched_at": "2026-12-13T09:18:58.887965+00:00",
+      "sha256": "93433a64f499f22f0fe708f4f7f6d1a469cba0017b1f3e838bdf8570b67ff630",
+      "bytes": 123992,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/726",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/726",
+      "fetched_at": "2026-12-13T09:19:03.024835+00:00",
+      "sha256": "7d308bd8337b8e11ac4a4754287d216d6e2faeef4e8de1dcbee526d2cc2870cf",
+      "bytes": 113598,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/727",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/727",
+      "fetched_at": "2026-12-13T09:19:04.921965+00:00",
+      "sha256": "5f5b5aa3484008c15cc792e68fc75123bdef1dc57c59f60b405b28722f05dd0f",
+      "bytes": 95397,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/728",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/728",
+      "fetched_at": "2026-12-13T09:19:07.225906+00:00",
+      "sha256": "5e5d8a4bee973645d4999fe506f6929f17a925408e560168cf830c477ad9c827",
+      "bytes": 100758,
+      "cached": false
+    },
+    {
+      "url": "https://ojs.aaai.org/index.php/AAAI/issue/view/733",
+      "resolved_url": "https://ojs.aaai.org/index.php/AAAI/issue/view/733",
+      "fetched_at": "2026-12-13T09:14:42.509015+00:00",
+      "sha256": "f59c8f7ff10ced5dff5aa536ce2c5b7b1ca675bcde7419e1c385dfd80d90ec4f",
+      "bytes": 106318,
+      "cached": false
+    },
+    {
+      "url": "https://openaccess.thecvf.com/CVPR2022?day=all",
+      "resolved_url": "https://openaccess.thecvf.com/CVPR2022?day=all",
+      "fetched_at": "2026-12-13T09:06:36.881167+00:00",
+      "sha256": "7c6a81f30b3317d1837142298c512807e62981d7184057df50acc5d6c66b131c",
+      "bytes": 5411665,
+      "cached": true
+    },
+    {
       "url": "https://openaccess.thecvf.com/CVPR2023?day=all",
       "resolved_url": "https://openaccess.thecvf.com/CVPR2023?day=all",
       "fetched_at": "2026-10-29T16:12:54.371717+00:00",
@@ -4836,6 +5934,14 @@
       "fetched_at": "2026-10-29T16:03:32.301991+00:00",
       "sha256": "198976710411591e03be7de2d4001fd8143e672f120334f212235d85d3bfa659",
       "bytes": 8383166,
+      "cached": true
+    },
+    {
+      "url": "https://openaccess.thecvf.com/CVPR2026?day=all",
+      "resolved_url": "https://openaccess.thecvf.com/CVPR2026?day=all",
+      "fetched_at": "2026-12-13T09:07:43.873775+00:00",
+      "sha256": "d96883203ab82f15f3871273cfea150a35f180c439588deb9975f303721a4e75",
+      "bytes": 12118033,
       "cached": true
     },
     {
@@ -5335,6 +6441,22 @@
       "cached": true
     },
     {
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2026",
+      "resolved_url": "https://proceedings.iclr.cc/paper_files/paper/2026",
+      "fetched_at": "2026-12-13T09:09:13.550046+00:00",
+      "sha256": "25fdce5fa1f917b44a7d564110695674e7c1702701b5dd78875dd83754a54bb7",
+      "bytes": 3703387,
+      "cached": true
+    },
+    {
+      "url": "https://proceedings.mlr.press/v162/",
+      "resolved_url": "https://proceedings.mlr.press/v162/",
+      "fetched_at": "2026-12-13T09:05:49.083931+00:00",
+      "sha256": "b1e88553275b68a4db9c57c8e9b028c67666e42d240162c74bddd70fd4c2a5f8",
+      "bytes": 927540,
+      "cached": true
+    },
+    {
       "url": "https://proceedings.mlr.press/v202/",
       "resolved_url": "https://proceedings.mlr.press/v202/",
       "fetched_at": "2026-10-29T16:13:57.846881+00:00",
@@ -5356,6 +6478,22 @@
       "fetched_at": "2026-10-29T16:03:31.912400+00:00",
       "sha256": "9e17ee7ed7eda2727ad46178644225738ee1d8e3e319441ad4d1c11e4986288d",
       "bytes": 3639879,
+      "cached": true
+    },
+    {
+      "url": "https://proceedings.mlr.press/v306/",
+      "resolved_url": "https://proceedings.mlr.press/v306/",
+      "fetched_at": "2026-12-13T09:07:19.124673+00:00",
+      "sha256": "bffda588fb76b5a9b46f41fbe78d028d0621cd00785b99242e2302a1d2b805f3",
+      "bytes": 7156776,
+      "cached": true
+    },
+    {
+      "url": "https://proceedings.neurips.cc/paper_files/paper/2022",
+      "resolved_url": "https://proceedings.neurips.cc/paper_files/paper/2022",
+      "fetched_at": "2026-12-13T09:06:07.857705+00:00",
+      "sha256": "af025d544f748825ad0bdd9d8f224f61b12e4dd66e5996827d8315bb6c67fc61",
+      "bytes": 1936977,
       "cached": true
     },
     {
@@ -5399,6 +6537,38 @@
       "cached": true
     },
     {
+      "url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2022.acl.xml",
+      "resolved_url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2022.acl.xml",
+      "fetched_at": "2026-12-13T09:08:58.491937+00:00",
+      "sha256": "d8afea8bf51213d74743b647bca8663b3d6d491ed471c8310ee1843f99fd277b",
+      "bytes": 1557821,
+      "cached": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2022.emnlp.xml",
+      "resolved_url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2022.emnlp.xml",
+      "fetched_at": "2026-12-13T09:11:20.878173+00:00",
+      "sha256": "abdab3246b1e532eaa29dbeeddd0fa65aee4898aa6e0bcf6568f8bc322d1a9ec",
+      "bytes": 2023601,
+      "cached": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2022.findings.xml",
+      "resolved_url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2022.findings.xml",
+      "fetched_at": "2026-12-13T09:09:49.690515+00:00",
+      "sha256": "a638ea72f5239770d2728419b12369fdc0f40a8b780761c5d69d2ad4b5cc70c2",
+      "bytes": 2361988,
+      "cached": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2022.naacl.xml",
+      "resolved_url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2022.naacl.xml",
+      "fetched_at": "2026-12-13T09:14:00.106547+00:00",
+      "sha256": "d29578fe8ef13a72d9570f1f140dfa8dcd47fe4e7fb006ea625874af257e8217",
+      "bytes": 1092879,
+      "cached": true
+    },
+    {
       "url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2023.acl.xml",
       "resolved_url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2023.acl.xml",
       "fetched_at": "2026-10-29T16:15:06.418632+00:00",
@@ -5415,6 +6585,14 @@
       "cached": true
     },
     {
+      "url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2023.findings.xml",
+      "resolved_url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2023.findings.xml",
+      "fetched_at": "2026-12-13T09:10:30.968737+00:00",
+      "sha256": "1b12d0b785bf97d47cbe26efb5dcb0376515e25697e34e2d6e78bf6f6b4c2ee1",
+      "bytes": 4385768,
+      "cached": true
+    },
+    {
       "url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2024.acl.xml",
       "resolved_url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2024.acl.xml",
       "fetched_at": "2026-10-29T16:15:08.232803+00:00",
@@ -5428,6 +6606,14 @@
       "fetched_at": "2026-10-29T16:15:19.349912+00:00",
       "sha256": "c2e27a37a9596e13db645faaf1911944ca4371df94c2501d85afc3918af4a5c6",
       "bytes": 3555473,
+      "cached": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2024.findings.xml",
+      "resolved_url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2024.findings.xml",
+      "fetched_at": "2026-12-13T09:10:50.576776+00:00",
+      "sha256": "8a75a3fe71c1c5622338c0d14618c79f7640b65cbdd0471679fceff3decdf5fb",
+      "bytes": 5783121,
       "cached": true
     },
     {
@@ -5455,6 +6641,14 @@
       "cached": true
     },
     {
+      "url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2025.findings.xml",
+      "resolved_url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2025.findings.xml",
+      "fetched_at": "2026-12-13T09:13:53.171706+00:00",
+      "sha256": "63f9ee21e8c6563247396969ed0d9816f3be73f532adce3d5c84f1a1235e9246",
+      "bytes": 8846923,
+      "cached": true
+    },
+    {
       "url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2025.naacl.xml",
       "resolved_url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2025.naacl.xml",
       "fetched_at": "2026-10-29T16:15:30.911556+00:00",
@@ -5463,9 +6657,33 @@
       "cached": true
     },
     {
+      "url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2026.acl.xml",
+      "resolved_url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2026.acl.xml",
+      "fetched_at": "2026-12-13T09:12:50.664131+00:00",
+      "sha256": "b1f6cb67218f9a559777dc68b5c82ba59079df051914b1bd4a6c50d3977748fb",
+      "bytes": 7484801,
+      "cached": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2026.emnlp.xml",
+      "resolved_url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2026.emnlp.xml",
+      "fetched_at": "2026-12-13T09:17:45.219929+00:00",
+      "sha256": "94729dfc050664f4f280be23a6f376ec7d46f0188507a4e2e29a31dc4a5debc2",
+      "bytes": 7956845,
+      "cached": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2026.findings.xml",
+      "resolved_url": "https://raw.githubusercontent.com/acl-org/acl-anthology/master/data/xml/2026.findings.xml",
+      "fetched_at": "2026-12-13T09:22:29.409783+00:00",
+      "sha256": "3b646bb53ac089bf34102a0b83062e98093f1fa217ae1354b6e4d132dc55aea9",
+      "bytes": 13910511,
+      "cached": false
+    },
+    {
       "url": "https://www.ecva.net/papers.php",
       "resolved_url": "https://www.ecva.net/papers.php",
-      "fetched_at": "2026-10-29T16:03:35.184903+00:00",
+      "fetched_at": "2026-12-13T09:16:13.790930+00:00",
       "sha256": "bd1d0d3897a5f57f767b43c1bfdb874028adb14be06fde09ad299866663c1406",
       "bytes": 3600315,
       "cached": true

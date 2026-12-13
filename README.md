@@ -2,9 +2,11 @@
 
 > A curated list of medical AI, healthcare AI, and medical imaging papers published at top CS/AI conferences: **CVPR, NeurIPS, ICLR, ICML, ICCV, ECCV, ACL, EMNLP, NAACL, AAAI, KDD**, and more.
 
-Covers **2023–2025**, plus **NeurIPS 2026** accepted papers. Organized by conference publication year, which may differ from the arXiv submission year. Contributions welcome — see [Contributing](#contributing).
+The full conference index covers **2022–2026** across the 11 conference families. Curated sections currently cover **2023–2025**, plus **NeurIPS 2026** accepted papers. Organized by conference publication year, which may differ from the arXiv submission year. Contributions welcome — see [Contributing](#contributing).
 
 NeurIPS 2026 adds **308 reviewed medical papers** from the [official accepted-paper listing](https://neurips.cc/virtual/2026/papers.html). The [complete 9,108-paper catalog](data/neurips2026/papers.jsonl.gz) includes authors, abstracts, tracks, and source links for later analysis. See [coverage and reuse](docs/indexing.md#neurips-2026-accepted-paper-snapshot).
+
+[Full conference index](data/catalog/manifest.json) · [Medical inclusion and review index](data/catalog/medical_index.csv.gz) · [Index-first workflow](docs/indexing.md#persistent-catalog-and-medical-index)
 
 [Browse papers](#cvpr) · [Problem-discovery reading guide](reports/science/README.md) · [Research and open data](reports/analysis/README.md) · [中文研究摘要](docs/research-summary.zh-CN.md) · [Searchable catalog](https://nanboy-ronan.github.io/awesome-medical-ai-papers/#catalog)
 
@@ -2479,7 +2481,7 @@ Contributions are very welcome!
 - **Verify metadata**: Check the title, conference, publication year, and summary against the official proceedings; prefer a paper-specific proceedings page or DOI over a general accepted-papers list.
 - **Avoid duplicates**: Check for both the full title and model acronym before adding a paper, including papers with an earlier arXiv date.
 
-**Scope**: Papers published at CS/AI conference proceedings (CVPR, NeurIPS, ICLR, ICML, ICCV, ECCV, ACL, EMNLP, NAACL, AAAI, KDD, etc.) in the years 2023–2025 on medical imaging, pathology and biomedical microscopy, clinical NLP and EHR, human neuroimaging and brain-computer interfaces, physiological signals, surgical AI, or healthcare. Datasets, benchmarks, and named special tracks are labeled. Workshops, doctoral/student abstracts, faculty highlights, co-located IAAI papers, and pure biology papers (drug discovery, protein folding, genomics) are outside the current scope.
+**Scope**: Papers published at CS/AI conference proceedings (CVPR, NeurIPS, ICLR, ICML, ICCV, ECCV, ACL, EMNLP, NAACL, AAAI, KDD, etc.) in the years 2022–2026 on medical imaging, pathology and biomedical microscopy, clinical NLP and EHR, human neuroimaging and brain-computer interfaces, physiological signals, surgical AI, or healthcare. Datasets, benchmarks, and named special tracks are labeled. Workshops, doctoral/student abstracts, faculty highlights, co-located IAAI papers, and pure biology papers (drug discovery, protein folding, genomics) are outside the current scope.
 
 ---
 

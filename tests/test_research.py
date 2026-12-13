@@ -30,6 +30,9 @@ class Research(unittest.TestCase):
         self.assertFalse(eligible(papers[1]))
         self.assertEqual(len(rows), 1)  # Missing editions are not zero-percent rows.
 
+    def test_unclassified_proceedings_are_excluded_from_research_denominators(self):
+        self.assertFalse(eligible(Paper("KDD", 2022, "Unclassified", "url", "proceedings-unclassified").to_dict()))
+
     def test_unknown_and_withdrawn_are_not_rejections(self):
         self.assertEqual(decision_status("Withdrawn after acceptance"), "withdrawn")
         self.assertEqual(decision_status("Desk Reject"), "desk_rejected")

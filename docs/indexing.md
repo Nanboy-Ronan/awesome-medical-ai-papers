@@ -1,8 +1,10 @@
 # Indexing conference proceedings
 
+The collection workflow first enumerates official catalogs, then records medical scope decisions, and then annotates topics for analysis. The persistent catalog retains every indexed paper.
+
 The indexer enumerates each conference catalog **before** screening papers. It
 does not use search-engine results as the candidate universe. The default scope
-is the README's 11 conference families and the publication years 2023–2025.
+is the README's 11 conference families and the publication years 2022–2026. ACL-family Findings is enabled by default and retains separate track labels.
 
 ## Run
 
@@ -37,8 +39,11 @@ python scripts/index_papers.py --abstracts candidates
 # This may require thousands of requests and take much longer.
 python scripts/index_papers.py --abstracts all
 
-# Explicitly include Findings, with separate track labels.
-python scripts/index_papers.py --include-findings
+# Enumerate catalogs first, preserving any previously retrieved abstracts.
+python scripts/index_papers.py --catalogs-only
+
+# Opt out of the separately labeled Findings track for a narrower crawl.
+python scripts/index_papers.py --no-include-findings
 
 # Refetch source data instead of using the HTTP cache.
 python scripts/index_papers.py --refresh
@@ -60,20 +65,20 @@ earlier runs.
 | CVPR, ICCV | CVF all-days proceedings, excluding workshop paths | Exact-title join against official virtual-conference exports |
 | ECCV | ECVA proceedings, selected by publication year | Official ECCV virtual-conference export when available |
 | NeurIPS | Official proceedings, including Datasets and Benchmarks | Official virtual-conference export |
-| ICML | PMLR volumes 202, 235, and 267 | Official virtual-conference export |
-| ICLR 2024–2025 | Official ICLR proceedings | Official virtual-conference export |
-| ICLR 2023 | Official accepted-presentation export; reported as a fallback | Included in the same export |
-| ACL, EMNLP, NAACL | Official ACL Anthology XML, main/long/short volumes | Included in XML |
+| ICML | PMLR volumes 162, 202, 235, 267, and 306 | Official virtual-conference export |
+| ICLR 2024–2026 | Official ICLR proceedings | Official virtual-conference export |
+| ICLR 2022–2023 | Official accepted-presentation export; reported as a fallback | Included in the same export |
+| ACL, EMNLP, NAACL | Official ACL Anthology XML, main/long/short volumes and separately labeled Findings | Included in XML |
 | AAAI | All archive pages covering the requested years, then all technical and special-track volumes | Individual article metadata with `--abstracts candidates` or `all` |
 | KDD | Official Research and Applied Data Science lists; also Datasets and Benchmarks in 2025 | Crossref abstracts for DOI-bearing records with `--abstracts candidates` or `all`, when supplied |
 
 AAAI mixed special-track volumes retain their article section labels, so senior
 member presentations and journal-track material can be reviewed separately.
 Co-located IAAI/EAAI and student-only volumes are excluded. ACL-family industry,
-demo, and workshop tracks are excluded; Findings is opt-in and labeled. This is
+demo, and workshop tracks are excluded; Findings is enabled by default and labeled. This is
 an explicit curation boundary, not a claim to index every co-located event.
 
-ICCV 2024, ECCV 2023/2025, and NAACL 2023 are marked `not_held`, rather than
+ICCV 2022/2024/2026, ECCV 2023/2025, and NAACL 2023/2026 are marked `not_held`, rather than
 reported as fetch failures or empty successful catalogs. NeurIPS 2025 uses the
 explicit `vol38-main-conference` route: the bare year route currently serves
 Creative AI. Oral and poster presentations of the same paper are deduplicated.
@@ -257,8 +262,8 @@ with gzip.open("data/neurips2026/papers.jsonl.gz", "rt", encoding="utf-8") as ha
 To refresh the import into an existing local index and rebuild the snapshot,
 run the following commands. `--append` replaces the requested editions while
 retaining earlier editions. A failed requested edition cancels the append
-before the existing outputs are written. Only NeurIPS supports the explicit
-2026 year option currently. The default crawl remains 2023–2025.
+before the existing outputs are written. The initial import supported only the NeurIPS
+2026 year option. The current default crawl covers all eleven conference families in 2022–2026.
 
 ```sh
 python scripts/index_papers.py --venues NeurIPS --years 2026 --append --refresh
@@ -272,3 +277,84 @@ The published research studies keep their 2023–2025 comparison window. The sit
 loads the additional medical CSV into its searchable catalog and 2026 browse
 page. Future 2026 trend studies need corresponding conference coverage and
 explicit denominator choices.
+
+
+## Persistent catalog and medical index
+
+Run `python scripts/build_catalog_index.py` after a crawl, abstract enrichment,
+or scope-review update. The committed [`data/catalog/`](../data/catalog/)
+snapshot contains all 127,810 currently indexed records across 48 held editions.
+Its scope is 2022–2026 for eleven conference families, including separately
+labeled ACL-family Findings. The requested inventory has 55 venue/year pairs,
+with seven marked `not_held`. This snapshot makes the data reusable from a
+fresh checkout.
+
+Each venue/year has a compressed JSONL shard containing titles, authors,
+abstracts when available, tracks, official and alternate links, source URLs,
+and medical scope state. The manifest includes source coverage, source response
+hashes, abstract counts, file checksums, and scope-review counts. A paper with no
+current keyword match remains in this complete catalog. Medical scope review
+and topic classification have independent outputs. Of the 127,810 records,
+81,863 have abstracts and 45,947 currently lack an indexed abstract.
+
+| Medical status | Meaning | Current count |
+|---|---|---:|
+| `included` | Explicit inclusion or an existing curated README entry | 1,738 |
+| `pending_review` | A screening match or stale decision requiring scope review | 9,767 |
+| `excluded` | An explicit reviewed exclusion | 230 |
+| `unreviewed` | No current screening match and no reviewed scope decision | 116,075 |
+
+The compressed `medical_index.csv.gz` provides the 11,505 included or pending
+records for review, sorted by conference, year, and stable catalog identity.
+Rule-level biology exclusions remain pending until an explicit review resolves
+scope. Existing abstract-only matches are included in this queue. The full
+shards retain the excluded and unreviewed records for later retrieval and
+recall checks. A pending record can ultimately be unrelated to medicine.
+
+The catalog and medical index contain no analysis topic assignments. Topic
+rules in `config/research_topics.json` are applied downstream, after selecting
+an explicit scope cohort. Pending and unreviewed counts must accompany any
+claim of medical coverage. Missing abstracts remain a retrieval gap.
+
+The snapshot can be validated and rebuilt without the ignored local JSONL.
+
+```sh
+python scripts/build_catalog_index.py --input data/catalog
+```
+
+The builder checks source coverage and counts, rejects duplicate identities,
+checks shard hashes when loading a snapshot, and preserves all papers regardless
+of screening decision. Rebuilds use deterministic compression and ordering.
+Read complete records directly for additional searches.
+
+```python
+import gzip
+import json
+
+with gzip.open("data/catalog/NeurIPS/2025.jsonl.gz", "rt", encoding="utf-8") as handle:
+    papers = [json.loads(line) for line in handle]
+```
+
+Collection proceeds by the 2022–2026 conference/year inventory, recording each
+held edition, catalog source, track boundary, count check, and abstract coverage.
+The manifest exposes uncovered or failed editions in `coverage_gaps`. Medical
+completeness additionally requires broad candidate review and checks of
+unflagged records. Missing abstracts and unresolved tracks remain explicit.
+
+ECCV 2026 uses its official accepted-presentation export because the ECVA archive
+has no 2026 records at retrieval. KDD 2022's official schedule JSON returns 404,
+and ACM's site rejects automated access. Its catalog uses ACM-deposited Crossref
+metadata instead. The importer verifies the proceedings DOI and ISBN, enumerates
+all 28,140 ACM 2022 proceedings-article DOI records with a continuation cursor,
+and selects the 534 records whose DOI belongs to the KDD proceedings. Full
+metadata is retrieved for every selected DOI. The index labels these records
+`proceedings-unclassified`, since the volume also contains additional formats.
+They are excluded from research-only denominators until their tracks are
+resolved. The metadata count establishes publisher-record coverage for that
+volume and does not independently establish an accepted research-paper total.
+
+`--catalogs-only` skips optional bulk abstract downloads while retaining
+available abstracts from the previous output index, matched within the same
+conference and year. The existing published topic studies retain their
+2023–2025 comparison window. Broader topic sorting and trend analysis can use
+the new index after choosing and reviewing a medical cohort.

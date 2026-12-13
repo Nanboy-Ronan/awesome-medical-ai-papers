@@ -5,12 +5,13 @@ from __future__ import annotations
 
 import argparse
 import hashlib
+from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor, as_completed
 import json
 from pathlib import Path
 import sys
 
-from paper_index.sources import Client, Indexer, Paper, VENUES, YEARS, deduplicate
+from paper_index.sources import Client, Indexer, Paper, VENUES, YEARS, deduplicate, supplement
 from paper_index.pipeline import Rules, enrich_missing, write_reports
 
 
@@ -19,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def main(argv=None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--years", nargs="+", type=int, choices=(*YEARS, 2026), default=list(YEARS))
+    parser.add_argument("--years", nargs="+", type=int, choices=YEARS, default=list(YEARS))
     parser.add_argument("--venues", nargs="+", choices=VENUES, default=list(VENUES))
     parser.add_argument("--readme", type=Path, default=ROOT / "README.md")
     parser.add_argument("--rules", type=Path, default=ROOT / "config/medical_topics.json")
@@ -32,14 +33,13 @@ def main(argv=None) -> int:
     parser.add_argument("--delay", type=float, default=0.5, help="Minimum seconds between requests per host")
     parser.add_argument("--offline", action="store_true", help="Use cached responses only; missing responses remain failures")
     parser.add_argument("--refresh", action="store_true", help="Refetch HTTP data instead of using cache")
-    parser.add_argument("--include-findings", action="store_true", help="Include separately labeled ACL/EMNLP/NAACL Findings")
+    parser.add_argument("--include-findings", action=argparse.BooleanOptionalAction, default=True, help="Include separately labeled ACL/EMNLP/NAACL Findings (default: enabled)")
     parser.add_argument("--abstracts", choices=("none", "candidates", "all"), default="none",
                         help="Extra per-paper abstract fetches; bulk abstracts are always used. 'all' can require many thousands of requests")
     parser.add_argument("--rescreen", action="store_true", help="Reuse existing data/papers.jsonl, skipping catalog crawling; cannot expand its coverage")
     parser.add_argument("--append", action="store_true", help="Replace requested editions while retaining the existing index and coverage")
+    parser.add_argument("--catalogs-only", action="store_true", help="Enumerate membership without optional bulk abstract downloads")
     args = parser.parse_args(argv)
-    if 2026 in args.years and args.venues != ["NeurIPS"]:
-        parser.error("2026 currently supports --venues NeurIPS only")
     if args.append and args.rescreen:
         parser.error("--append and --rescreen cannot be combined")
     if args.workers < 1 or args.delay < 0:
@@ -62,7 +62,7 @@ def main(argv=None) -> int:
             row.pop("id", None)
             papers.append(Paper(**row))
     else:
-        indexer = Indexer(client, include_findings=args.include_findings)
+        indexer = Indexer(client, include_findings=args.include_findings, supplement_abstracts=not args.catalogs_only)
         with ThreadPoolExecutor(max_workers=args.workers) as pool:
             jobs = {pool.submit(indexer.index, v, y): (v, y) for v in dict.fromkeys(args.venues) for y in sorted(set(args.years))}
             for future in as_completed(jobs):
@@ -75,6 +75,17 @@ def main(argv=None) -> int:
                 coverage.append(status)
                 print(f"{venue} {year}: {status['status']}, {len(rows):,} papers, "
                       f"{sum(bool(p.abstract) for p in rows):,} abstracts" + (f" — {status['error']}" if status.get("error") else ""), flush=True)
+    if args.catalogs_only and not args.rescreen and (args.data_dir / "papers.jsonl").exists():
+        previous_by_edition = defaultdict(list)
+        current_by_edition = defaultdict(list)
+        for line in (args.data_dir / "papers.jsonl").read_text(encoding="utf-8").splitlines():
+            row = json.loads(line)
+            row.pop("id", None)
+            previous_by_edition[(row["venue"], row["year"])].append(Paper(**row))
+        for paper in papers:
+            current_by_edition[(paper.venue, paper.year)].append(paper)
+        for edition, rows in current_by_edition.items():
+            supplement(rows, previous_by_edition[edition])
     if args.append:
         if any(row["status"] == "failed" for row in coverage):
             print("Append cancelled because a requested edition failed; existing outputs retained.", file=sys.stderr)

@@ -35,7 +35,7 @@ def eligible(paper):
     if paper["venue"] == "AAAI":
         track = paper["track"]
         return track.startswith(("AAAI Technical Track", "AAAI Special Track")) or track == "Intelligent Robots (ROB)"
-    return paper["track"] not in ("findings", "industry", "demo", "workshop")
+    return paper["track"] not in ("findings", "industry", "demo", "workshop", "proceedings-unclassified")
 
 
 class TopicRules:
