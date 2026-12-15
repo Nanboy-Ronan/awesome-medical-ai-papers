@@ -2,6 +2,30 @@
   "name": "Awesome Medical AI Papers",
   "base_url": "https://nanboy-ronan.github.io/awesome-medical-ai-papers/",
   "repository": "https://github.com/Nanboy-Ronan/awesome-medical-ai-papers",
-  "description": "Curated medical AI and healthcare AI papers from major CS/AI conferences, with reproducible publication-share, ICLR decision-rate, and topic-trend studies for 2023–2025.",
-  "topics": ["awesome", "awesome-list", "medical-ai", "healthcare-ai", "medical-imaging", "clinical-nlp", "medical-llm", "computational-pathology", "brain-computer-interface", "eeg", "cvpr", "neurips", "icml", "iclr", "research-papers", "conference-papers", "research-trends", "open-data"]
+  "description": "Reviewed medical AI papers from 11 CS/AI conference families, 2022–2026. Search official paper links, compare methods, and download reusable metadata.",
+  "topics": [
+    "awesome",
+    "awesome-list",
+    "medical-ai",
+    "healthcare-ai",
+    "medical-imaging",
+    "clinical-nlp",
+    "medical-llm",
+    "computational-pathology",
+    "brain-computer-interface",
+    "eeg",
+    "cvpr",
+    "neurips",
+    "icml",
+    "iclr",
+    "research-papers",
+    "conference-papers",
+    "research-trends",
+    "open-data"
+  ],
+  "social_image": {
+    "path": "assets/social-card-2022-2026.png",
+    "width": 1731,
+    "height": 909
+  }
 }

@@ -28,8 +28,15 @@ remains useful without requiring a star or blocking access to papers and data.
   issue templates. The guide is a source map, not a special ranking mechanism.
 - Repository topics and a descriptive About field, plus a website link once the
   site is live. The configuration is in `config/site.json`.
+- Conference/year reading lists for cohorts with at least ten reviewed papers,
+  with edition-specific coverage counts and matching CSV downloads. Smaller
+  cohorts stay on their parent conference page rather than creating thin pages.
+- Method pages and a shareable method filter, including medical LLMs, diffusion,
+  segmentation and medical foundation models. Labels remain title proxies.
+- A public reading-guide page preserving the 21 editorial notes' questions,
+  findings, evidence locations, review depth and limitations.
 
-Google's [AI feature guidance](https://developers.google.com/search/docs/appearance/ai-features)
+Google's [AI feature guidance](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
 uses normal SEO fundamentals: crawlable pages, helpful visible text, internal
 links, and structured data consistent with the page. It does not require a
 special AI text file. GitHub's [topic documentation](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics)
@@ -42,14 +49,17 @@ python -m pip install -r requirements-index.txt
 python scripts/build_site.py
 ```
 
-The builder consumes README and committed analysis outputs; it does not need
-the ignored full index or a network crawl. It rejects an analysis corpus that
-no longer matches the paper list. Generated HTML lives in ignored `_site/`.
+The builder consumes the current `data/curated/medical_papers.csv`, verifies its
+checksums and membership against README, and reads committed coverage metadata
+and editorial notes. It does not need the ignored full JSONL or a network crawl.
+Historical analysis outputs retain their separate cohort. Generated HTML lives
+in ignored `_site/`.
 The Pages workflow builds and deploys the site after pushes to `main`. The
 repository's Pages source is GitHub Actions; the standard `github-pages`
 deployment environment is used.
 
-Update the analysis after changing paper records, and update `config/site.json`
+Re-export the current browse CSV after changing reviewed paper records; update
+historical analyses only when deliberately redefining their cohort. Update `config/site.json`
 if the canonical site URL changes. The project is hosted under a subpath, so a
 project-level `robots.txt` would not control crawling of the host. The sitemap
 is linked from the site footer; no ineffective project-level robots file is
@@ -85,8 +95,15 @@ secondary signals; a star count is not a measure of research quality.
 The owner can verify the public site in Google Search Console and submit its
 sitemap to inspect indexing and search queries. This needs the owner's Search
 Console account; no verification is claimed here. Repository social previews
-can use `site/assets/social-card.png` through GitHub Settings if desired.
+can use `site/assets/social-card-2022-2026.jpg` through GitHub Settings if desired.
+The site's Open Graph and Twitter cards already reference this updated image;
+GitHub's separate repository Social preview setting has not been verified.
 
 Sharing the original research findings with transparent caveats can attract
 relevant readers. No automated promotional messages, unsolicited issue/PR spam,
 paid stars, or fabricated popularity metrics are part of this workflow.
+
+The [2026-12-15 growth plan](growth-plan.zh-CN.md) separates the observed
+discovery problem, search improvements, editorial differentiation, distribution
+experiments and owner account steps. [Launch copy](outreach/launch-drafts.md)
+is prepared as drafts, with no automatic posting or messaging.

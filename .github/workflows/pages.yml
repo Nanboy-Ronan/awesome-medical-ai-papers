@@ -27,6 +27,7 @@ jobs:
           cache-dependency-path: requirements-index.txt
       - run: python -m pip install -r requirements-index.txt
       - run: python -m unittest discover -s tests -v
+      - run: node --test tests/site_search.test.cjs
       - run: python scripts/build_site.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3

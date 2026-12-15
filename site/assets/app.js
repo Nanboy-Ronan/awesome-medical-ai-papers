@@ -5,6 +5,7 @@
   const query = document.getElementById("query");
   const venue = document.getElementById("venue");
   const year = document.getElementById("year");
+  const method = document.getElementById("method");
   const presentation = document.getElementById("presentation");
   const results = document.getElementById("search-results");
   const status = document.getElementById("result-count");
@@ -15,6 +16,7 @@
   query.value = params.get("q") || "";
   venue.value = params.get("venue") || "";
   year.value = params.get("year") || "";
+  method.value = params.get("method") || "";
   presentation.value = params.get("presentation") || "";
   function element(tag, text, className) {
     const node = document.createElement(tag);
@@ -26,6 +28,7 @@
     const terms = query.value.toLocaleLowerCase().trim().split(/\s+/).filter(Boolean);
     const selected = papers.filter(p => (!venue.value || p.venue === venue.value) &&
       (!year.value || String(p.year) === year.value) &&
+      (!method.value || p.methods.includes(method.value)) &&
       (!presentation.value || p.presentations.includes(presentation.value)) && terms.every(t => p.searchText.includes(t)));
     const fragment = document.createDocumentFragment();
     for (const p of selected.slice(0, limit)) {
@@ -46,15 +49,17 @@
     results.replaceChildren(fragment);
     status.textContent = `${selected.length.toLocaleString()} matching papers · showing ${Math.min(limit, selected.length).toLocaleString()}`;
     more.hidden = selected.length <= limit;
-    const state = new URLSearchParams();
+    const state = new URLSearchParams(location.search);
+    for (const name of ["q", "venue", "year", "method", "presentation"]) state.delete(name);
     if (query.value) state.set("q", query.value);
     if (venue.value) state.set("venue", venue.value);
     if (year.value) state.set("year", year.value);
+    if (method.value) state.set("method", method.value);
     if (presentation.value) state.set("presentation", presentation.value);
     history.replaceState(null, "", location.pathname + (state.size ? "?" + state : "") + location.hash);
   }
   form.addEventListener("submit", event => event.preventDefault());
-  for (const control of [query, venue, year, presentation]) control.addEventListener("input", () => { limit = 30; render(); });
+  for (const control of [query, venue, year, method, presentation]) control.addEventListener("input", () => { limit = 30; render(); });
   more.addEventListener("click", () => { limit += 30; render(); });
   fetch(script.dataset.catalog).then(response => {
     if (!response.ok) throw new Error(`Catalog HTTP ${response.status}`);

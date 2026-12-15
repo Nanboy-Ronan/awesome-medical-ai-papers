@@ -74,30 +74,37 @@ class Site:
             row["domains"] = row["domains"].split("; ") if row["domains"] else []
             row["methods"] = row["methods"].split("; ") if row["methods"] else []
         self.rows.sort(key=lambda r: (-r["year"], r["venue"], key(r["title"])))
+        catalog = json.loads((root / "data/catalog/manifest.json").read_text())
+        self.editions = {(r["venue"], r["year"]): r for r in catalog["editions"]}
+        self.edition_counts = Counter((r["venue"], r["year"]) for r in self.rows)
+        # Small cohorts remain reachable on their parent conference page.
+        self.edition_pages = {edition for edition, count in self.edition_counts.items() if count >= 10}
         self.urls = []
 
     def url(self, path=""):
         return urljoin(self.base, path)
 
-    def layout(self, path, title, description, body, schema=None, script=False):
+    def layout(self, path, title, description, body, schema=None, script=False, indexable=True):
         canonical = self.url(path)
         dataset = {"@context": "https://schema.org", "@type": "CollectionPage", "name": title,
                    "description": description, "url": canonical, "isPartOf": {"@type": "WebSite", "name": self.config["name"], "url": self.base}}
+        social = self.config["social_image"]
         document = f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{h(title)} | Awesome Medical AI Papers</title><meta name="description" content="{h(description, quote=True)}">
-<link rel="canonical" href="{h(canonical)}"><meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="{h(canonical)}"><meta name="robots" content="{'index,follow,max-image-preview:large' if indexable else 'noindex,follow'}">
 <meta property="og:type" content="website"><meta property="og:title" content="{h(title,quote=True)}">
 <meta property="og:description" content="{h(description,quote=True)}"><meta property="og:url" content="{h(canonical)}">
-<meta property="og:image" content="{self.url('assets/social-card.png')}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image" content="{self.url(social['path'])}"><meta property="og:image:width" content="{social['width']}"><meta property="og:image:height" content="{social['height']}">
+<meta property="og:image:alt" content="Awesome Medical AI Papers: conference papers, open data and reproducible research, 2022–2026.">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{h(title,quote=True)}">
-<meta name="twitter:description" content="{h(description,quote=True)}"><meta name="twitter:image" content="{self.url('assets/social-card.png')}">
+<meta name="twitter:description" content="{h(description,quote=True)}"><meta name="twitter:image" content="{self.url(social['path'])}">
 <meta name="theme-color" content="#0f172a"><link rel="icon" href="{self.url('assets/favicon.svg')}" type="image/svg+xml">
 <link rel="stylesheet" href="{self.url('assets/styles.css')}">
 <script type="application/ld+json">{embedded_json(schema or dataset)}</script>
 </head><body><a class="skip" href="#main">Skip to content</a>
 <header><a class="brand" href="{self.base}"><span class="brand-mark">m+</span> Medical AI Papers</a>
-<nav aria-label="Main navigation"><a href="{self.url('research/')}">Research</a><a href="{self.url('about/')}">Methodology</a><a class="star" href="{self.repo}">☆ Star on GitHub</a></nav></header>
+<nav aria-label="Main navigation"><a href="{self.url('reading-guide/')}">Reading guide</a><a href="{self.url('about/')}">Methodology</a><a class="star" href="{self.repo}">☆ Star on GitHub</a></nav></header>
 <main id="main">{body}<aside class="repo-cta"><h2>Keep this collection handy.</h2><p>The paper list, research data, and scripts live on GitHub. If they save you time on literature reviews, star the repository to bookmark it.</p><a class="button" href="{self.repo}">View &amp; star on GitHub ☆</a></aside></main><footer><p>An open research resource. Papers and original research belong to their authors.</p>
 <p><a href="{self.repo}">GitHub</a> · <a href="{self.repo}/blob/main/CITATION.cff">Cite this resource</a> · <a href="{self.url('data/medical_papers.csv')}">Download CSV</a> · <a href="{self.url('llms.txt')}">Source guide</a> · <a href="{self.url('sitemap.xml')}">Sitemap</a></p>
 <p>Maintained by the Awesome Medical AI Papers contributors. No claim of exhaustive coverage or guaranteed clinical effectiveness.</p></footer>
@@ -106,7 +113,8 @@ class Site:
         target = self.output / (path + "index.html" if path.endswith("/") or not path else path)
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(document, encoding="utf-8")
-        self.urls.append(canonical)
+        if indexable:
+            self.urls.append(canonical)
 
     def cards(self, rows):
         cards = []
@@ -118,11 +126,65 @@ class Site:
             cards.append(f'<article class="paper"><div class="paper-meta">{tags}</div><h3><a href="{h(row["url"],quote=True)}">{h(row["title"])}</a></h3><p>{summary}</p><div class="tags">{methods}</div></article>')
         return "\n".join(cards)
 
-    def listing(self, path, title, rows, intro):
+    def edition_path(self, venue, year):
+        parent = "conferences/" + slug(venue) + "/"
+        return parent + str(year) + "/" if (venue, year) in self.edition_pages else parent + "#year-" + str(year)
+
+    def listing(self, path, title, rows, intro, links="", download=None):
         counts = Counter(row["year"] for row in rows)
         years = " · ".join(f'{y}: {counts[y]}' for y in sorted(counts))
+        sections = []
+        for year in sorted(counts, reverse=True):
+            sections.append(f'<section class="section" id="year-{year}"><h2>{year}</h2><div class="papers">{self.cards([r for r in rows if r["year"] == year])}</div></section>')
+        if download:
+            target = self.output / download
+            target.parent.mkdir(parents=True, exist_ok=True)
+            with target.open("w", newline="", encoding="utf-8") as handle:
+                writer = csv.DictWriter(handle, fieldnames=self.catalog_fields)
+                writer.writeheader()
+                for row in rows:
+                    writer.writerow({field: "; ".join(row[field]) if field in ("domains", "methods") else row[field]
+                                     for field in self.catalog_fields})
+            links += f'<a class="button secondary" href="{self.url(download)}">Download these {len(rows)} papers as CSV</a>'
+        description = f"Browse {len(rows)} curated {title.lower()} with official paper links, publication years, summaries, and research topics."
+        schema = {"@context": "https://schema.org", "@type": "CollectionPage", "name": title,
+                  "url": self.url(path), "description": description,
+                  "isPartOf": {"@type": "WebSite", "name": self.config["name"], "url": self.base},
+                  "mainEntity": {"@type": "ItemList", "numberOfItems": len(rows), "itemListElement": [
+                      {"@type": "ListItem", "position": i, "item": {"@type": "ScholarlyArticle", "name": r["title"], "url": r["url"]}}
+                      for i, r in enumerate(rows, 1)]}}
         self.layout(path, title, f"Browse {len(rows)} curated {title.lower()} with official paper links, publication years, summaries, and research topics.",
-                    f'<section class="page-heading"><p class="eyebrow">The research catalog</p><h1>{h(title)}</h1><p>{h(intro)}</p><p class="muted">{len(rows):,} papers · {years}</p></section><section class="papers" aria-label="Papers">{self.cards(rows)}</section>')
+                    f'<section class="page-heading"><p class="eyebrow">The research catalog</p><h1>{h(title)}</h1><p>{h(intro)}</p><p class="muted">{len(rows):,} papers · {years}</p><div class="year-grid">{links}</div></section>{"".join(sections)}', schema)
+
+    def reading_guide(self):
+        guide = json.loads((self.root / "data/science_review.json").read_text())
+        papers = guide["papers"]
+        checked = sum(p["review_level"] == "selected_fulltext_sections" for p in papers)
+        groups = {"data_and_transfer": "Data, representation and transfer",
+                  "evaluation": "Evaluation, shortcuts and clinical utility",
+                  "position": "Position papers", "method_hybrid": "Methods with a diagnostic study"}
+        sections = []
+        for group, heading in groups.items():
+            cards = []
+            for p in papers:
+                if p["group"] != group:
+                    continue
+                fields = "".join(f'<dt>{label}</dt><dd>{h(p[field])}</dd>' for label, field in
+                                 (("Question", "question"), ("Finding", "finding"), ("Evidence", "evidence"), ("Limits", "scope")))
+                review = "Selected full-text sections checked" if p["review_level"] == "selected_fulltext_sections" else "Abstract checked"
+                pdf = f' · <a href="{h(p["pdf_url"], quote=True)}">Reviewed PDF</a>' if p.get("pdf_url") else ""
+                cards.append(f'<article class="reading-note" id="{h(slug(p["id"]))}"><p class="eyebrow">{h(p["venue"])} {p["year"]}</p><h3><a href="{h(p["url"], quote=True)}">{h(p["title"])}</a></h3><dl>{fields}</dl><p class="muted">{review}: {h(p["evidence_location"])}{pdf}</p></article>')
+            sections.append(f'<section class="section"><h2>{heading}</h2>{"".join(cards)}</section>')
+        body = (f'<section class="page-heading"><p class="eyebrow">A selected reading path · Reviewed {h(guide["reviewed_on"])}</p>'
+                '<h1>Where do medical AI methods fail?</h1>'
+                f'<p>{len(papers)} papers examining data assumptions, transfer, evaluation and clinical usefulness. '
+                'Each note explains the research question, reported finding, evidence and limits so you can decide what to read next.</p>'
+                f'<p class="notice">{checked} notes check selected full-text sections; {len(papers)-checked} are abstract-level notes. '
+                'These are assistant-authored editorial summaries, not independent replications or an exhaustive review.</p>'
+                f'<p><a href="{self.repo}/blob/main/data/science_review.json">Evidence ledger</a> · '
+                f'<a href="{self.url("research/")}">Corpus studies and open data</a></p></section>' + "".join(sections))
+        self.layout("reading-guide/", "Medical AI Reading Guide: Data, Transfer and Evaluation Failures",
+                    f"A selected guide to {len(papers)} medical AI papers: research questions, findings, evidence, review depth and limits across data, transfer and evaluation.", body)
 
     def data_table(self, headers, rows):
         return '<div class="table-wrap"><table><thead><tr>' + ''.join(f'<th scope="col">{h(str(v))}</th>' for v in headers) + '</tr></thead><tbody>' + ''.join('<tr>' + ''.join(f'<td>{h(str(v))}</td>' for v in row) + '</tr>' for row in rows) + '</tbody></table></div>'
@@ -130,25 +192,33 @@ class Site:
     def homepage(self):
         by_venue = Counter(row["venue"] for row in self.rows)
         by_domain = Counter(d for row in self.rows for d in row["domains"])
+        by_method = Counter(m for row in self.rows for m in row["methods"])
         venue_links = ''.join(f'<a class="browse-link" href="{self.url("conferences/"+slug(v)+"/")}"><strong>{v}</strong><span>{n} papers ↗</span></a>' for v,n in sorted(by_venue.items()))
         topic_links = ''.join(f'<a class="browse-link" href="{self.url("topics/"+slug(t)+"/")}"><strong>{h(t)}</strong><span>{n} title matches ↗</span></a>' for t,n in by_domain.most_common())
+        method_links = ''.join(f'<a class="browse-link" href="{self.url("methods/"+slug(t)+"/")}"><strong>{h(t)}</strong><span>{n} title matches ↗</span></a>' for t,n in by_method.most_common())
+        editions = sorted(self.edition_pages, key=lambda e: (-e[1], -self.edition_counts[e], e[0]))[:6]
+        edition_links = ''.join(f'<a class="browse-link" href="{self.url(self.edition_path(v,y))}"><strong>{h(v)} {y}</strong><span>{self.edition_counts[(v,y)]} reviewed papers ↗</span></a>' for v,y in editions)
         year_links = ''.join(f'<a class="year-link" href="{self.url("years/"+str(y)+"/")}">{y} <span>{sum(r["year"]==y for r in self.rows)} papers</span> ↗</a>' for y in reversed(self.years))
         options = ''.join(f'<option>{v}</option>' for v in sorted(by_venue))
         year_options = ''.join(f'<option>{y}</option>' for y in reversed(self.years))
+        method_options = ''.join(f'<option>{h(m)}</option>' for m in sorted(by_method))
         body = f'''<section class="hero"><p class="eyebrow">Awesome Medical AI Papers · A GitHub collection</p><h1>Your medical AI<br>literature shortlist.</h1>
 <p class="lead">Find medical imaging, clinical language model, pathology, brain AI, and healthcare papers from major CS/AI conferences. The complete list, data, and analysis scripts are maintained in the GitHub repository.</p>
 <div class="hero-actions"><a class="button" href="{self.repo}">View &amp; star on GitHub ☆</a><a class="button secondary" href="#catalog">Browse papers ↓</a></div>
 <div class="stat-strip"><div><strong>{len(self.rows):,}</strong><span>curated papers</span></div><div><strong>{len(by_venue)}</strong><span>conference families</span></div><div><strong>{len(self.years)}</strong><span>conference years</span></div></div></section>
+<section class="section"><div class="section-title"><h2>Conference reading lists</h2><p>Start with one edition. Read the reviewed shortlist, check coverage, or download its CSV.</p></div><div class="browse-grid topics">{edition_links}</div></section>
+<section class="section reading-feature"><p class="eyebrow">Beyond paper links</p><h2>Which assumptions should you question?</h2><p>Explore studies of transfer failures, misleading evaluation, brain decoding and clinical usefulness. Each reading note includes the question, finding, evidence and limits.</p><a class="button secondary" href="{self.url('reading-guide/')}">Read the problem-discovery guide ↗</a></section>
 <section class="section"><div class="section-title"><h2>Browse by conference</h2><p>Official titles. Publication years. Paper-specific sources.</p></div><div class="browse-grid">{venue_links}</div><div class="year-grid">{year_links}</div></section>
 <section class="research-band"><p class="eyebrow">The data behind the list</p><h2>How much medical AI gets published?<br>What changed over three years?</h2>
 <p>Reproducible studies of proceedings shares, ICLR submission decisions, and topic trends. Every chart comes with counts, code, and explicit denominators.</p>
 <div class="research-grid"><a href="{self.url('research/medical-share/')}"><strong>01 / Publication share</strong><span>Conference-by-year counts and coverage limits ↗</span></a><a href="{self.url('research/acceptance-rates/')}"><strong>02 / ICLR decision rates</strong><span>Medical-keyword versus other-title comparisons ↗</span></a><a href="{self.url('research/topics/')}"><strong>03 / Topics & methods</strong><span>Yearly domains, approaches, and keywords ↗</span></a></div></section>
 <section class="section" id="catalog"><div class="section-title"><h2>Find your next paper</h2><p>Search titles, summaries, and research labels. Results link to original papers.</p></div>
-<form class="search-controls" role="search" id="paper-search"><label>Search<input type="search" id="query" placeholder="e.g. radiology, diffusion, medical LLM" autocomplete="off"></label><label>Conference<select id="venue"><option value="">All conferences</option>{options}</select></label><label>Year<select id="year"><option value="">All years</option>{year_options}</select></label><label>Presentation<select id="presentation"><option value="">All papers</option><option>Oral</option><option>Spotlight</option><option>Highlight</option></select></label></form>
+<form class="search-controls" role="search" id="paper-search"><label>Search<input type="search" id="query" placeholder="e.g. radiology, diffusion, medical LLM" autocomplete="off"></label><label>Conference<select id="venue"><option value="">All conferences</option>{options}</select></label><label>Year<select id="year"><option value="">All years</option>{year_options}</select></label><label>Method<select id="method"><option value="">All methods</option>{method_options}</select></label><label>Presentation<select id="presentation"><option value="">All papers</option><option>Oral</option><option>Spotlight</option><option>Highlight</option></select></label></form>
 <p class="muted">Presentation badges are verified against official conference sources. An absent badge means unclassified. <a href="{self.repo}/blob/main/docs/presentations.md">Coverage and sources ↗</a></p>
 <p class="muted" id="result-count" role="status">A selection of recent papers. Enable JavaScript to search the complete catalog.</p><div id="search-results" class="papers">{self.cards(self.rows[:12])}</div><button class="button secondary" id="show-more" hidden>Show more papers</button>
 <noscript><p>All papers remain available without JavaScript through the conference, year, and topic pages.</p></noscript></section>
 <section class="section"><div class="section-title"><h2>Browse research domains</h2><p>Multi-label title rules; a paper may belong to more than one domain.</p></div><div class="browse-grid topics">{topic_links}</div></section>
+<section class="section"><div class="section-title"><h2>Browse research methods</h2><p>Find medical LLMs, diffusion, segmentation and other approaches. These are title matches within the reviewed list, not quality rankings.</p></div><div class="browse-grid topics">{method_links}</div></section>
 <section class="faq"><h2>Questions about the collection</h2><details><summary>What is included?</summary><p>Medical AI and healthcare papers from CVPR, NeurIPS, ICML, ICLR, ICCV, ECCV, ACL, EMNLP, NAACL, AAAI, and KDD in {self.period}. Research datasets, benchmarks, and named special tracks are labeled. Specialist medical conferences, workshops, doctoral abstracts, and pure molecular discovery are outside this snapshot.</p></details>
 <details><summary>Is the list exhaustive?</summary><p>No. We index full conference catalogs before screening, then curate relevant papers. Broader candidates remain in a public review queue. The observed medical shares are lower bounds within the indexed corpus.</p></details>
 <details><summary>Are publication shares acceptance rates?</summary><p>No. A publication share divides medical accepted papers by all accepted papers. A submission acceptance rate requires accepted and rejected submissions. Our decision-rate study is limited to ICLR public snapshots.</p></details>
@@ -210,11 +280,33 @@ class Site:
         (self.output/"data/papers.json").write_text(json.dumps(self.rows,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
         self.homepage()
         for venue in sorted({r["venue"] for r in self.rows}):
-            self.listing("conferences/"+slug(venue)+"/", f"{venue} Medical AI Papers, {self.period}", [r for r in self.rows if r["venue"]==venue], "Curated medical and healthcare research, organized by conference publication year. Track details and paper-specific source links accompany each entry.")
+            links = ''.join(f'<a class="year-link" href="{self.url(self.edition_path(venue,y))}">{venue} {y} ({self.edition_counts[(venue,y)]}) ↗</a>' for y in reversed(self.years) if (venue,y) in self.edition_counts)
+            self.listing("conferences/"+slug(venue)+"/", f"{venue} Medical AI Papers, {self.period}", [r for r in self.rows if r["venue"]==venue], "Curated medical and healthcare research, organized by conference publication year. Track details and paper-specific source links accompany each entry.", links)
+        for venue, year in sorted(self.edition_pages):
+            rows = [r for r in self.rows if r["venue"] == venue and r["year"] == year]
+            edition = self.editions[(venue,year)]
+            states = edition["medical_status_counts"]
+            intro = (f'This list contains {len(rows)} reviewed medical and healthcare papers from {venue} {year}, '
+                     f'within an indexed catalog of {edition["paper_count"]:,} source-listed records. '
+                     f'{states.get("pending_review",0):,} candidates remain pending scope review in this edition. '
+                     'Unflagged records have not all been reviewed; this is a curated subset, not a complete medical census or an acceptance rate.')
+            links = f'<a href="{self.url("conferences/"+slug(venue)+"/")}">All {venue} years</a> · <a href="{self.repo}/blob/main/reports/enrichment.md">Coverage and review evidence</a>'
+            self.listing(self.edition_path(venue,year),f"{venue} {year} Medical AI Papers",rows,intro,links,
+                         download=f"data/conferences/{slug(venue)}-{year}.csv")
         for year in self.years:
-            self.listing(f"years/{year}/",f"Medical AI Conference Papers {year}",[r for r in self.rows if r["year"]==year],"Publication year follows the conference proceedings, which can differ from the arXiv submission date.")
+            links = ''.join(f'<a class="year-link" href="{self.url(self.edition_path(v,year))}">{v} {year} ↗</a>' for v in sorted({r["venue"] for r in self.rows if r["year"]==year}))
+            self.listing(f"years/{year}/",f"Medical AI Conference Papers {year}",[r for r in self.rows if r["year"]==year],"Publication year follows the conference proceedings, which can differ from the arXiv submission date.",links)
         for topic in sorted({d for r in self.rows for d in r["domains"]}):
             self.listing("topics/"+slug(topic)+"/",topic+f" Papers, {self.period}",[r for r in self.rows if topic in r["domains"]],"This topic page uses explicit multi-label title rules. Papers can appear on more than one topic page; no match is not evidence of no relevant research.")
+        method_titles = {"Large language models": "Medical LLM Papers", "Diffusion models": "Diffusion Models for Medical AI",
+                         "Foundation models and SAM": "Medical Foundation Models and SAM Papers",
+                         "Vision-language and multimodal": "Medical Vision-Language and Multimodal Papers",
+                         "Segmentation": "Medical Image Segmentation Papers"}
+        for method in sorted({m for r in self.rows for m in r["methods"]}):
+            self.listing("methods/"+slug(method)+"/", method_titles.get(method, "Medical AI Papers: "+method)+f", {self.period}",
+                         [r for r in self.rows if method in r["methods"]],
+                         "Papers in the reviewed medical collection whose titles match this method label. Labels overlap and are not a full-text classification or a ranking of paper quality.")
+        self.reading_guide()
         self.research_pages()
         self.layout("about/","Medical AI Dataset Methodology, Sources & Citation","How this medical AI paper collection is indexed, curated, analyzed, and cited, including limitations of topic proxies and conference acceptance-rate estimates.",
                     f'<section class="page-heading"><p class="eyebrow">Sources, methods, and attribution</p><h1>A research resource you can inspect.</h1><p>We enumerate official conference catalogs before screening, keep unflagged records locally, and curate relevant medical and healthcare research. Every analysis publishes its data, rules, and denominator.</p></section><h2>Scope</h2><p>The curated catalog covers eleven conference families in {self.period}. Historical scope review is ongoing. The published research studies cover 2023–2025. It includes research papers and labeled benchmark/special tracks. It excludes workshops, student/doctoral abstracts, faculty highlights, and pure molecular research.</p><h2>Coverage and uncertainty</h2><p>The collection is not exhaustive. Pending candidates remain public, and accepted-list fallbacks and missing abstracts are documented. Medical shares are observed lower bounds in the indexed corpus. ICLR decision rates use a third-party historical submission snapshot and a consistent title proxy; they do not identify causal reviewer preferences.</p><h2>Reproduce and cite</h2><p><a href="{self.repo}/blob/main/docs/research-methodology.md">Research methodology</a> · <a href="{self.repo}/blob/main/docs/indexing.md">Indexing documentation</a> · <a href="{self.repo}/blob/main/reports/coverage.md">Coverage report</a> · <a href="{self.repo}/blob/main/CITATION.cff">Citation metadata</a></p><pre>python scripts/index_papers.py --abstracts candidates\npython scripts/fetch_submissions.py --source snapshot\npython scripts/analyze_research.py\npython scripts/build_site.py</pre><h2>Licensing</h2><p>Repository curation, code, and original analysis are dedicated under CC0. Original papers and external datasets retain their respective rights. Links and derived metadata do not transfer ownership of the underlying works.</p>')
@@ -231,6 +323,8 @@ class Site:
 
 - [Canonical project on GitHub]({self.repo}): the maintained paper list, original research, scripts, and citation metadata.
 - [Searchable catalog]({self.base}): conference, year, and topic entry points for the GitHub collection.
+- [Problem-discovery reading guide]({self.url('reading-guide/')}): selected paper questions, findings, evidence locations and limits; review depth is stated per note.
+- [Medical LLM papers]({self.url('methods/large-language-models/')}): title-matched methods within the reviewed collection, not a complete field census.
 - [Research]({self.url('research/')}): publication shares, ICLR snapshot decision rates, and title trends.
 - [Methodology]({self.url('about/')}): corpus, sources, denominators, and limitations.
 - [Paper metadata JSON]({self.url('data/papers.json')}): titles, summaries, source links, years, and labels.
@@ -242,8 +336,8 @@ Medical publication shares are lower bounds within the indexed corpus, not accep
 '''
         (self.output/"llms.txt").write_text(guide,encoding="utf-8")
         (self.output/".nojekyll").write_text("")
-        self.layout("404.html","Page Not Found","Find curated medical AI conference papers and reproducible research analyses.",f'<section class="page-heading"><h1>That page is not in the catalog.</h1><p><a href="{self.base}">Return to the medical AI paper collection ↗</a></p></section>')
-        print(f"Built {len(self.urls)} HTML pages and {len(self.rows):,} paper records in {self.output}")
+        self.layout("404.html","Page Not Found","Find curated medical AI conference papers and reproducible research analyses.",f'<section class="page-heading"><h1>That page is not in the catalog.</h1><p><a href="{self.base}">Return to the medical AI paper collection ↗</a></p></section>', indexable=False)
+        print(f"Built {len(self.urls)+1} HTML pages and {len(self.rows):,} paper records in {self.output}")
 
 
 if __name__=="__main__":

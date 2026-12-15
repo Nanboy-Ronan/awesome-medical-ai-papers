@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-12-15",
+  "phase": "prepublication_checks",
+  "baseline_commit": "b5d79cee6d1623eaa32d2c3c54b795542aa9cef8",
+  "curated_papers": 1881,
+  "full_catalog_records": 127810,
+  "local_html_pages": 79,
+  "sitemap_urls": 78,
+  "conference_year_pages": 32,
+  "method_pages": 14,
+  "reading_notes": 21,
+  "python_unit_tests_passed": 76,
+  "javascript_runtime_tests_passed": 1,
+  "verified_by_tests": [
+    "Internal page and fragment targets",
+    "Unique titles and self-canonical URLs",
+    "Sitemap equals all indexable HTML pages; 404 is noindex",
+    "Conference/year HTML and CSV identify the same papers",
+    "Structured ItemList matches the visible paper links",
+    "Method pages and filter options match title labels",
+    "Reading-guide findings, limitations and PDF evidence preserved",
+    "Method filter combines with year and preserves campaign parameters",
+    "Social image dimensions match Open Graph metadata"
+  ],
+  "metadata": {
+    "github_about_description": "Reviewed medical AI papers from 11 CS/AI conference families, 2022–2026. Search official paper links, compare methods, and download reusable metadata.",
+    "citation_title": "Awesome Medical AI Papers: Conference Collection, 2022–2026",
+    "site_social_image": {
+      "path": "assets/social-card-2022-2026.png",
+      "width": 1731,
+      "height": 909
+    },
+    "image_generation_record": "social-preview-generation.json"
+  },
+  "remaining_checks": {
+    "google_indexing": "Unverified; requires owner Search Console property verification or existing account data.",
+    "github_repository_social_preview": "Separate GitHub Settings upload has not been verified; a 203379-byte JPEG is prepared.",
+    "browser_visual_check": "Unavailable: browser access host returned unavailable; no browser visual pass is claimed.",
+    "external_promotion": "Drafts prepared; no posts, messages or external pull requests sent.",
+    "website_analytics": "No service configured; website visitor and outbound-click counts are not claimed."
+  },
+  "public_verification": "After deployment, compare public sitemap and file hashes to this build. Store HTTP responses locally under ignored reports/private-growth/."
+}

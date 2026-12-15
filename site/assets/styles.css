@@ -4,3 +4,5 @@
 nav .star{background:var(--ink);border-color:var(--ink);color:#fff}.repo-cta{margin:44px 32px;padding:30px 34px;background:var(--pale);border:1px solid var(--line);border-radius:12px}.repo-cta h2{font-size:25px;margin:0 0 12px}.repo-cta p{font-size:15px;max-width:730px;color:var(--muted);margin-bottom:20px}@media(max-width:800px){.repo-cta{margin:30px 22px;padding:24px}}
 
 .tags .presentation{background:#fff4d6;color:#785100;font-weight:700}
+
+.search-controls{grid-template-columns:2fr repeat(4,minmax(0,1fr))}.reading-feature{margin:0 32px;background:var(--pale);border-radius:12px}.reading-feature p{max-width:780px;color:var(--muted)}.reading-note{max-width:920px;border-top:1px solid var(--line);padding:26px 0}.reading-note .eyebrow{margin-bottom:8px}.reading-note h3{font-size:22px;margin-top:8px}.reading-note dt{font-weight:700;font-size:14px;margin-top:15px}.reading-note dd{margin:3px 0 0;font-size:15px;color:var(--muted)}@media(max-width:800px){.search-controls{grid-template-columns:1fr 1fr}.reading-feature{margin:0 22px}}

@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this collection or its original analyses, cite this resource and cite the original papers separately."
-title: "Awesome Medical AI Papers: Conference Papers and Research Trends, 2023–2025"
+title: "Awesome Medical AI Papers: Conference Collection, 2022–2026"
+abstract: "A curated medical AI conference collection covering 2022–2026, with official paper links, reusable metadata, and a separately defined set of historical research studies for 2023–2025. Medical scope review is ongoing."
 type: dataset
 authors:
   - name: "Awesome Medical AI Papers contributors"
