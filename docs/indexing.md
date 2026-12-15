@@ -299,12 +299,12 @@ and topic classification have independent outputs. Of the 127,810 records,
 
 | Medical status | Meaning | Current count |
 |---|---|---:|
-| `included` | Explicit inclusion or an existing curated README entry | 1,817 |
-| `pending_review` | A screening match or stale decision requiring scope review | 13,285 |
-| `excluded` | An explicit reviewed exclusion | 352 |
+| `included` | Explicit inclusion or an existing curated README entry | 1,881 |
+| `pending_review` | A screening match or stale decision requiring scope review | 13,148 |
+| `excluded` | An explicit reviewed exclusion | 425 |
 | `unreviewed` | No current screening match and no reviewed scope decision | 112,356 |
 
-The compressed `medical_index.csv.gz` provides the 15,102 included or pending
+The compressed `medical_index.csv.gz` provides the 15,029 included or pending
 records for review, sorted by conference, year, and stable catalog identity.
 Rule-level biology exclusions remain pending until an explicit review resolves
 scope. Existing abstract-only matches are included in this queue. The full
@@ -316,7 +316,11 @@ rules in `config/research_topics.json` are applied downstream, after selecting
 an explicit scope cohort. Pending and unreviewed counts must accompany any
 claim of medical coverage. Missing abstracts remain a retrieval gap.
 
-This enrichment pass added 45,895 abstracts and 79 approved medical records.
+The initial enrichment pass added 45,895 abstracts and 79 approved medical records.
+The subsequent [CVPR 2022 review](../reports/reviews/2026-12-15-cvpr2022.md)
+resolved all 137 of that edition’s pending records, adding 64 inclusions and
+73 exclusions, with 14 full-text dataset checks. Unflagged records still require
+recall checks.
 The [progress report](../reports/enrichment.md) separates those additions from
 the remaining review queue, the fixed omission audit, and the 52 abstract gaps.
 Publication type and withdrawal status are retained separately from medical

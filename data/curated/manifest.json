@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "paper_count": 1817,
+  "paper_count": 1881,
   "years": [
     2022,
     2023,
@@ -8,9 +8,9 @@
     2025,
     2026
   ],
-  "readme_sha256": "774d6b54ae71d1ee97797a8be60d076d2d33ebad04f5299c29d42a7877604021",
-  "catalog_manifest_sha256": "6f2213798f893ae8492ec3a93c23c4c1f4812080f3b57ecebf504a3e44ff8ad2",
+  "readme_sha256": "2579bf5357215d5780d0d59d8dafb199d037b8c5a283ee1093ae2f45930fe791",
+  "catalog_manifest_sha256": "7461417484e7bde8bcdea8725aac15b02c61a1929cf5717546e712ab30237384",
   "topic_rules_sha256": "f7e8fad9ebc41aff428e172fab8e1218774d10fc25510711eb1237f24b6db809",
-  "medical_papers_sha256": "886e844daa1e0c66e0edc38972ebfd6656c44ca12450a1de58cefd2226852337",
+  "medical_papers_sha256": "41a48a0262f0e8d0b17ad572e4e5b543149abdca0e52e311e59f18d8482fd8c4",
   "label_basis": "Deterministic title labels for navigation; historical analysis outputs retain their own cohorts."
 }

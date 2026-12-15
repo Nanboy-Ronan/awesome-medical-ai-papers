@@ -144,9 +144,10 @@
       "abstract_count": 2071,
       "medical_status_counts": {
         "unreviewed": 1937,
-        "pending_review": 137
+        "included": 64,
+        "excluded": 73
       },
-      "sha256": "0867d6c1d5ef58d61a7987c70c3bc2a0251964a9b1b9e6abfc6108fc66cc348f"
+      "sha256": "28e6c834f4dfab852c15ebb56f242375500b90fb619a60cec41662cbf482ef5b"
     },
     {
       "venue": "CVPR",
@@ -679,9 +680,9 @@
   "coverage_gaps": [],
   "medical_status_counts": {
     "unreviewed": 112356,
-    "pending_review": 13285,
-    "included": 1817,
-    "excluded": 352
+    "pending_review": 13148,
+    "included": 1881,
+    "excluded": 425
   },
   "screening_rules_sha256": "d44354d3c864e331702262f5844445db8730491ad93ff4c693bfc52df184f862",
   "source_coverage": [
@@ -700,7 +701,7 @@
       "count_check": "no_independent_total",
       "candidate_count": 39,
       "review_count": 98,
-      "already_listed_count": 0
+      "already_listed_count": 64
     },
     {
       "venue": "CVPR",
@@ -109558,8 +109559,8 @@
       "cached": true
     }
   ],
-  "readme_sha256": "774d6b54ae71d1ee97797a8be60d076d2d33ebad04f5299c29d42a7877604021",
-  "curation_sha256": "5962902b805abea1633140fbb06433fc57b6c93919ec81641cb7356e71a899e1",
+  "readme_sha256": "2579bf5357215d5780d0d59d8dafb199d037b8c5a283ee1093ae2f45930fe791",
+  "curation_sha256": "8ed78d28691dd80cd4fc598483c8e214276a5985b2394b2856fbc4971f1df657",
   "limitations": [
     "Medical recall remains unverified. Unreviewed records remain in the complete catalog.",
     "Pending reviews include title, abstract, broad-domain, and biology-screen matches.",
@@ -109573,6 +109574,6 @@
   "missing_abstract_count": 52,
   "catalog_id_sha256": "2a89c890307c541337bce25889d60a1471a020b31781af998e8634d710686124",
   "identity_alias_count": 119,
-  "medical_index_count": 15102,
-  "medical_index_sha256": "5bf394339d89406f74bb1709effaeafb94ca98df1d3ce21bb35b136546e86505"
+  "medical_index_count": 15029,
+  "medical_index_sha256": "505e08ac058623b8028faccdfbf3b8b0282b19b7e35c34ebb0be8784fdc96233"
 }

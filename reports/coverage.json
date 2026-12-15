@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:27:07.142181+00:00",
+  "generated_at": "2026-12-15T00:24:28.557733+00:00",
   "options": {
     "years": [
       2022,
@@ -36,7 +36,7 @@
     "rescreen": true,
     "append": false,
     "catalogs_only": false,
-    "curation_sha256": "a38cbe81be4221b81492a670203570d978816056af8f631f051b6c84c163cd1c",
+    "curation_sha256": "4ea455d687850620b7513a057c381b13545829e375022057567a2164f3c4c177",
     "original_index_options": {
       "venues": [
         "CVPR",
@@ -75,12 +75,12 @@
     }
   },
   "rules_sha256": "d44354d3c864e331702262f5844445db8730491ad93ff4c693bfc52df184f862",
-  "readme_sha256": "774d6b54ae71d1ee97797a8be60d076d2d33ebad04f5299c29d42a7877604021",
+  "readme_sha256": "2579bf5357215d5780d0d59d8dafb199d037b8c5a283ee1093ae2f45930fe791",
   "paper_count": 127810,
   "abstract_count": 127758,
-  "readme_paper_count": 1817,
-  "readme_matched_count": 1817,
-  "candidate_count": 12854,
+  "readme_paper_count": 1881,
+  "readme_matched_count": 1881,
+  "candidate_count": 12717,
   "decisions": {
     "not_flagged": 112405,
     "review": 11332,
@@ -88,8 +88,8 @@
     "out_of_scope": 435
   },
   "curation_counts": {
-    "include": 1632,
-    "exclude": 352
+    "include": 1696,
+    "exclude": 425
   },
   "approved_unlisted_count": 0,
   "stale_curations": [],
@@ -110,7 +110,7 @@
       "count_check": "no_independent_total",
       "candidate_count": 39,
       "review_count": 98,
-      "already_listed_count": 0
+      "already_listed_count": 64
     },
     {
       "venue": "CVPR",

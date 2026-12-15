@@ -10,18 +10,24 @@ Abstract enrichment added **45,895 abstracts**. The catalog preserves all indexe
 
 | State | Records |
 |---|---:|
-| included | 1,817 |
-| pending_review | 13,285 |
-| excluded | 352 |
+| included | 1,881 |
+| pending_review | 13,148 |
+| excluded | 425 |
 | unreviewed | 112,356 |
 
 Included records comprise the existing curated list and newly approved scope decisions. Pending records are screening matches or stale reviews; unreviewed records have not been established as nonmedical. The full index contains no analysis topic assignments. Reviewed inclusions appear in README and the searchable catalog. The published 2023–2025 studies retain their original cohort.
 
-## This review batch
+## Review history
 
-The recorded batch contains **201 explicit decisions**: **79 inclusions** and **122 exclusions**. It includes abstract reading, full-text checks where necessary, official publication-type checks, and a source withdrawal check. This batch does not resolve the full candidate queue.
+The initial enrichment batch contains **201 explicit decisions**: **79 inclusions** and **122 exclusions**. It includes abstract reading, full-text checks where necessary, official publication-type checks, and a source withdrawal check. This batch does not resolve the full candidate queue.
 
 [Decision records](scope-review.json) · [Curation ledger](../data/curation.json) · [Full-text followup](../data/scope_followup.json)
+
+| Subsequent cohort | Reviewed | Included | Excluded | Needs full text | Full-text checks |
+|---|---:|---:|---:|---:|---:|
+| [2026-12-15-cvpr2022](reviews/2026-12-15-cvpr2022.json) | 137 | 64 | 73 | 0 | 14 |
+
+Cohorts freeze their original pending membership against a baseline catalog checksum. Completing one pending cohort does not establish exhaustive recall among its unflagged records. [CVPR 2022 review notes](reviews/2026-12-15-cvpr2022.md) document the first complete pending cohort.
 
 ## Independent omission audit
 

@@ -1,18 +1,18 @@
 # Proceedings index coverage
 
-Generated: 2026-12-13T13:27:07.142181+00:00
+Generated: 2026-12-15T00:24:28.557733+00:00
 
-Indexed **127,810 papers**; **127,758 have abstracts**. Matched **1817/1817** README entries. Found **12,854 unlisted candidates/review items**.
+Indexed **127,810 papers**; **127,758 have abstracts**. Matched **1881/1881** README entries. Found **12,717 unlisted candidates/review items**.
 
 This is a screening queue, not a list of accepted additions. Keyword screening cannot guarantee recall. All indexed papers, including unflagged and out-of-scope records, remain in `data/papers.jsonl` and `data/screened.jsonl`.
 
 An indexed catalog is not an independently verified total unless the count check says so. Missing abstracts, source failures, and accepted-list fallbacks remain explicit below and in `coverage.json`.
 
-Manual review decisions in the selected catalogs: {'include': 1632, 'exclude': 352}. Approved but unlisted: 0. Stale decisions requiring re-review: 0. Manually excluded records remain in the full index but are omitted from the pending queue.
+Manual review decisions in the selected catalogs: {'include': 1696, 'exclude': 425}. Approved but unlisted: 0. Stale decisions requiring re-review: 0. Manually excluded records remain in the full index but are omitted from the pending queue.
 
 | Conference | Status | Papers | Abstracts | Candidates | Review | Already listed | Count check |
 |---|---|---:|---:|---:|---:|---:|---|
-| CVPR 2022 | indexed | 2074 | 2071 | 39 | 98 | 0 | no_independent_total |
+| CVPR 2022 | indexed | 2074 | 2071 | 39 | 98 | 64 | no_independent_total |
 | CVPR 2023 | indexed | 2353 | 2353 | 44 | 110 | 43 | no_independent_total |
 | CVPR 2024 | indexed | 2716 | 2716 | 78 | 141 | 77 | no_independent_total |
 | CVPR 2025 | indexed | 2871 | 2871 | 84 | 163 | 89 | no_independent_total |

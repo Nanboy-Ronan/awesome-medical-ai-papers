@@ -12,11 +12,11 @@
   "abstract_source_provenance_complete": true,
   "medical_status_counts": {
     "unreviewed": 112356,
-    "pending_review": 13285,
-    "included": 1817,
-    "excluded": 352
+    "pending_review": 13148,
+    "included": 1881,
+    "excluded": 425
   },
-  "medical_index_records": 15102,
+  "medical_index_records": 15029,
   "audit_records_replayed": 48,
   "audit_frame_records": 113101,
   "snapshot_only_rebuild_byte_identical": true,
@@ -24,5 +24,27 @@
     "command": ".venv/bin/python -m unittest discover -s tests",
     "passed": 76
   },
-  "readme_catalog_matches": 1817
+  "readme_catalog_matches": 1881,
+  "scope_review_batches": [
+    {
+      "batch_id": "2026-12-15-cvpr2022",
+      "baseline_membership_verified": true,
+      "baseline_source_checksum_verified": true,
+      "reviewed_abstract_hashes_verified": 137,
+      "ledger_decisions_verified": 137,
+      "full_text_pdf_hashes_verified": 14,
+      "cvpr2022_membership_unchanged": true,
+      "cvpr2022_pending_remaining": 0,
+      "decision_counts": {
+        "include": 64,
+        "exclude": 73
+      }
+    }
+  ],
+  "validated_inputs_sha256": {
+    "README.md": "2579bf5357215d5780d0d59d8dafb199d037b8c5a283ee1093ae2f45930fe791",
+    "data/catalog/manifest.json": "7461417484e7bde8bcdea8725aac15b02c61a1929cf5717546e712ab30237384",
+    "data/curation.json": "4ea455d687850620b7513a057c381b13545829e375022057567a2164f3c4c177",
+    "reports/reviews/2026-12-15-cvpr2022.json": "c265bba5fd723cf65812869796236af0a5f66270bf875766e79bfb25286deb12"
+  }
 }

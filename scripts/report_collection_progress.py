@@ -13,6 +13,8 @@ def main():
     manifest = json.loads((ROOT / 'data/catalog/manifest.json').read_text())
     enrichment = json.loads((ROOT / 'reports/enrichment.json').read_text())
     reviews = json.loads((ROOT / 'reports/scope-review.json').read_text())
+    batches = [(path, json.loads(path.read_text()))
+               for path in sorted((ROOT / 'reports/reviews').glob('*.json'))]
     audit = json.loads((ROOT / 'reports/scope-audit-sample.json').read_text())
     coverage = json.loads((ROOT / 'reports/coverage.json').read_text())
     failures = {}
@@ -47,12 +49,23 @@ def main():
              *[f'| {name} | {states.get(name, 0):,} |' for name in ('included', 'pending_review', 'excluded', 'unreviewed')], '',
              'Included records comprise the existing curated list and newly approved scope decisions. Pending records are screening matches or stale reviews; unreviewed records have not been established as nonmedical. '
              'The full index contains no analysis topic assignments. Reviewed inclusions appear in README and the searchable catalog. The published 2023–2025 studies retain their original cohort.', '',
-             '## This review batch', '',
-             f'The recorded batch contains **{len(reviews["records"])} explicit decisions**: '
+             '## Review history', '',
+             f'The initial enrichment batch contains **{len(reviews["records"])} explicit decisions**: '
              f'**{reviews["new_decisions"].get("include", 0)} inclusions** and **{reviews["new_decisions"].get("exclude", 0)} exclusions**. '
              'It includes abstract reading, full-text checks where necessary, official publication-type checks, and a source withdrawal check. '
              'This batch does not resolve the full candidate queue.', '',
              '[Decision records](scope-review.json) · [Curation ledger](../data/curation.json) · [Full-text followup](../data/scope_followup.json)', '',
+             '| Subsequent cohort | Reviewed | Included | Excluded | Needs full text | Full-text checks |',
+             '|---|---:|---:|---:|---:|---:|',
+             *[f'| [{batch["batch_id"]}](reviews/{path.name}) | {len(batch["records"])} | '
+               f'{Counter(r["decision"] for r in batch["records"])["include"]} | '
+               f'{Counter(r["decision"] for r in batch["records"])["exclude"]} | '
+               f'{Counter(r["decision"] for r in batch["records"])["needs_full_text"]} | '
+               f'{sum("full_text_evidence" in r for r in batch["records"])} |'
+               for path, batch in batches], '',
+             'Cohorts freeze their original pending membership against a baseline catalog checksum. '
+             'Completing one pending cohort does not establish exhaustive recall among its unflagged records. '
+             '[CVPR 2022 review notes](reviews/2026-12-15-cvpr2022.md) document the first complete pending cohort.', '',
              '## Independent omission audit', '',
              f'The fixed sample contains **{len(audit["records"])} unflagged records**, one per held edition. '
              'It was drawn independently of abstract availability. The stored eligibility frame and checksum allow the original draw to be replayed after metadata changes.', '',

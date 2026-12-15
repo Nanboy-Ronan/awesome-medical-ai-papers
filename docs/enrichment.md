@@ -94,6 +94,15 @@ pending queue. [`scope_followup.json`](../data/scope_followup.json) retains case
 requiring a full-text check. Approved records are synchronized to README and the searchable browse catalog.
 Title labels support navigation; trend studies use a separately defined cohort.
 
+Subsequent reviews freeze complete conference/year pending cohorts in
+[`reports/reviews/`](../reports/reviews/), retaining the baseline commit, source
+shard checksum, selected identities, reviewed abstract checksums and per-paper
+reasons. The [CVPR 2022 cohort](../reports/reviews/2026-12-15-cvpr2022.md)
+resolves all 137 of its baseline pending records: 64 inclusions and 73 exclusions.
+Fourteen decisions additionally check full-text experimental datasets, with
+official PDF URLs, checksums, sections and page numbers. Resolving a pending
+cohort does not establish recall among that edition's unflagged records.
+
 [`sample_scope_audit.py`](../scripts/sample_scope_audit.py) selects unflagged,
 uncurated, unreviewed records by a fixed SHA-256 ranking independently of abstract
 availability, stratified by venue and year. The full eligibility frame is saved
